@@ -1,0 +1,2195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>RUANG TAFAKKUR — Merawat Pikiran, Menghidupkan Makna.</title>
+  <meta name="description" content="Ruang Tafakkur adalah ruang publikasi pribadi oleh Amir Ibrahim yang menghadirkan tulisan tentang keislaman, refleksi kehidupan, pendidikan, pemikiran, sosial, budaya, dan pengetahuan." />
+  <meta name="author" content="Amir Ibrahim" />
+    <link rel="icon" type="image/png" href="logo.png" />
+  <meta name="theme-color" content="#0D152B" id="meta-theme-color" />
+  <link id="canonical-link" rel="canonical" href="https://domain-anda.com/" />
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:title" id="og-title" content="RUANG TAFAKKUR — Merawat Pikiran, Menghidupkan Makna." />
+  <meta property="og:description" id="og-desc" content="Sebuah ruang untuk membaca, merenung, memahami, dan menemukan makna melalui tulisan." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" id="tw-title" content="RUANG TAFAKKUR — Merawat Pikiran, Menghidupkan Makna." />
+  <meta name="twitter:description" id="tw-desc" content="Sebuah ruang untuk membaca, merenung, memahami, dan menemukan makna melalui tulisan." />
+
+  <!-- Favicon SVG Inline -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23EAF0FF'/%3E%3Cpath d='M22 46C16 36 28 29 21 17C28 21 34 33 22 46Z' fill='%230D47A1'/%3E%3Cpath d='M32 49C25 36 40 28 31 13C40 19 46 35 32 49Z' fill='%231769FF'/%3E%3Cpath d='M42 40C37 31 48 25 41 16C48 21 52 31 42 40Z' fill='%23FFFFFF' stroke='%23BDD0F7' stroke-width='1.5'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Dynamic JSON-LD Schema.org -->
+  <script id="json-ld-schema" type="application/ld+json">{}</script>
+
+  <style>
+    /* =====================================================================
+       1. CSS GLOBAL & DESIGN TOKENS (PREMIUM SOFT NEUMORPHISM)
+       ===================================================================== */
+    :root {
+      --bg-main: #EAF0FF;
+      --bg-alt: #E3EBFF;
+      --surface: #F5F8FF;
+      --surface-glass: rgba(245, 248, 255, 0.84);
+      --primary: #1769FF;
+      --secondary: #2455E8;
+      --luminous: #5BA4FF;
+      --text-main: #101C46;
+      --text-muted: #64748B;
+      --border-soft: rgba(255, 255, 255, 0.88);
+      --border-blue: rgba(23, 105, 255, 0.12);
+
+      /* Soft Neumorphic Shadows */
+      --neu-outer: 7px 7px 18px rgba(143, 164, 205, 0.30), -7px -7px 18px rgba(255, 255, 255, 0.96);
+      --neu-outer-sm: 4px 4px 11px rgba(143, 164, 205, 0.26), -4px -4px 11px rgba(255, 255, 255, 0.94);
+      --neu-outer-lg: 12px 12px 28px rgba(143, 164, 205, 0.36), -12px -12px 28px rgba(255, 255, 255, 0.98);
+      --neu-inset: inset 3px 3px 8px rgba(143, 164, 205, 0.32), inset -3px -3px 8px rgba(255, 255, 255, 0.95);
+      --neu-btn-glow: 0 10px 22px rgba(23, 105, 255, 0.32), 0 3px 8px rgba(36, 85, 232, 0.22), inset 0 1.5px 2px rgba(255, 255, 255, 0.5);
+
+      --orb-bg: linear-gradient(145deg, rgba(255, 255, 255, 0.72), rgba(198, 218, 255, 0.34));
+      --orb-border: rgba(255, 255, 255, 0.92);
+      --orb-accent: rgba(23, 105, 255, 0.25);
+
+      --radius-sm: 14px;
+      --radius-md: 20px;
+      --radius-lg: 26px;
+      --radius-pill: 9999px;
+      --reading-scale: 1;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    html.dark {
+      --bg-main: #0D152B;
+      --bg-alt: #0A1123;
+      --surface: #141F3D;
+      --surface-glass: rgba(20, 31, 61, 0.86);
+      --primary: #3B82FF;
+      --secondary: #2563EB;
+      --luminous: #70A9FF;
+      --text-main: #EEF3FF;
+      --text-muted: #94A3B8;
+      --border-soft: rgba(255, 255, 255, 0.08);
+      --border-blue: rgba(91, 155, 255, 0.22);
+
+      --neu-outer: 7px 7px 18px rgba(5, 9, 20, 0.65), -5px -5px 14px rgba(34, 52, 98, 0.28);
+      --neu-outer-sm: 4px 4px 10px rgba(5, 9, 20, 0.58), -3px -3px 9px rgba(34, 52, 98, 0.25);
+      --neu-outer-lg: 12px 12px 28px rgba(4, 7, 16, 0.75), -8px -8px 22px rgba(34, 52, 98, 0.30);
+      --neu-inset: inset 3px 3px 8px rgba(5, 9, 20, 0.64), inset -2px -2px 7px rgba(34, 52, 98, 0.24);
+      --neu-btn-glow: 0 10px 24px rgba(37, 99, 235, 0.42), inset 0 1.5px 2px rgba(255, 255, 255, 0.3);
+
+      --orb-bg: linear-gradient(145deg, rgba(32, 48, 92, 0.55), rgba(13, 21, 43, 0.32));
+      --orb-border: rgba(112, 169, 255, 0.16);
+      --orb-accent: rgba(59, 130, 255, 0.34);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Fixed Viewport Lock */
+    html, body {
+      width: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font-family: inherit; color: inherit; border: none; background: none; }
+    button { cursor: pointer; }
+
+    /* =====================================================================
+       2. ANIMATED BACKGROUND ORNAMENTS
+       ===================================================================== */
+    .bg-ornaments {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 14% 8%, rgba(23, 105, 255, 0.09), transparent 44%),
+        radial-gradient(circle at 86% 92%, rgba(36, 85, 232, 0.10), transparent 48%);
+    }
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      background: var(--orb-bg);
+      border: 1.5px solid var(--orb-border);
+      box-shadow: var(--neu-outer-lg);
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
+    .orb-1 {
+      width: clamp(200px, 32vw, 390px);
+      height: clamp(200px, 32vw, 390px);
+      top: -110px; left: -100px;
+      border-bottom: 3px solid var(--orb-accent);
+      border-right: 3px solid var(--orb-accent);
+    }
+    .orb-2 {
+      width: clamp(130px, 20vw, 240px);
+      height: clamp(130px, 20vw, 240px);
+      top: 24%; right: -75px;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.55), rgba(140, 178, 255, 0.3));
+      animation-duration: 22s; animation-delay: -6s;
+    }
+    .orb-3 {
+      width: clamp(190px, 28vw, 340px);
+      height: clamp(190px, 28vw, 340px);
+      bottom: -120px; left: -75px;
+      border-top: 3px solid var(--orb-accent);
+      animation-duration: 25s; animation-delay: -10s;
+    }
+    .orb-4 {
+      width: clamp(150px, 22vw, 280px);
+      height: clamp(150px, 22vw, 280px);
+      bottom: -90px; right: -60px;
+      border-top: 3px solid var(--orb-accent);
+      border-left: 3px solid var(--orb-accent);
+      animation-duration: 20s; animation-delay: -4s;
+    }
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(12px, -16px) scale(1.03); }
+    }
+
+    /* =====================================================================
+       3. APP SHELL (FIXED HEADER + MIDDLE VIEW + FIXED BOTTOM TASKBAR)
+       ===================================================================== */
+    .app-viewport {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+    .app-shell {
+      width: 100%;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      background: transparent;
+    }
+
+    /* Persistent Top Header */
+    .app-header {
+      flex-shrink: 0;
+      padding: calc(0.65rem + var(--safe-top)) 1rem 0.65rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      background: var(--surface-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: 0 6px 18px rgba(143, 164, 205, 0.14);
+      z-index: 20;
+    }
+    html.dark .app-header { box-shadow: 0 6px 18px rgba(5, 9, 20, 0.38); }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      min-width: 0;
+    }
+    .brand-squircle {
+      width: 38px;
+      height: 38px;
+      border-radius: 13px;
+      background: var(--surface);
+      box-shadow: var(--neu-outer-sm);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-text strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+      line-height: 1.1;
+    }
+    .brand-text span {
+      display: block;
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+    }
+    .neu-icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: var(--surface);
+      box-shadow: var(--neu-outer-sm);
+      border: 1px solid var(--border-soft);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-main);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, color 0.18s ease;
+    }
+    .neu-icon-btn:hover { color: var(--primary); }
+    .neu-icon-btn:active { box-shadow: var(--neu-inset); transform: scale(0.95); }
+
+    /* Social Bubbles Anchor & Floating Bubbles */
+    .social-anchor {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .neu-icon-btn.is-open {
+      color: var(--primary);
+      box-shadow: var(--neu-inset);
+    }
+    .social-bubbles {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: -4px;
+      width: 118px;
+      height: 112px;
+      pointer-events: none;
+      z-index: 60;
+    }
+    .social-bubble {
+      position: absolute;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 28% 25%, rgba(255, 255, 255, 0.36), rgba(59, 130, 255, 0.16) 55%, rgba(20, 31, 61, 0.72) 100%);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(112, 169, 255, 0.45);
+      box-shadow: 0 8px 20px rgba(4, 7, 16, 0.45), inset 0 1.5px 2px rgba(255, 255, 255, 0.35);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-main);
+      opacity: 0;
+      transform: translate(0, -10px) scale(0.35);
+      transition: opacity 0.28s cubic-bezier(0.22, 1, 0.36, 1), transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      pointer-events: none;
+    }
+    .social-bubble:hover {
+      border-color: var(--luminous);
+      color: var(--luminous);
+      box-shadow: 0 10px 24px rgba(59, 130, 255, 0.45), inset 0 1.5px 2px rgba(255, 255, 255, 0.5);
+    }
+    .social-bubble.bubble-tiktok {
+      top: 0;
+      right: 66px;
+      transition-delay: 0.03s;
+    }
+    .social-bubble.bubble-whatsapp {
+      top: 32px;
+      right: 6px;
+      transition-delay: 0.08s;
+    }
+    .social-bubble.bubble-instagram {
+      top: 66px;
+      right: 54px;
+      transition-delay: 0.13s;
+    }
+    .social-bubbles.open {
+      pointer-events: auto;
+    }
+    .social-bubbles.open .social-bubble {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .social-bubbles.open .bubble-tiktok {
+      transform: translate(0, 0) scale(1);
+      animation: bubbleFloatA 3.2s ease-in-out 0.35s infinite alternate;
+    }
+    .social-bubbles.open .bubble-whatsapp {
+      transform: translate(0, 0) scale(1);
+      animation: bubbleFloatB 3.6s ease-in-out 0.5s infinite alternate;
+    }
+    .social-bubbles.open .bubble-instagram {
+      transform: translate(0, 0) scale(1);
+      animation: bubbleFloatC 3.4s ease-in-out 0.65s infinite alternate;
+    }
+    @keyframes bubbleFloatA {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-2px, -5px) scale(1.04); }
+    }
+    @keyframes bubbleFloatB {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(3px, -4px) scale(1.04); }
+    }
+    @keyframes bubbleFloatC {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(-1px, 4px) scale(1.04); }
+    }
+
+    /* Main SPA Content Area (No outer scrollbar) */
+    .app-main {
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .view-panel {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      padding: 0.85rem 1rem 0.6rem;
+      animation: viewEnter 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .view-panel.no-enter-anim {
+      animation: none;
+    }
+    @keyframes viewEnter {
+      from { opacity: 0; transform: translateY(8px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Internal Vertical Scroll Container (Header & Taskbar Stay Fixed) */
+    .view-scroll {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      -webkit-overflow-scrolling: touch;
+      padding: 0.15rem 0.1rem 1rem;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(23, 105, 255, 0.28) transparent;
+      transform: translateZ(0);
+      backface-visibility: hidden;
+      contain: layout style;
+    }
+    .view-scroll::-webkit-scrollbar { width: 4px; }
+    .view-scroll::-webkit-scrollbar-thumb {
+      background: rgba(23, 105, 255, 0.28);
+      border-radius: 999px;
+    }
+
+    /* Persistent Bottom Taskbar (5 Main Menus) */
+    .app-taskbar-wrap {
+      flex-shrink: 0;
+      padding: 0.35rem 0.8rem calc(0.6rem + var(--safe-bottom));
+      background: transparent;
+      z-index: 20;
+    }
+    .app-taskbar {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.2rem;
+      padding: 0.35rem;
+      border-radius: 26px;
+      background: var(--surface-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: var(--neu-outer);
+      border: 1px solid var(--border-soft);
+    }
+    .tab-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.18rem;
+      padding: 0.45rem 0.15rem;
+      border-radius: 18px;
+      color: var(--text-muted);
+      font-size: 0.63rem;
+      font-weight: 700;
+      position: relative;
+      transition: all 0.22s ease;
+    }
+    .tab-btn svg {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.22s ease;
+    }
+    .tab-btn.active {
+      color: var(--primary);
+      background: var(--bg-main);
+      box-shadow: var(--neu-inset);
+    }
+    .tab-btn.active svg { transform: translateY(-1px) scale(1.06); }
+    .tab-btn:active { transform: scale(0.94); }
+    .tab-badge {
+      position: absolute;
+      top: 3px;
+      right: 16%;
+      min-width: 15px;
+      height: 15px;
+      padding: 0 4px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.56rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tab-badge.hidden { display: none; }
+
+    /* =====================================================================
+       4. COMPONENT STYLES (NEUMORPHIC CARDS, BUTTONS, INPUTS, GRIDS)
+       ===================================================================== */
+    .neu-card {
+      background: var(--surface);
+      border-radius: var(--radius-md);
+      box-shadow: var(--neu-outer-sm);
+      border: 1px solid var(--border-soft);
+    }
+    .neu-inset {
+      background: var(--bg-alt);
+      border-radius: var(--radius-pill);
+      box-shadow: var(--neu-inset);
+      border: 1px solid var(--border-soft);
+    }
+
+    .btn-pill-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.55rem;
+      padding: 0.42rem 0.42rem 0.42rem 1.05rem;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #2B8BFF 0%, #1769FF 55%, #2455E8 100%);
+      color: #FFFFFF;
+      font-size: 0.8rem;
+      font-weight: 700;
+      box-shadow: var(--neu-btn-glow);
+      transition: transform 0.2s ease, filter 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn-pill-primary:active { transform: scale(0.96); }
+    .btn-pill-primary .arrow-dot {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .btn-pill-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.62rem 1.1rem;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      color: var(--text-main);
+      font-size: 0.8rem;
+      font-weight: 700;
+      box-shadow: var(--neu-outer-sm);
+      border: 1px solid var(--border-soft);
+      white-space: nowrap;
+    }
+    .btn-pill-secondary:active { box-shadow: var(--neu-inset); }
+
+    .badge-cat {
+      display: inline-block;
+      padding: 0.22rem 0.6rem;
+      border-radius: var(--radius-pill);
+      background: rgba(23, 105, 255, 0.12);
+      color: var(--primary);
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    html.dark .badge-cat {
+      background: rgba(59, 130, 255, 0.22);
+      color: var(--luminous);
+    }
+
+    /* Home Screen Compact Composition (Fits in 1 Screen) */
+    .home-stack {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 1.05rem;
+      height: 100%;
+      max-width: 540px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .home-hero {
+      text-align: center;
+      padding: 0.25rem 0.2rem;
+    }
+    .home-hero-title {
+      font-size: clamp(1.55rem, 6vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.12;
+      color: var(--text-main);
+    }
+    .home-hero-slogan {
+      font-size: clamp(0.82rem, 3vw, 1rem);
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0.32rem 0 0.42rem;
+    }
+    .home-hero-desc {
+      font-size: clamp(0.8rem, 2.7vw, 0.9rem);
+      color: var(--text-muted);
+      max-width: 440px;
+      margin: 0 auto;
+      line-height: 1.55;
+    }
+    .home-hero {
+      text-align: center;
+      padding: 0.35rem 0.2rem 0.1rem;
+    }
+    .home-hero-title {
+      font-size: clamp(1.38rem, 5.2vw, 1.95rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.12;
+      color: var(--text-main);
+    }
+    .home-hero-slogan {
+      font-size: clamp(0.76rem, 2.8vw, 0.92rem);
+      font-weight: 700;
+      color: var(--primary);
+      margin: 0.2rem 0 0.28rem;
+    }
+    .home-hero-desc {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    /* Search Box Inset */
+    .search-box-wrap { position: relative; }
+    .search-field {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.4rem 0.35rem 0.9rem;
+    }
+    .search-field input {
+      flex: 1;
+      min-width: 0;
+      font-size: 0.84rem;
+      color: var(--text-main);
+      outline: none;
+      padding: 0.35rem 0;
+    }
+    .search-field input::placeholder { color: var(--text-muted); }
+    .search-go {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2B8BFF, #1769FF);
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(23, 105, 255, 0.3);
+    }
+    .search-dropdown {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0; right: 0;
+      z-index: 40;
+      max-height: 220px;
+      overflow-y: auto;
+      padding: 0.5rem;
+      background: var(--surface);
+      border-radius: 18px;
+      box-shadow: var(--neu-outer-lg);
+      border: 1px solid var(--border-soft);
+      display: none;
+    }
+    .search-dropdown.open { display: block; }
+    .search-hit {
+      display: block;
+      width: 100%;
+      text-align: left;
+      padding: 0.55rem 0.7rem;
+      border-radius: 12px;
+      transition: background 0.15s ease;
+    }
+    .search-hit:hover { background: var(--bg-main); }
+    .search-hit strong { display: block; font-size: 0.8rem; color: var(--text-main); }
+    .search-hit span { font-size: 0.68rem; color: var(--text-muted); }
+
+    .home-cta-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.65rem;
+    }
+    .home-cta-row .btn-pill-primary,
+    .home-cta-row .btn-pill-secondary { width: 100%; }
+
+    /* Featured Card on Home */
+    .home-featured {
+      display: grid;
+      grid-template-columns: 106px 1fr;
+      gap: 0.75rem;
+      padding: 0.65rem;
+      align-items: center;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .home-featured:active { transform: scale(0.985); }
+    .home-featured-thumb {
+      width: 106px;
+      height: 106px;
+      border-radius: 16px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .home-featured-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .home-featured h2 {
+      font-size: 0.92rem;
+      font-weight: 800;
+      line-height: 1.28;
+      margin: 0.28rem 0 0.2rem;
+      color: var(--text-main);
+    }
+    .home-featured p {
+      font-size: 0.73rem;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Compact Latest 2-col Row on Home */
+    .mini-section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.35rem;
+    }
+    .mini-section-head h3 { font-size: 0.78rem; font-weight: 800; color: var(--text-main); }
+    .mini-section-head button { font-size: 0.72rem; font-weight: 700; color: var(--primary); }
+
+    /* TWO-COLUMN GRID ON SMARTPHONES (REQUIRED) */
+    .article-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+    .art-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .art-card:active { transform: scale(0.975); }
+    .art-card-cover {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      position: relative;
+      background: var(--bg-alt);
+    }
+    .art-card-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .art-card-body {
+      padding: 0.6rem 0.65rem 0.65rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .art-card-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      line-height: 1.28;
+      color: var(--text-main);
+      margin: 0.35rem 0 0.4rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .art-card-meta {
+      margin-top: auto;
+      font-size: 0.64rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.25rem;
+    }
+
+    /* Sajak Estetik, Elegan & Kontemplatif Card */
+    .sajak-card {
+      position: relative;
+      padding: 1.05rem 0.95rem 0.95rem;
+      border-radius: 22px;
+      background: linear-gradient(155deg, var(--surface) 0%, var(--bg-alt) 100%);
+      box-shadow: var(--neu-outer-sm);
+      border: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.65rem;
+      text-align: left;
+      min-height: 146px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .sajak-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary), var(--luminous), transparent);
+      opacity: 0.78;
+      transition: opacity 0.25s ease;
+    }
+    .sajak-card::after {
+      content: '\201C';
+      position: absolute;
+      top: -0.45rem;
+      right: 0.65rem;
+      font-family: 'Lora', Georgia, serif;
+      font-size: 3.1rem;
+      line-height: 1;
+      color: var(--primary);
+      opacity: 0.11;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+    .sajak-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--border-blue);
+      box-shadow: var(--neu-outer);
+    }
+    .sajak-card:hover::before {
+      opacity: 1;
+    }
+    .sajak-card:hover::after {
+      opacity: 0.19;
+      transform: translateY(2px);
+    }
+    .sajak-card:active {
+      transform: scale(0.978);
+      box-shadow: var(--neu-inset);
+    }
+    .sajak-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+    }
+    .sajak-card-tag {
+      font-size: 0.58rem;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--primary);
+      padding: 0.2rem 0.52rem;
+      border-radius: var(--radius-pill);
+      background: rgba(23, 105, 255, 0.1);
+      border: 1px solid rgba(23, 105, 255, 0.14);
+    }
+    html.dark .sajak-card-tag {
+      color: var(--luminous);
+      background: rgba(59, 130, 255, 0.18);
+      border-color: rgba(112, 169, 255, 0.22);
+    }
+    .sajak-card-mark {
+      font-size: 0.72rem;
+      color: var(--luminous);
+      opacity: 0.72;
+      line-height: 1;
+    }
+    .sajak-card-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 0.92rem;
+      font-weight: 600;
+      font-style: italic;
+      line-height: 1.42;
+      color: var(--text-main);
+      margin: 0.1rem 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .sajak-card-excerpt {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 0.72rem;
+      line-height: 1.5;
+      color: var(--text-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .sajak-card-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+      padding-top: 0.48rem;
+      border-top: 1px solid rgba(100, 116, 139, 0.14);
+      font-size: 0.64rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+    .sajak-card-read {
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+      transition: transform 0.2s ease;
+    }
+    html.dark .sajak-card-read {
+      color: var(--luminous);
+    }
+    .sajak-card:hover .sajak-card-read {
+      transform: translateX(2px);
+    }
+
+    /* Filter Chips Row */
+    .chips-scroll {
+      display: flex;
+      gap: 0.45rem;
+      overflow-x: auto;
+      padding: 0.2rem 0.05rem 0.5rem;
+      scrollbar-width: none;
+      flex-shrink: 0;
+    }
+    .chips-scroll::-webkit-scrollbar { display: none; }
+    .chip-btn {
+      padding: 0.38rem 0.85rem;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 700;
+      box-shadow: var(--neu-outer-sm);
+      border: 1px solid var(--border-soft);
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+    .chip-btn.active {
+      background: linear-gradient(135deg, #2B8BFF, #1769FF);
+      color: #fff;
+      box-shadow: 0 5px 12px rgba(23, 105, 255, 0.28);
+    }
+
+    /* Categories Grid */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+    }
+    .cat-card {
+      text-align: left;
+      padding: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      transition: transform 0.2s ease;
+    }
+    .cat-card:active { transform: scale(0.97); }
+    .cat-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: var(--bg-main);
+      box-shadow: var(--neu-inset);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      margin-bottom: 0.15rem;
+    }
+    .cat-card h3 { font-size: 0.85rem; font-weight: 800; color: var(--text-main); line-height: 1.25; }
+    .cat-card p { font-size: 0.7rem; color: var(--text-muted); line-height: 1.4; }
+    .cat-count { margin-top: auto; padding-top: 0.25rem; }
+
+    /* Article Reading View */
+    .read-progress-track {
+      height: 3.5px;
+      width: 100%;
+      background: rgba(23, 105, 255, 0.12);
+      border-radius: 999px;
+      overflow: hidden;
+      flex-shrink: 0;
+      margin-bottom: 0.55rem;
+    }
+    .read-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), var(--luminous));
+      border-radius: 999px;
+      transition: width 0.08s linear;
+    }
+    .read-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.6rem;
+      flex-shrink: 0;
+    }
+    .ctrl-pill {
+      padding: 0.34rem 0.65rem;
+      border-radius: 11px;
+      background: var(--surface);
+      box-shadow: var(--neu-outer-sm);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .ctrl-pill.active { color: var(--primary); box-shadow: var(--neu-inset); }
+
+    .read-article-cover {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      margin-bottom: 0.9rem;
+      box-shadow: var(--neu-outer-sm);
+    }
+    .read-article-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .read-h1 {
+      font-size: clamp(1.35rem, 4.4vw, 1.95rem);
+      font-weight: 800;
+      line-height: 1.22;
+      margin: 0.55rem 0 0.45rem;
+    }
+    .read-meta {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-bottom: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 0.75rem;
+    }
+    .toc-box {
+      padding: 0.85rem 1rem;
+      border-radius: 16px;
+      background: var(--bg-alt);
+      box-shadow: var(--neu-inset);
+      margin-bottom: 1rem;
+    }
+    .toc-box h4 {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--primary);
+      margin-bottom: 0.4rem;
+    }
+    .toc-box ul { list-style: none; display: grid; gap: 0.3rem; font-size: 0.8rem; }
+    .toc-box button { text-align: left; color: var(--text-main); font-weight: 600; }
+    .toc-box button:hover { color: var(--primary); }
+
+    .prose {
+      font-family: 'Lora', Georgia, serif;
+      font-size: calc(0.98rem * var(--reading-scale));
+      line-height: 1.85;
+      color: var(--text-main);
+      max-width: 68ch;
+      margin: 0 auto;
+    }
+    .prose p { margin-bottom: 1.15em; }
+    .prose h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: calc(1.25rem * var(--reading-scale));
+      font-weight: 800;
+      margin: 1.65em 0 0.55em;
+      color: var(--text-main);
+    }
+    .prose h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: calc(1.06rem * var(--reading-scale));
+      font-weight: 700;
+      margin: 1.35em 0 0.45em;
+      color: var(--primary);
+    }
+    .prose blockquote {
+      margin: 1.35em 0;
+      padding: 0.9rem 1.1rem;
+      border-left: 4px solid var(--primary);
+      border-radius: 0 16px 16px 0;
+      background: var(--bg-alt);
+      box-shadow: var(--neu-inset);
+      font-style: italic;
+    }
+    .prose ul { margin: 0.75em 0 1.25em 1.3em; }
+    .prose li { margin-bottom: 0.4em; }
+
+    .share-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1.4rem 0 1.1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-blue);
+    }
+    .prev-next-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      margin-bottom: 1.4rem;
+    }
+    .pn-btn {
+      padding: 0.7rem 0.8rem;
+      text-align: left;
+      border-radius: 15px;
+      background: var(--surface);
+      box-shadow: var(--neu-outer-sm);
+    }
+    .pn-btn span { font-size: 0.66rem; color: var(--text-muted); font-weight: 700; }
+    .pn-btn p { font-size: 0.75rem; font-weight: 700; color: var(--text-main); margin-top: 0.15rem; }
+
+    /* Toast */
+    #toast {
+      position: fixed;
+      bottom: calc(5.4rem + var(--safe-bottom));
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      z-index: 100;
+      padding: 0.6rem 1.2rem;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, #2B8BFF, #1769FF);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      box-shadow: var(--neu-btn-glow);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Empty State */
+    .empty-box {
+      padding: 2rem 1.2rem;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+    .empty-box h3 { font-size: 1rem; font-weight: 800; margin-bottom: 0.35rem; }
+    .empty-box p { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 1rem; }
+
+    /* =====================================================================
+       5. RESPONSIVE DESKTOP FRAME (>= 768px)
+       ===================================================================== */
+    @media (min-width: 768px) {
+      .app-viewport { padding: 1.25rem; }
+      .app-shell {
+        max-width: 1120px;
+        height: calc(100dvh - 2.5rem);
+        border-radius: 34px;
+        border: 1.5px solid var(--border-soft);
+        box-shadow: var(--neu-outer-lg);
+        background: rgba(234, 240, 255, 0.72);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+      }
+      html.dark .app-shell { background: rgba(13, 21, 43, 0.78); }
+      .view-panel { padding: 1.1rem 1.6rem 0.7rem; }
+      .app-taskbar-wrap { padding: 0.45rem 1.6rem 0.9rem; }
+      .app-taskbar { max-width: 560px; margin: 0 auto; }
+      .article-grid-2 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+      .cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+      .home-stack { justify-content: center; gap: 1rem; }
+      .home-featured { grid-template-columns: 150px 1fr; padding: 0.9rem; }
+      .home-featured-thumb { width: 150px; height: 120px; }
+    }
+    @media (min-width: 1024px) {
+      .article-grid-2 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orb, .view-panel, .social-bubble, .sajak-card, .sajak-card::before, .sajak-card::after, .sajak-card-read { animation: none !important; transition: none !important; }
+    }
+    .prose p,
+.prose li,
+.prose blockquote {
+  text-align: justify;
+  text-justify: inter-word;
+}
+  </style>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('rt_app_theme');
+        var isDark = saved === null ? true : saved === 'dark';
+        document.documentElement.classList.toggle('dark', isDark);
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Animated Translucent Background Ornaments -->
+  <div class="bg-ornaments" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- Fixed Viewport App Container -->
+  <div class="app-viewport">
+    <div class="app-shell">
+
+      <!-- 1. PERSISTENT TOP HEADER -->
+      <header class="app-header">
+        <a href="#home" class="brand" aria-label="Beranda Ruang Tafakkur">
+          <div class="brand-squircle">
+  <img src="logo.png" alt="Logo Ruang Tafakkur" style="width:100%;height:100%;object-fit:contain;border-radius:inherit;">
+</div>
+          <div class="brand-text">
+            <strong>RUANG TAFAKKUR</strong>
+            <span>Amir Ibrahim</span>
+          </div>
+        </a>
+
+        <div class="header-actions">
+          <div class="social-anchor" id="social-menu-anchor">
+            <button type="button" id="header-search-btn" class="neu-icon-btn" aria-label="Media sosial" aria-expanded="false" aria-controls="social-bubbles" title="Media Sosial">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg>
+            </button>
+            <div id="social-bubbles" class="social-bubbles" role="group" aria-label="Tautan Media Sosial" aria-hidden="true">
+              <!-- Ganti placeholder tautan media sosial di bawah ini -->
+              <a id="link-tiktok" href="https://www.tiktok.com/@boim_web" target="_blank" rel="noopener noreferrer" class="social-bubble bubble-tiktok" aria-label="TikTok" title="TikTok">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/></svg>
+              </a>
+              <a id="link-whatsapp" href="https://wa.me/6287846714123?text=Assalamu%27alaikum%2C%20Kak%20Amir%20Ibrahim." target="_blank" rel="noopener noreferrer" class="social-bubble bubble-whatsapp" aria-label="WhatsApp" title="WhatsApp">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0012.04 0C5.45 0 .1 5.35.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 005.75 1.46h.01c6.59 0 11.94-5.35 11.94-11.94 0-3.19-1.24-6.19-3.46-8.39zm-8.48 18.32h-.01a9.86 9.86 0 01-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.84 9.84 0 01-1.51-5.24c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 012.89 6.98c0 5.45-4.43 9.88-9.88 9.88zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+              </a>
+              <a id="link-instagram" href="https://www.instagram.com/ruang_tadabbur_/" target="_blank" rel="noopener noreferrer" class="social-bubble bubble-instagram" aria-label="Instagram" title="Instagram">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+            </div>
+          </div>
+          <button type="button" id="theme-toggle-btn" class="neu-icon-btn" aria-label="Ganti mode gelap atau terang" title="Dark Mode">
+            <svg id="icon-moon" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" style="display:none"><path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/></svg>
+            <svg id="icon-sun" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591 1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- 2. MAIN SPA VIEW CONTAINER -->
+      <main id="app-main" class="app-main"></main>
+
+      <!-- 3. PERSISTENT BOTTOM TASKBAR (5 MENUS) -->
+      <div class="app-taskbar-wrap">
+        <nav class="app-taskbar" aria-label="Navigasi utama">
+          <a href="#home" data-tab="home" class="tab-btn active">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955a1.126 1.126 0 011.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75"/></svg>
+            <span>Beranda</span>
+          </a>
+          <a href="#articles" data-tab="articles" class="tab-btn">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>
+            <span>Artikel</span>
+          </a>
+          <a href="#sajak" data-tab="sajak" class="tab-btn">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10"/></svg>
+            <span>Sajak</span>
+          </a>
+          <a href="#bookmarks" data-tab="bookmarks" class="tab-btn">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z"/></svg>
+            <span>Bookmark</span>
+            <span id="tab-bookmark-badge" class="tab-badge hidden">0</span>
+          </a>
+          <a href="#about" data-tab="about" class="tab-btn">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z"/></svg>
+            <span>Tentang</span>
+          </a>
+        </nav>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* =====================================================================
+       A. KONFIGURASI WEBSITE (SILAKAN UBAH SESUAI KEBUTUHAN)
+       ===================================================================== */
+    const SITE_CONFIG = {
+      name: 'RUANG TAFAKKUR',
+      tagline: 'Merawat Pikiran, Menghidupkan Makna.',
+      description: 'Sebuah ruang untuk membaca, merenung, memahami, dan menemukan makna melalui tulisan.',
+      author: 'Amir Ibrahim',
+      domain: 'https://domain-anda.com',
+      email: 'email-anda@domain.com', // Placeholder
+      whatsapp: '6280000000000', // Placeholder
+      socials: {
+        tiktok: 'https://www.tiktok.com/@boim_web',
+        whatsapp: 'https://wa.me/6287846714123?text=Assalamu%27alaikum%2C%20Kak%20Amir%20Ibrahim.',
+        instagram: 'https://www.instagram.com/ruang_tadabbur_/',
+        youtube: 'https://www.youtube.com/@Falyatadabbar',
+      },
+      categories: [
+        { id: 'Keislaman', desc: 'Hikmah wahyu, adab, dan spiritualitas yang menenangkan.' },
+        { id: 'Refleksi Kehidupan', desc: 'Jeda sejenak membaca perjalanan, luka, dan syukur.' },
+        { id: 'Pendidikan', desc: 'Belajar sepanjang hayat, karakter, dan ekosistem ilmu.' },
+        { id: 'Pemikiran dan Opini', desc: 'Catatan kritis mengenai isu masa kini secara jernih.' },
+        { id: 'Sosial dan Budaya', desc: 'Dinamika masyarakat, empati, dan kearifan lokal.' },
+        { id: 'Literasi dan Pengetahuan', desc: 'Ulasan buku, membaca mendalam, dan tradisi menulis.' },
+      ],
+    };
+
+    /* Generator Cover SVG Data-URI Ringan & Tajam (Tanpa Link Eksternal) */
+    function makeCoverSVG(c1, c2, label) {
+      const safeLabel = String(label).replace(/[<>&"']/g, '');
+      const svg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='${c1}'/><stop offset='100%' stop-color='${c2}'/></linearGradient></defs><rect width='640' height='400' fill='url(%23g)'/><circle cx='540' cy='70' r='170' fill='rgba(255,255,255,0.12)'/><circle cx='540' cy='70' r='115' fill='none' stroke='rgba(255,255,255,0.28)' stroke-width='2' stroke-dasharray='8 8'/><circle cx='90' cy='360' r='150' fill='rgba(255,255,255,0.10)'/><text x='36' y='356' fill='rgba(255,255,255,0.92)' font-family='Plus Jakarta Sans,sans-serif' font-size='26' font-weight='700'>${safeLabel}</text></svg>`;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    /* =====================================================================
+       B. DATA ARTIKEL MANUAL (TANPA DATABASE)
+       Untuk menambah artikel baru di VS Code, cukup salin satu objek {...}
+       di dalam array ARTICLES di bawah ini.
+       ===================================================================== */
+    const ARTICLES = [
+    {
+        id: 'art-03',
+        slug: 'lupa-niat-saat-puasa-rajab-bolehkah-berniat-di-pagi-hari',
+        title: 'Lupa Niat saat Puasa Rajab, Bolehkah Berniat di Pagi Hari? ',
+        category: 'Fikih & Ibadah',
+        excerpt: 'Penjelasan fikih Syafi’iyah tentang hukum melaksanakan niat puasa Rajab di pagi hari bagi seseorang yang lupa berniat pada malam hari, beserta ketentuan dan syarat keabsahannya. ',
+        cover: 'rajab.jpg',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2026-12-11',
+        readingTime: '5 mnt ',
+        featured: true,
+        tags: ['Puasa Rajab', 'Niat Puasa', 'Niat Puasa', 'Fikih'],
+        content: [
+          { type: 'p', text: 'Niat adalah bagian terpenting dalam setiap ibadah. Niat juga dapat mengubah beberapa arah perbuatan menjadi berputar balik. Perbuatan baik manapun akan tidak dianggap benar manakala niatnya keliru. Ada juga yang justru gagal total dan tak dianggap gara-gara niatnya belum dilakukan.' },
+          { type: 'p', text: 'Tak sedikit ulama mengatakan bahwa niat merupakan pokok dalam semua perbuatan. Tanpa niat, lenyaplah arah tujuan dan maksudnya serta tak dapat meraih keutamaan di baliknya. Landasan dari keharusan niat dalam sebuah perbuatan adalah hadis Rasulullah SAW Berikut:' },
+          { type: 'p', text: 'إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ وَإنَّمَا لِكُلِّ امْرِىءٍ مَا نَوَى' },
+          { type: 'quote', text: 'Artinya: “Sesungguhnya amal itu tergantung pada niatnya, sedangkan setiap orang akan mendapatkan sesuai dengan yang diniatkannya.” (HR. Bukhari dan Muslim)' },
+          { type: 'p', text: 'Menyerap pemahaman hadis ini, beberapa perbuatan akan ternilai baik apabila niatnya baik, dan akan ternilai buruk apabila niatnya buruk. Ada juga yang gara-gara tidak adanya niat, justru perbuatan itu menjadi hampa tak bernilai apapun, misalnya puasa.' },
+          { type: 'p', text: 'Sudah kita ketahui bahwa niat merupakan bagian rukun puasa. Tentunya tak boleh ditinggalkan karena rukun merupakan bagian dari sebuah ibadah. Ketika salah satu rukun ibadah tidak terlaksana, niscaya ibadahnya tidak sah dan tidak bernilai apa-apa. Jadi, dengan alasan apapun, rukun berupa niat tetap tidak boleh ditinggalkan dalam suatu ibadah.' },
+          { type: 'p', text: 'Namun demikian, niat dalam ibadah puasa tidak seperti yang dilakukan dalam ibadah lainnya. Pada umumnya, niat dilakukan bersamaan dengan perbuatannya. Seperti shalat, zakat, whudu, dan lainnya. Niat dalam shalat dilakukan ketika kita mulai mengerjakan shalat, niat dalam whudu dilakukan ketika kita sudah mempraktikkan whudu, begitupun seterusnya. Sedangkan dalam ibadah puasa, niat mempunyai aturan tersendiri.' },
+          { type: 'p', text: 'Niat dalam ibadah puasa harus dilakukan di malam hari, bukan ketika kita sudah memulai puasa (saat terbitnya fajar), jika tidak, maka puasanya tidak dianggap sah. Ketentuan ini berasal dari hadis Nabi SAW sebagai berikut:' },
+          { type: 'p', text: 'مَنْ لَمْ يُبَيِّتْ الصِّيَامَ قَبْلَ الْفَجْرِ فَلَا صِيَامَ لَهُ' },
+          { type: 'quote', text: 'Artinya: “Barang siapa yang tidak menginapkan niat puasa (niat dimalam hari) sebelum terbit fajar, maka tidak ada puasa yang dianggap baginya.” (HR. Imam Ahmad).' },
+          { type: 'p', text: 'Hadis inilah yang menginstruksikan agar semua orang yang mau berpuasa hendaknya mengucapkan niat di dalam hati sejak malam hari. Jika sampai terbitnya fajar masih belum berniat juga, maka puasanya tidaklah sah.' },
+          { type: 'p', text: 'Namun, hadis ini ternyata tidak se umum seperti yang terlihat pada teksnya. Dalam kitab-kitab fikih, ulama masih menjelaskan lanjut tentang hadis ini terkait aplikasinya. Mari kita renungkan bersama kutipan berikut:' },
+          { type: 'p', text: 'الثاني: تبييتُ النيةِ لِكلِّ يومٍ، وهذا في كل صومٍ مفروضٍ، ويُكتفى في النفلِ بِنِيَّةٍ في النهارِ قَبْلَ الزوالِ، بشرطِ انتفاءِ المَوانعِ قَبْلَها' },
+          { type: 'quote', text: 'Artinya: “Syarat puasa yang kedua iyalah: menginapkan niat setiap hari, syarat ini dalam semua puasa fardhu. Dan sudah dianggap cukup dalam puasa sunah dengan berniat disiang hari sebelum zawal (tergelincirnya matahari), dengan syarat tidak melakukan pencegah keabsahan puasa sebelumnya.” (Sirajuddin al-Bulqiny, at-Tadrib Fil Fiqh as-Syafi’i, Maktabah Syamilah, Jilid 1, Halaman 341.).' },
+          { type: 'p', text: 'Dari penjelasan Syaikh Sirajuddin ini, dapat kita pahami bahwa keharusan melaksanakan niat puasa di malam hari khusus dalam puasa fardhu, sedangkan dalam puasa sunah masih diperbolehkan untuk berniat di pagi hari selama  matahari belum tergelincir (belum masuk waktu dzuhur).' },
+          { type: 'p', text: 'Namun demikian, sangat penting digarisbawahi bahwa dalam mengikuti ketentuan ini ada beberapa hal yang harus diperhatikan, yaitu harus tidak melakukan hal-hal yang dapat menyebabkan tidak sahnya puasa, seperti makan, minum, atau yang lainnya. Artinya, jika setelah waktu Subuh masuk, ia belum niat, lalu ia minum atau makan, maka dalam kasus tersebut niatnya sia-sia, tetap tidak dianggap puasa.' },
+          { type: 'p', text: 'Dalam kitab Raudhah at-Thalibin terdapat keterangan yang langsung menekankan bahwa diperbolehkan melaksanakan puasa sunah dengan melakukan niat intinya sebelum masuk waktu dzuhur. Berikut teksnya yang singkat:' },
+          { type: 'p', text: 'فَرْعٌ: يَصِحُّ صَوْمُ النَّفْلِ بِنِيَّةٍ قَبْلَ الزَّوَالِ' },
+          { type: 'quote', text: 'Artinya: “Sah hukumnya berpuasa sunah dengan melaksanakan niatnya sebelum matahari tergelincir.” (Abu Zakariya an-Nawawi, Raudhah at-Thalibin, Maktabah Syamilah, jilid 2, Halaman 352.).' },
+          { type: 'p', text: 'Kesimpulannya, dalam setiap puasa sunah seperti puasa Rajab, puasa Senin, Kamis, atau yang lainnya, diperbolehkan melakukan niat puasa di pagi hari hingga masuk waktu dzuhur selama ia tidak melaksanakan hal-hal yang dapat membatalkan puasa.' },
+          { type: 'p', text: 'Jadi, bagi orang yang lupa niat di malam hari saat sahur, tidak langsung dinyatakan puasanya tidak sah. Kesempatan untuk berpuasa masih ada karena waktu pelaksanaan niat masih diperpanjang hingga esok harinya sampai tergelincirnya matahari.' },
+          { type: 'p', text: 'Namun yang sangat perlu diperhatikan adalah, mereka belum melakukan apapun yang dapat menyebabkan puasanya batal, seperti makan, minum, atau lainnya. Adapun apabila dipagi hari mereka sudah melakukan hal-hal yang dapat membatalkan puasa, maka sudah tidak ada kesempatan lagi untuk berpuasa di hari itu. Wallahu A’lam.' },
+        ],
+      },
+    {
+        id: 'art-02',
+        slug: 'ketika-dakwah-menjadi-konten',
+        title: 'Ketika Dakwah Menjadi Konten, Apa yang Harus Dijaga?',
+        category: 'Dakwah & Keislaman',
+        excerpt: 'Dakwah di era digital harus tetap menjaga niat, adab, dan tujuan agar tidak kehilangan ruh ibadahnya.',
+        cover: 'dakwah.png',
+        author: 'Amir Ibrahim',
+        publishedAt: '2026-12-21',
+        readingTime: '7 mnt',
+        featured: true,
+        tags: ['Dakwah', 'Konten Digital', 'Niat', 'Adab'],
+        content: [
+          { type: 'p', text: 'Perkembangan media digital benar-benar telah mengubah banyak wajah kehidupan. Banyak ragam kegiatan yang kian berganti gaya tergerus kecanggihan teknologi, salah satunya adalah kegiatan dakwah.' },
+          { type: 'p', text: 'Dakwah yang dulunya disampaikan secara klasik, dari mimbar ke mimbar, majlis ke majlis, kini sudah berpindah ke layar-layar kecil dalam genggaman tangan. Di era modern, dakwah sudah bukan sesuatu yang rumit, ia bisa dituangkan dalam bentuk postingan video pendek, story, kutipan singkat, bahkan sekedar caption.' },
+          { type: 'p', text: 'Di satu sisi, perkembangan ini merupakan keunggulan dan kesempatan untuk menyampaikan dakwah dengan lebih mudah, memberikan peluang bagi siapapun untuk menyebarkan ilmu agama tanpa perlu menggelar acara atau membentuk majlis lainnya.' },
+          { type: 'p', text: 'Hanya dengan satu kali klik, dakwah dalam konten dapat disaksikan oleh jutaan orang di seluruh dunia, bahkan bisa diputar berulang selama konten belum dihapus. Namun, di sisi lain hal ini justru menjadi tanda tanya, ketika dakwah menjadi konten, apa yang harus dijaga agar ia tidak kehilangan ruhnya?' },
+          { type: 'p', text: 'Dakwah bukanlah sekedar aktivitas biasa, dakwah merupakan kegiatan ibadah dengan dalil yang jelas dalam Al-Qur’an. Tepatnya pada surat an-Nahl, Allah Berfirman: ' },
+          { type: 'p', text: 'اُدْعُ اِلٰى سَبِيْلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ وَجَادِلْهُمْ بِالَّتِيْ هِيَ اَحْسَنُ' },
+          { type: 'quote', text: 'Artinya: “Serulah (manusia) ke jalan Tuhanmu dengan hikmah dan pengajaran yang baik serta debatlah mereka dengan cara yang lebih baik.” (QS. An-Nahl [16]: 125.).' },
+          { type: 'p', text: 'Lewat ayat ini, allah menyerukan kepada hamba-Nya untuk senantiasa mengajak yang lain pada kebaikan dan kembali ke jalan Allah. Mengajak yang dimaksud bukanlah dalam bentuk paksaan atau dengan kekerasan, melainkan dengan perkataan-perkataan lembut dan motivasi yang baik, ajakan semacam ini kemudian terkenal dengan sebutan dakwah.' },
+          { type: 'p', text: 'Jadi, dakwah bukanlah sekedar kegiatan biasa, melainkan sebuah ibadah yang juga mempunyai hal-hal yang penting untuk dijaga. Mulai dari cara menyampaikan, apa yang disampaikan, dan yang paling penting adalah niatnya, yaitu untuk menyebarkan ilmu agama.' },
+          { type: 'p', text: 'Oleh karena itu, dakwah seharusnya tidak sesimpel yang kita pikirkan tatkala membuat konten, akan tetapi harus disertai kebijaksanaan dalam mengedit isi kontennya sesuai kebenaran, agar dakwah tidak berubah dari tujuan awal, yaitu menyebarkan ilmu agama.' },
+          { type: 'p', text: 'Yang ditakutkan adalah, ketika dakwah masuk ke dunia konten, pendakwah akan tergoda untuk mengejar angka seperti views, likes, share, dan viralitas. Dari sinilah dakwah mulai berubah, dari ibadah menjadi sebuah pertunjukan. Tak lagi mengejar hidayah, tapi mencari perhatian. Bukan lagi tentang ikhlas, tapi tentang riya’ yang sudah melampaui batas.' },
+          { type: 'p', text: 'Ketika sudah seperti ini, maka ruh daripada dakwah sudah hilang. Dakwah tak lagi menjadi ibadah, justru menjadi perbuatan yang tak lagi bernilai benar. Senada dengan yang sampaikan oleh Rasulullah SAW yang kemudian dijadikan kutipan oleh Imam Az-Zarnuji dalam kitab Ta’lim al-Muta’allim:' },
+          { type: 'p', text: 'كم من عمل يتصور بصورة أعمال الدنيا ويصير بحسن النية من أعمال الآخرة، وكم من عمل يتصور بصورة أعمال الآخرة ثم يصير من أعمال الدنيا بسوء النية.' },
+          { type: 'quote', text: 'Artinya: “Banyak amal perbuatan yang berbentuk perbuatan dunia namun menjadi perbuatan akhirat disebabkan baiknya niat. Dan banyak amal perbuatan yang berbentuk perbuatan akhirat namun menjadi perbuatan dunia disebabkan jeleknya niat.” (Az-Zarnuji, Ta’lim Muta’allim, jilid 1, hal. 68).' },
+          { type: 'p', text: 'Dari kutipan diatas kita faham, bahwa niat benar-benar yang paling penting untuk diperhatikan karena dapat mengubah arah suatu perbuatan. Kita tidak hanya perlu melakukan hal-hal baik, tetapi juga perlu untuk menjaga agar sesuatu yang kita anggap baik tidak salah arah hanya karena keliru dalam mengaplikasikan niat. Seperti yang sudah kita ketahui bersama dari hadis nabi berikut:' },
+          { type: 'p', text: 'إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى' },
+          { type: 'quote', text: 'Artinya: “Sesungguhnya setiap perbuatan itu tergantung pada niatnya, dan setiap orang akan mendapatkan apa yang dia niatkan.” (HR. Imam Bukhari dan Muslim).' },
+          { type: 'p', text: 'Di era konten, niat sangat perlu untuk lebih diperhatikan karena mudah bercampur, antara ingin menyebarkan kebaikan atau ingin dikenal, antara ingin bermanfaat dan ingin dipuji. Di sinilah muhasabah itu penting, untuk meyakinkan bahwa niat kita dalam dakwah adalah untuk menyebarkan ilmu agama karena Allah, bukan sekedar popularitas.' },
+          { type: 'p', text: 'Selain yang disebutkan diatas, sangat penting juga untuk diperhatikan dalam berdakwah adalah tatakrama dakwah. Dari awal sudah sempat disinggung bahwa dakwah harus dengan perkataan lembut atau cara halus lainnya.' },
+          { type: 'p', text: 'Dakwah bukan arena untuk saling menjatuhkan, bukan pula panggung untuk saling merendahkan dan mengangkat derajat diri, melainkan aksi menyebarkan ilmu agama, merangkul mereka yang masih dalam kesesatan, dan mengajaknya menjadi pribadi yang lebih baik. Mari kita merenung bersama lewat ayat berikut:' },
+          { type: 'p', text: 'فَقُوْلَا لَهٗ قَوْلًا لَّيِّنًا لَّعَلَّهٗ يَتَذَكَّرُ اَوْ يَخْشٰى' },
+          { type: 'quote', text: 'Artinya: “Berbicaralah kamu berdua kepadanya (Fir‘aun) dengan perkataan yang lemah lembut, mudah-mudahan dia sadar atau takut.” (QS. Thaha, [20]: 44).' },
+          { type: 'p', text: 'Pada ayat tersebut, Allah memerintahkan nabi Musa dan nabi Harun untuk berbicara kepada Fir’aun dengan lemah lembut. Jika kepada manusia seperti Fir’aun saja masih perintahkan berbicara dengan baik, maka apalagi kepada sesama orang muslim. Ayat tersebut dapat menjadi dalil dan gambaran akan seperti apa tata krama yang harus dipakai dalam berdakwah.' },
+          { type: 'p', text: 'Dakwah yang dikemas dengan konten-konten kasar mungkin viral dan lebih menarik perhatian banyak penonton, namun seringkali kehilangan keberkahannya lantaran tidak sesuai dengan apa yang diajarkan oleh agama.' },
+          { type: 'p', text: 'Jadi, kesimpulan dari ungkapan diatas adalah, ketika dakwah sudah berbentuk postingan konten, maka bagaimana caranya agar dakwah tidak berubah dari tujuan awalnya. Niat dan tata krama dakwah sangat perlu diperhatikan agar dakwah tidak kehilangan ruhnya.' },
+          { type: 'p', text: 'Dakwah tetaplah wadah untuk menyebarkan ilmu agama, menyerukan kebaikan, dan untuk membantu banyak orang dari ragam kerumitan. Tidak untuk memviralkan dan menjunjung diri sendiri ataupun menjatuhkan orang lain. Konten boleh dilihat banyak orang, tetapi niat harus tetap tertutup rapi dalam hati. Dengan begitu, dakwah akan bernilai ibadah dan tidak akan kehilangan ruhnya. Wallahu A’lam.' },
+        ],
+      },  
+    {
+        id: 'art-01',
+        slug: 'hukum-fomo-dalam-islam',
+        title: 'Hukum FOMO dalam Islam: Antara Semangat Berlomba dalam Kebaikan dan Bahaya Hasad',
+        category: 'Akhlak & Tasawuf',
+        excerpt: 'Memahami FOMO dalam perspektif Islam, antara semangat berlomba dalam kebaikan (ghibthah) dan bahaya penyakit hati berupa hasad.',
+        cover: 'fomo.jpg',
+        author: 'Amir Ibrahim',
+        publishedAt: '2026-12-20',
+        readingTime: '6 mnt',
+        featured: true,
+        tags: ['FOMO', 'Hasad', 'Ghibthah', 'Akhlak Islam'],
+        content: [
+          { type: 'p', text: 'Di era media sosial hari ini, hampir setiap orang pernah merasakan apa yang disebut Fear of Missing Out (FOMO), yaitu perasaan takut tertinggal dari orang lain. Ketika melihat teman berhasil meraih prestasi, membeli barang baru, melanjutkan studi, menikah, membangun usaha, atau sekadar menikmati liburan yang tampak menyenangkan, muncul kegelisahan dalam hati: “Mengapa aku belum sampai di sana?”' },
+          { type: 'p', text: 'FOMO adalah fenomena hati. Ia lahir dari kecenderungan manusia untuk terus membandingkan dirinya dengan orang lain. Islam tidak menutup mata terhadap kecenderungan ini. Namun, Islam memberikan arah yang jelas, agar semangat mengejar sesuatu tidak berubah menjadi penyakit yang justru berdampak negatif.' },
+          { type: 'p', text: 'Pada dasarnya, FOMO bukanlah sesuatu yang selalu dilarang. Namun, ia bisa menjadi terlarang apabila diterapkan dengan cara yang salah. Sebab, FOMO dapat dilatarbelakangi oleh semangat berlomba dalam kebaikan atau hasad, dimana batas antara keduanya sangatlah tipis. Oleh karena itu, penting bagi kita untuk memahami perbedaannya.' },
+          { type: 'p', text: 'Dalam Al-Qur\'an, Allah Swt. berfirman:' },
+          { type: 'p', text: 'وَفِي ذَٰلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ' },
+          { type: 'quote', text: 'Artinya: “Dan untuk yang demikian itu hendaknya orang-orang berlomba-lomba.” (QS. Al-Muthaffifin: 26)' },
+          { type: 'p', text: 'Terkait ayat ini, dalam kitab Tafsir Al-Jalalain dijelaskan bahwa seseorang hendaknya memiliki semangat untuk berlomba-lomba dalam urusan ketaatan kepada Allah. Hal ini menunjukkan bahwa Islam tidak melarang seseorang bersaing dengan orang lain selama persaingan tersebut berada dalam ranah ketaatan. Bahkan, sikap seperti ini justru dianjurkan. Ketika seseorang tidak ingin kalah dalam pencapaian kebaikan yang diraih orang lain, lalu berusaha melakukan kebaikan yang sama agar memperoleh kedudukan yang setara atau bahkan lebih baik, maka usaha tersebut dapat bernilai pahala.' },
+          { type: 'p', text: 'Menurut Mujāhid bin Jabr, ayat di atas memiliki makna yang senada dengan firman Allah dalam Surah Ash-Shaffat ayat 61:' },
+          { type: 'p', text: 'لِمِثْلِ هٰذَا فَلْيَعْمَلِ الْعٰمِلُوْنَ' },
+          { type: 'quote', text: 'Artinya: “Untuk (kemenangan) seperti ini, hendaklah beramal (di dunia) orang-orang yang mampu beramal.” (QS. Ash-Shaffat: 61)' },
+          { type: 'p', text: 'Dari ayat ini dapat dipahami bahwa keinginan untuk menyamai atau bahkan mengungguli orang lain tidak boleh berhenti pada angan-angan semata, melainkan harus diwujudkan melalui amal dan usaha yang nyata.' },
+          { type: 'p', text: 'Berdasarkan dalil-dalil tersebut, kita tidak takut lagi untuk berusaha menjadi lebih baik dari orang lain, lebih sukses, lebih berpenghasilan, dan mencapai berbagai bentuk kebaikan lainnya. Namun, kita harus bijak dalam mengarahkan keinginan tersebut agar tidak berubah menjadi sesuatu yang bernilai buruk, melainkan menjadi sarana untuk mendekatkan diri kepada Allah.' },
+          { type: 'p', text: 'Penegasan mengenai hal ini juga terdapat dalam Surah Al-Baqarah ayat 148:' },
+          { type: 'p', text: 'وَلِكُلٍّ وِّجْهَةٌ هُوَ مُوَلِّيْهَا فَاسْتَبِقُوا الْخَيْرٰتِ' },
+          { type: 'quote', text: 'Artinya: “Bagi setiap umat ada kiblat yang dia menghadap ke arahnya. Maka berlomba-lombalah dalam berbagai kebajikan.” (QS. Al-Baqarah: 148)' },
+          { type: 'p', text: 'Ayat ini menunjukkan bahwa Islam mengenal kompetisi. Namun, objek kompetisinya berbeda. Jika dunia modern sering mendorong manusia merasa tertinggal ketika melihat pencapaian dan kesuksesan orang lain, maka Al-Qur\'an mengarahkan agar perasaan tidak mau kalah itu disalurkan melalui jalan yang benar, serta diwujudkan dengan cara-cara yang diajarkan oleh agama.' },
+          { type: 'p', text: 'Misalnya, ketika melihat orang lain sukses dalam hal kekayaan, kita juga ingin mencapai kesuksesan yang serupa. Akan tetapi, tujuan yang melatarbelakanginya bukan sekadar ingin menyaingi mereka, melainkan agar kekayaan tersebut dapat digunakan untuk melakukan lebih banyak kebaikan dan memberi manfaat yang lebih luas.' },
+          { type: 'p', text: 'Namun, tidak semua bentuk FOMO dapat dibenarkan. Ada kalanya perasaan tidak ingin tertinggal berubah menjadi sesuatu yang tercela, yaitu ketika seseorang tidak lagi berfokus pada kebaikan yang ingin ia raih, melainkan sibuk melihat nikmat yang dimiliki orang lain dan berharap ia dapat mengunggulinya agar nikmat orang lain redup dikalahkan olehnya.' },
+          { type: 'p', text: 'Dalam kajian kitab Taysirul Khalaq, keadaan seperti ini disebut hasad yang tidak diperbolehkan. Para ulama menjelaskan definisi hasad sebagai berikut:' },
+          { type: 'p', text: 'هي تمني زوال النعمة عن الغير، وأما تمني مثل ما للغير فيسمى غبطة، وليست مذمومة بل هي مطلوبة، لأنها سبب لاكتساب الخصال الحميدة.' },
+          { type: 'quote', text: 'Artinya: "Hasad adalah menginginkan hilangnya nikmat dari orang lain. Adapun menginginkan nikmat yang serupa dengan yang dimiliki orang lain disebut ghibthah. Ghibthah bukanlah sesuatu yang tercela, bahkan dianjurkan, karena menjadi sebab diperolehnya sifat-sifat yang baik." (Lihat, Syekh Hafidz Hasan Al-Mas\'udi, Taysir al-Khallaq, Juz 1, Hal 42).' },
+          { type: 'p', text: 'Dari penjelasan ini dapat dipahami bahwa yang menyebabkan FOMO menjadi terlarang bukan terletak pada keinginan untuk menjadi unggul atau menyamai orang lain, melainkan pada alasan di balik keinginan tersebut. Apakah kita ingin menjadi unggul karena mencintai kebaikan, atau karena tidak rela melihat orang lain lebih unggul dari kita? Sebab terkadang seseorang tidak benar-benar menginginkan kesuksesan, ia hanya ingin menjadi pusat perhatian. Ia merasa puas bukan ketika dirinya berhasil, tetapi ketika orang lain tidak lagi mendapatkan sorotan. Ketika perasaan seperti ini muncul, maka yang sedang bekerja di dalam hati bukan lagi semangat berlomba dalam kebaikan, melainkan bibit-bibit hasad yang harus diwaspadai.' },
+          { type: 'p', text: 'Dari sini juga kita tau bahwa jika keinginannya hanya sekedar ingin sama seperti orang lain, maka tidak dikategorikan hasad, melainkan hal tersebut adalah Ghibthah yang dianjurkan. Oleh karena itu, seorang mukmin seharusnya lebih banyak menumbuhkan ghibthah daripada hasad. Ketika melihat orang lain memperoleh ilmu yang luas, rezeki yang lapang, atau kedudukan yang baik, yang muncul dalam dirinya bukanlah keinginan agar nikmat tersebut dicabut, melainkan harapan agar Allah juga memberikan karunia yang serupa kepadanya sehingga ia dapat menggunakannya dalam jalan yang baik.' },
+          { type: 'p', text: 'Makna inilah yang sejalan dengan perkataan Fudhail bin \'Iyadh rahimahullah:' },
+          { type: 'p', text: 'المؤمن يغبط والمنافق يحسد' },
+          { type: 'quote', text: 'Artinya: "Seorang mukmin memiliki ghibthah, sedangkan seorang munafik memiliki hasad." (Lihat, Imam Ghazali, Ihya’ Ulumiddin, Juz 3, Hal 189)' },
+          { type: 'p', text: 'Hadis ini mengajarkan kepada kita untuk melakukan refleksi terhadap hati masing-masing. Ketika melihat keberhasilan orang lain, apa yang sebenarnya kita rasakan? Apakah kita ikut senang dan terdorong untuk memperbaiki diri, atau justru merasa sempit dan berharap keberhasilan itu tidak lagi berada di tangan mereka? Jawaban atas pertanyaan tersebut dapat menjadi cermin yang menunjukkan ke mana arah hati kita sebenarnya.' },
+          { type: 'p', text: 'Lebih dari itu, hasad bukan hanya merugikan orang lain, tetapi juga merugikan pelakunya sendiri. Rasulullah Saw. bersabda:' },
+          { type: 'p', text: 'إِيَّاكُمْ وَالْحَسَدَ، فَإِنَّ الْحَسَدَ يَأْكُلُ الْحَسَنَاتِ كَمَا تَأْكُلُ النَّارُ الْحَطَبَ' },
+          { type: 'quote', text: 'Artinya: "Jauhilah oleh kalian sifat dengki, karena sesungguhnya dengki itu memakan kebaikan seperti api memakan kayu bakar." (HR. Abu Dawud). ' },
+          { type: 'p', text: 'Betapa ruginya seseorang yang telah bersusah payah mengumpulkan amal saleh, namun kemudian pahala-pahala tersebut terkikis oleh penyakit hati yang terus dipeliharanya. Karena itu, ketika muncul perasaan FOMO dalam diri kita, hendaknya kita segera memeriksa arahnya. Jika perasaan tersebut mendorong kita untuk berusaha menjadi lebih baik dan lebih dekat kepada Allah, maka ia dapat bernilai kebaikan. Namun jika yang muncul adalah rasa tidak senang terhadap nikmat yang diberikan Allah kepada orang lain, maka saat itulah FOMO telah bergeser menjadi hasad yang dilarang oleh syariat. Wallahu A’lam Bisshawab.' },
+        ],
+      },
+      
+      
+    ];
+
+    /* =====================================================================
+       B2. DATA SAJAK, PUISI & TULISAN REFLEKTIF MANUAL
+       (Data contoh untuk memudahkan penambahan/pengeditan tulisan di Sajak)
+       ===================================================================== */
+    const SAJAK_ITEMS = [
+    {
+        id: 'sajak-02',
+        slug: 'desember-ruang-tunggu-bagi-segala-yang-belum-selesai',
+        title: 'Desember: Ruang Tunggu bagi Segala yang Belum Selesai',
+        author: 'Amir Ibrahim',
+        body: [
+'Di penghujung tahun, Desember duduk sebagai ruang tunggu, ',
+'menampung segala yang tak sempat kita tuntaskan sepanjang waktu. ',
+'Ada mimpi yang masih terlipat di laci-laci harapan, ',
+'ada doa yang belum menemukan jalan menuju kenyataan. ',
+'Kita pernah berlari mengejar sesuatu yang kita sebut bahagia, ',
+'meski tak jarang tersandung oleh kehendak dan kecewa. ',
+'Ada pertemuan yang hanya menyisakan nama, ',
+'ada perpisahan yang bahkan waktu tak mampu menerjemahkannya. ',
+'Kalender perlahan kehilangan lembar demi lembar, ',
+'sementara beberapa luka masih enggan benar-benar pudar. ',
+'Kita menyimpan begitu banyak kata di balik diam, ',
+'dan membiarkan penyesalan tumbuh tanpa pernah menemukan makam. ',
+'Desember, jangan buru-buru mengakhiri cerita; ',
+'masih ada diri yang belum selesai berdamai dengan masa lalunya. ',
+'Sebab tidak semua yang tertunda berarti sia-sia, ',
+'barangkali sebagian memang sedang diajarkan untuk tiba pada waktunya. ',
+'Dan jika esok Januari mengetuk pintu kehidupan, ',
+'biarkan ia datang tanpa janji tentang kesempurnaan. ',
+'Kita hanya ingin melanjutkan perjalanan—',
+'dengan hati yang lebih lapang, meski belum sepenuhnya disembuhkan. ',
+        ],
+      },  
+    {
+        id: 'sajak-01',
+        slug: 'secercah-sinar-dari-arah-fajar',
+        title: 'Secerah sinar dari Arah Fajar',
+        author: 'Amir Ibrahim',
+        body: [
+          'Ditengah kegaduhan perkembangan alam, saat semua buta dengan arahnya, bahkan lentera akhlak mulai lenyap tahap demi tahap, terdapat secercah  sinar yang masih mampu menerangi namun tidak menyilaukan, dari ufuk timur kecamatan kokop bagian ujung, berdirilah pesantren salaf yang selalu siap membekali ahli-ahlinya untuk menghadapi carut-marut kehidupan, di Pondok Pesantren Al Hikmah Darussalam, santri tidak hanya berfokus pada tujuan akhirat, melainkan juga dibimbing bagaimana cara memposisikan diri ditengah dunia yang sedang sakit, sehingga tidak tergerus oleh kebiasaan buruk yang telah menyeruak dimana-mana.',
+          'Dalam kedamaian malam menjelang fajar, gebrakan lirih di lemari kayu sudah terdengar suara santri dibangunkan, disaat kebanyakan orang masih larut dalam mimpinya, santri sudah bersujud mengadu pada Tuhannya, memintakan solusi dari yang sedang dihadapi, memperbaiki apa yang sudah terjadi, dan memohonkan yang terbaik untuk suatu hari nanti, untuk dirinya sendiri, keluarga, dan orang lain yang ia kehendaki.',
+          'Di pesantren itu, santri akan mengikuti berbagai kegiatan siang dan malam, seiring putaran jam yang tak pernah diam, semuanya terjadwal rapi dikertas putih dengan tinta hitam, bukan secara terpaksa, namun karena hatinya yang tersentuh oleh motivasi kata demi kata, menyadarkan bahwa ilmu pengetahuan sangat dibutuhkan oleh setiap jiwa, untuk hari ini, esok, dan lusa.',
+        ],
+      },
+    ];
+
+    /* =====================================================================
+       C. STATE & STORAGE HELPERS
+       ===================================================================== */
+    const STORE = {
+      theme: 'rt_app_theme',
+      bookmarks: 'rt_app_bookmarks',
+      history: 'rt_app_history',
+      font: 'rt_app_font',
+    };
+    let articleSearch = '';
+    let sajakSearch = '';
+    let skipNextViewEnterAnim = false;
+    let fontScale = parseFloat(localStorage.getItem(STORE.font) || '1');
+
+    function getJSON(key, fallback) {
+      try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
+      catch { return fallback; }
+    }
+    function setJSON(key, val) {
+      try { localStorage.setItem(key, JSON.stringify(val)); } catch {}
+    }
+    function esc(s) {
+      return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+    }
+    function fmtDate(iso) {
+      return new Date(iso + 'T00:00:00').toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' });
+    }
+    function flatText(a) {
+      return a.content.map(b => b.text || (b.items ? b.items.join(' ') : '')).join(' ');
+    }
+    function flatSajakText(s) {
+      return Array.isArray(s.body) ? s.body.join(' ') : String(s.body || '');
+    }
+
+    function getBookmarks() { return getJSON(STORE.bookmarks, []); }
+    function toggleBookmark(slug) {
+      let list = getBookmarks();
+      const has = list.includes(slug);
+      list = has ? list.filter(x => x !== slug) : [slug, ...list];
+      setJSON(STORE.bookmarks, list);
+      updateBookmarkBadge();
+      showToast(has ? 'Dihapus dari Bookmark' : 'Disimpan ke Bookmark');
+      return !has;
+    }
+    function pushHistory(slug) {
+      const list = getJSON(STORE.history, []).filter(x => x !== slug);
+      list.unshift(slug);
+      setJSON(STORE.history, list.slice(0, 4));
+    }
+    function updateBookmarkBadge() {
+      const el = document.getElementById('tab-bookmark-badge');
+      const n = getBookmarks().length;
+      if (!el) return;
+      el.textContent = n;
+      el.classList.toggle('hidden', n === 0);
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+    }
+    function copyLink(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('Tautan disalin!'); }
+      catch { showToast('Gagal menyalin tautan.'); }
+      document.body.removeChild(ta);
+    }
+
+    /* =====================================================================
+       D. DYNAMIC SEO METADATA & JSON-LD
+       ===================================================================== */
+    function setSEO(title, desc, article = null) {
+      document.title = title;
+      document.querySelector('meta[name="description"]')?.setAttribute('content', desc);
+      document.getElementById('og-title')?.setAttribute('content', title);
+      document.getElementById('og-desc')?.setAttribute('content', desc);
+      document.getElementById('tw-title')?.setAttribute('content', title);
+      document.getElementById('tw-desc')?.setAttribute('content', desc);
+      const schema = document.getElementById('json-ld-schema');
+      if (!schema) return;
+      schema.textContent = JSON.stringify(article ? {
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        headline: article.title,
+        description: article.excerpt,
+        author: { '@type': 'Person', name: article.author },
+        datePublished: article.publishedAt,
+      } : {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        name: SITE_CONFIG.name,
+        description: SITE_CONFIG.description,
+      });
+    }
+
+    /* =====================================================================
+       E. REUSABLE CARD RENDERER (2-COLUMN MOBILE GRID)
+       ===================================================================== */
+    function renderArtCard(a, showRemove = false) {
+      return `
+        <article class="neu-card art-card" onclick="navigate('article/${a.slug}')">
+          <div class="art-card-cover">
+            <img src="${a.cover}" alt="${esc(a.title)}" loading="lazy" />
+          </div>
+          <div class="art-card-body">
+            <div><span class="badge-cat">${esc(a.category)}</span></div>
+            <h3 class="art-card-title">${esc(a.title)}</h3>
+            <div class="art-card-meta">
+              <span>${fmtDate(a.publishedAt)}</span>
+              ${showRemove
+                ? `<button type="button" onclick="event.stopPropagation(); removeBookmarkCard('${a.slug}')" style="color:var(--primary);font-weight:800">Hapus</button>`
+                : `<span>${esc(a.readingTime)}</span>`
+              }
+            </div>
+          </div>
+        </article>
+      `;
+    }
+    function renderSajakCard(s) {
+      const lines = Array.isArray(s.body) ? s.body : String(s.body || '').split('\n');
+      const excerpt = lines.map(l => String(l).trim()).filter(Boolean).join(' ');
+      const authorName = s.author || SITE_CONFIG.author;
+      return `
+        <article class="sajak-card" onclick="navigate('sajak/${s.slug}')">
+          <div>
+            <div class="sajak-card-top">
+              <span class="sajak-card-tag">Sajak</span>
+              <span class="sajak-card-mark" aria-hidden="true">&#10022;</span>
+            </div>
+            <h3 class="sajak-card-title">${esc(s.title)}</h3>
+            ${excerpt ? `<p class="sajak-card-excerpt">${esc(excerpt)}</p>` : ''}
+          </div>
+          <div class="sajak-card-foot">
+            <span>${esc(authorName)}</span>
+            <span class="sajak-card-read">Baca &rarr;</span>
+          </div>
+        </article>
+      `;
+    }
+    function removeBookmarkCard(slug) {
+      toggleBookmark(slug);
+      renderView();
+    }
+
+    /* =====================================================================
+       F. VIEWS (BERANDA, ARTIKEL, SAJAK, BACA, BOOKMARK, TENTANG, LEGAL)
+       ===================================================================== */
+    function viewHome() {
+      setSEO(`${SITE_CONFIG.name} — ${SITE_CONFIG.tagline}`, SITE_CONFIG.description);
+      return `
+        <section class="view-panel">
+          <div class="home-stack">
+            <div class="home-hero">
+              <h1 class="home-hero-title">${SITE_CONFIG.name}</h1>
+              <p class="home-hero-slogan">"${SITE_CONFIG.tagline}"</p>
+              <p class="home-hero-desc">${SITE_CONFIG.description}</p>
+            </div>
+
+            <div class="search-box-wrap">
+              <div class="neu-inset search-field">
+                <svg width="16" height="16" fill="none" stroke="var(--text-muted)" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-1.35z"/></svg>
+                <input id="home-search-input" type="search" placeholder="Cari tulisan atau pemikiran..." autocomplete="off" />
+                <button type="button" id="home-search-go" class="search-go" aria-label="Cari">
+                  <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                </button>
+              </div>
+              <div id="home-search-results" class="search-dropdown"></div>
+            </div>
+
+            <div class="home-cta-row">
+              <button type="button" class="btn-pill-primary" onclick="navigate('articles')">
+                <span>Jelajahi Artikel</span>
+                <span class="arrow-dot">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                </span>
+              </button>
+              <button type="button" class="btn-pill-secondary" onclick="navigate('about')">Tentang Kami</button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function getSortedFilteredArticles(queryStr) {
+      const q = (queryStr || '').trim().toLowerCase();
+      return ARTICLES.filter(a => {
+        return !q || a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q) || flatText(a).toLowerCase().includes(q) || a.category.toLowerCase().includes(q);
+      }).sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+    }
+
+    function renderArticlesListHTML(filtered, queryStr) {
+      if (filtered.length) {
+        return `<div class="article-grid-2">${filtered.map(a => renderArtCard(a)).join('')}</div>`;
+      }
+      return `<div class="neu-card empty-box"><h3>Tidak Ditemukan</h3><p>Belum ada artikel untuk pencarian "${esc(queryStr)}".</p><button type="button" class="btn-pill-secondary" onclick="resetArtSearch()">Reset Pencarian</button></div>`;
+    }
+
+    function viewArticles() {
+      setSEO(`Semua Artikel — ${SITE_CONFIG.name}`, 'Daftar artikel dan pencarian Ruang Tafakkur.');
+      const filtered = getSortedFilteredArticles(articleSearch);
+      const panelClass = skipNextViewEnterAnim ? 'view-panel no-enter-anim' : 'view-panel';
+      skipNextViewEnterAnim = false;
+
+      return `
+        <section class="${panelClass}">
+          <div style="flex-shrink:0;margin-bottom:0.65rem">
+            <h1 style="font-size:1.25rem;font-weight:800">Semua Artikel</h1>
+            <p style="font-size:0.74rem;color:var(--text-muted);margin-bottom:0.55rem">Temukan tulisan berdasarkan judul, topik, atau isi.</p>
+            <div class="neu-inset search-field">
+              <svg width="15" height="15" fill="none" stroke="var(--text-muted)" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-1.35z"/></svg>
+              <input id="art-search-input" type="search" value="${esc(articleSearch)}" placeholder="Cari artikel..." autocomplete="off" />
+            </div>
+          </div>
+          <div id="art-results-scroll" class="view-scroll">
+            ${renderArticlesListHTML(filtered, articleSearch)}
+          </div>
+        </section>
+      `;
+    }
+
+    function getFilteredSajak(queryStr) {
+      const q = (queryStr || '').trim().toLowerCase();
+      return SAJAK_ITEMS.filter(s => {
+        if (!q) return true;
+        return s.title.toLowerCase().includes(q) || flatSajakText(s).toLowerCase().includes(q);
+      });
+    }
+
+    function renderSajakListHTML(filtered, queryStr) {
+      if (filtered.length) {
+        return `<div class="article-grid-2">${filtered.map(s => renderSajakCard(s)).join('')}</div>`;
+      }
+      return `<div class="neu-card empty-box"><h3>Tidak Ditemukan</h3><p>Belum ada tulisan sajak untuk pencarian "${esc(queryStr)}".</p><button type="button" class="btn-pill-secondary" onclick="resetSajakSearch()">Reset Pencarian</button></div>`;
+    }
+
+    function viewSajak() {
+      setSEO(`Sajak — ${SITE_CONFIG.name}`, 'Kumpulan puisi, sajak, karangan pendek, dan tulisan reflektif.');
+      const filtered = getFilteredSajak(sajakSearch);
+      const panelClass = skipNextViewEnterAnim ? 'view-panel no-enter-anim' : 'view-panel';
+      skipNextViewEnterAnim = false;
+
+      return `
+        <section class="${panelClass}">
+          <div style="flex-shrink:0;margin-bottom:0.65rem">
+            <h1 style="font-size:1.25rem;font-weight:800">Sajak</h1>
+            <p style="font-size:0.74rem;color:var(--text-muted);margin-bottom:0.55rem">Kumpulan puisi, sajak, karangan pendek, dan tulisan reflektif.</p>
+            <div class="neu-inset search-field">
+              <svg width="15" height="15" fill="none" stroke="var(--text-muted)" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-1.35z"/></svg>
+              <input id="sajak-search-input" type="search" value="${esc(sajakSearch)}" placeholder="Cari judul atau isi sajak..." autocomplete="off" />
+            </div>
+          </div>
+          <div id="sajak-results-scroll" class="view-scroll">
+            ${renderSajakListHTML(filtered, sajakSearch)}
+          </div>
+        </section>
+      `;
+    }
+
+    function viewSajakRead(slug) {
+      const item = SAJAK_ITEMS.find(s => s.slug === slug);
+      if (!item) return view404();
+      setSEO(`${item.title} — ${SITE_CONFIG.name}`, `Tulisan sajak oleh ${item.author || SITE_CONFIG.author}.`);
+
+      const lines = Array.isArray(item.body) ? item.body : String(item.body || '').split('\n');
+      const bodyHTML = lines.map(line => `<p>${esc(line)}</p>`).join('');
+
+      return `
+        <section class="view-panel">
+          <div class="read-progress-track"><div id="read-progress-fill" class="read-progress-fill"></div></div>
+          <div class="read-toolbar">
+            <button type="button" class="ctrl-pill" onclick="navigate('sajak')">&larr; Kembali ke Sajak</button>
+            <div style="display:flex;gap:0.35rem">
+              <button type="button" class="ctrl-pill" onclick="changeFont(-0.08)">A-</button>
+              <button type="button" class="ctrl-pill" onclick="changeFont(0.08)">A+</button>
+            </div>
+          </div>
+
+          <div id="read-scroll-area" class="view-scroll">
+            <div style="max-width:700px;margin:0 auto">
+              <h1 class="read-h1">${esc(item.title)}</h1>
+              <div class="read-meta">
+                <strong>${esc(item.author || SITE_CONFIG.author)}</strong>
+              </div>
+              <div class="prose">${bodyHTML}</div>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function viewArticleRead(slug) {
+      const idx = ARTICLES.findIndex(a => a.slug === slug);
+      if (idx === -1) return view404();
+      const art = ARTICLES[idx];
+      pushHistory(slug);
+      setSEO(`${art.title} — ${SITE_CONFIG.name}`, art.excerpt, art);
+
+      const saved = getBookmarks().includes(slug);
+      const prev = idx > 0 ? ARTICLES[idx - 1] : null;
+      const next = idx < ARTICLES.length - 1 ? ARTICLES[idx + 1] : null;
+      const related = ARTICLES.filter(a => a.slug !== slug && a.category === art.category).slice(0, 2);
+      const bodyHTML = art.content.map((b) => {
+  if (b.type === 'h2' || b.type === 'h3') {
+    return `<${b.type}>${esc(b.text)}</${b.type}>`;
+  }
+  if (b.type === 'quote') return `<blockquote>${esc(b.text)}</blockquote>`;
+  if (b.type === 'list') return `<ul>${b.items.map(it => `<li>${esc(it)}</li>`).join('')}</ul>`;
+  return `<p>${esc(b.text)}</p>`;
+}).join('');
+      const waText = encodeURIComponent(`Baca "${art.title}" di Ruang Tafakkur:\n${window.location.href}`);
+
+      return `
+        <section class="view-panel">
+          <div class="read-progress-track"><div id="read-progress-fill" class="read-progress-fill"></div></div>
+          <div class="read-toolbar">
+            <button type="button" class="ctrl-pill" onclick="history.back()">&larr; Kembali</button>
+            <div style="display:flex;gap:0.35rem">
+              <button type="button" class="ctrl-pill" onclick="changeFont(-0.08)">A-</button>
+              <button type="button" class="ctrl-pill" onclick="changeFont(0.08)">A+</button>
+              <button type="button" id="read-bm-btn" class="ctrl-pill ${saved ? 'active' : ''}" onclick="handleReadBookmark('${art.slug}')">${saved ? '★' : '☆'}</button>
+            </div>
+          </div>
+
+          <div id="read-scroll-area" class="view-scroll">
+            <div style="max-width:700px;margin:0 auto">
+              <div class="read-article-cover"><img src="${art.cover}" alt="${esc(art.title)}" /></div>
+              <span class="badge-cat">${esc(art.category)}</span>
+              <h1 class="read-h1">${esc(art.title)}</h1>
+              <div class="read-meta">
+                <strong>${esc(art.author)}</strong>
+                <span>•</span><span>${fmtDate(art.publishedAt)}</span>
+                <span>•</span><span>${esc(art.readingTime)}</span>
+              </div>
+
+
+              <div class="prose">${bodyHTML}</div>
+
+              <div class="share-row">
+                <button type="button" class="btn-pill-secondary" onclick="copyLink(window.location.href)">Salin Tautan</button>
+                <a href="https://wa.me/?text=${waText}" target="_blank" rel="noopener noreferrer" class="btn-pill-primary">
+                  <span>Share WhatsApp</span>
+                  <span class="arrow-dot">&rarr;</span>
+                </a>
+              </div>
+
+              <div class="prev-next-grid">
+                ${prev ? `<button type="button" class="pn-btn" onclick="navigate('article/${prev.slug}')"><span>&larr; Sebelumnya</span><p>${esc(prev.title)}</p></button>` : '<div></div>'}
+                ${next ? `<button type="button" class="pn-btn" style="text-align:right" onclick="navigate('article/${next.slug}')"><span>Berikutnya &rarr;</span><p>${esc(next.title)}</p></button>` : '<div></div>'}
+              </div>
+
+              ${related.length ? `
+                <h3 style="font-size:0.9rem;font-weight:800;margin-bottom:0.5rem">Artikel Terkait</h3>
+                <div class="article-grid-2">${related.map(a => renderArtCard(a)).join('')}</div>
+              ` : ''}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function viewBookmarks() {
+      setSEO(`Bookmark — ${SITE_CONFIG.name}`, 'Artikel tersimpan di perangkat Anda.');
+      const saved = getBookmarks().map(s => ARTICLES.find(a => a.slug === s)).filter(Boolean);
+      const hist = getJSON(STORE.history, []).map(s => ARTICLES.find(a => a.slug === s)).filter(Boolean);
+      return `
+        <section class="view-panel">
+          <div style="flex-shrink:0;margin-bottom:0.6rem">
+            <h1 style="font-size:1.25rem;font-weight:800">Bookmark</h1>
+            <p style="font-size:0.74rem;color:var(--text-muted)">Artikel yang Anda simpan secara lokal di perangkat ini.</p>
+          </div>
+          <div class="view-scroll">
+            ${saved.length
+              ? `<div class="article-grid-2">${saved.map(a => renderArtCard(a, true)).join('')}</div>`
+              : `<div class="neu-card empty-box"><h3>Belum Ada Bookmark</h3><p>Simpan tulisan yang ingin Anda baca kembali nanti.</p><button type="button" class="btn-pill-primary" onclick="navigate('articles')"><span>Jelajahi Artikel</span><span class="arrow-dot">&rarr;</span></button></div>`
+            }
+            ${hist.length ? `
+              <h2 style="font-size:0.9rem;font-weight:800;margin:1.2rem 0 0.55rem">Riwayat Terakhir Dibaca</h2>
+              <div class="article-grid-2">${hist.map(a => renderArtCard(a)).join('')}</div>
+            ` : ''}
+          </div>
+        </section>
+      `;
+    }
+
+    function viewAbout() {
+      setSEO(`Tentang — ${SITE_CONFIG.name}`, 'Filosofi Ruang Tafakkur dan profil Amir Ibrahim.');
+      return `
+        <section class="view-panel">
+          <div style="flex-shrink:0;margin-bottom:0.6rem">
+            <h1 style="font-size:1.25rem;font-weight:800">Tentang Ruang Tafakkur</h1>
+            <p style="font-size:0.74rem;color:var(--primary);font-weight:700">"${SITE_CONFIG.tagline}"</p>
+          </div>
+          <div class="view-scroll">
+            <div class="neu-card" style="padding:1rem;margin-bottom:0.8rem">
+              <p style="font-size:0.84rem;color:var(--text-muted);line-height:1.7;margin-bottom:0.65rem">
+                <strong>Ruang Tafakkur</strong> adalah ruang publikasi digital pribadi yang dikelola oleh <strong>${SITE_CONFIG.author}</strong> sebagai tempat membaca, merenung, memahami, dan menemukan makna melalui tulisan.
+              </p>
+              <p style="font-size:0.82rem;color:var(--text-muted);line-height:1.7">
+                Tafakkur bukan sekadar melamun, melainkan aktivitas akal dan hati untuk menimbang hikmah di balik setiap peristiwa, ilmu, dan perjalanan kehidupan.
+              </p>
+            </div>
+            <h2 style="font-size:0.85rem;font-weight:800;margin-bottom:0.5rem">Informasi & Halaman Pendukung</h2>
+            <div class="cat-grid">
+              <button type="button" class="neu-card cat-card" onclick="navigate('contact')"><h3>Kontak</h3><p>Email, WhatsApp & media sosial (placeholder).</p></button>
+              <button type="button" class="neu-card cat-card" onclick="navigate('privacy')"><h3>Kebijakan Privasi</h3><p>Penggunaan localStorage di perangkat Anda.</p></button>
+              <button type="button" class="neu-card cat-card" onclick="navigate('disclaimer')"><h3>Disclaimer</h3><p>Batas tanggung jawab konten tulisan.</p></button>
+              <button type="button" class="neu-card cat-card" onclick="navigate('terms')"><h3>Ketentuan</h3><p>Panduan kutip & penggunaan tulisan.</p></button>
+              <button type="button" class="neu-card cat-card" onclick="navigate('copyright')"><h3>Hak Cipta</h3><p>Kepemilikan karya Amir Ibrahim.</p></button>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function viewSupport(key) {
+      if (key === 'contact') {
+        setSEO(`Kontak — ${SITE_CONFIG.name}`, 'Informasi kontak Ruang Tafakkur.');
+        return `
+          <section class="view-panel">
+            <div class="read-toolbar"><button type="button" class="ctrl-pill" onclick="navigate('about')">&larr; Tentang</button></div>
+            <div class="view-scroll">
+              <h1 style="font-size:1.25rem;font-weight:800;margin-bottom:0.5rem">Kontak</h1>
+              <p style="font-size:0.78rem;color:var(--text-muted);margin-bottom:0.85rem">Ganti placeholder berikut di bagian <code>SITE_CONFIG</code> dalam file <code>index.html</code>.</p>
+              <div class="cat-grid">
+                <div class="neu-card cat-card"><h3>Email</h3><p style="word-break:break-all">${esc(SITE_CONFIG.email)}</p></div>
+                <div class="neu-card cat-card"><h3>WhatsApp</h3><p>+${esc(SITE_CONFIG.whatsapp)}</p></div>
+                <div class="neu-card cat-card"><h3>Instagram</h3><p style="word-break:break-all">${esc(SITE_CONFIG.socials.instagram)}</p></div>
+                <div class="neu-card cat-card"><h3>YouTube</h3><p style="word-break:break-all">${esc(SITE_CONFIG.socials.youtube)}</p></div>
+              </div>
+            </div>
+          </section>
+        `;
+      }
+      const docs = {
+        privacy: ['Kebijakan Privasi', 'Ruang Tafakkur tidak menggunakan database maupun server pengumpul data. Bookmark, riwayat baca, ukuran huruf, dan mode gelap disimpan lokal di browser Anda melalui localStorage.'],
+        disclaimer: ['Disclaimer', 'Seluruh artikel di Ruang Tafakkur merupakan refleksi dan opini pribadi Amir Ibrahim untuk tujuan literasi serta perenungan.'],
+        terms: ['Ketentuan Penggunaan', 'Pengunjung boleh mengutip sebagian tulisan dengan menyebutkan nama penulis Amir Ibrahim dan sumber Ruang Tafakkur.'],
+        copyright: ['Hak Cipta', 'Seluruh karya tulis dan desain di Ruang Tafakkur dilindungi hak cipta milik Amir Ibrahim.'],
+      };
+      const [title, body] = docs[key];
+      setSEO(`${title} — ${SITE_CONFIG.name}`, body);
+      return `
+        <section class="view-panel">
+          <div class="read-toolbar"><button type="button" class="ctrl-pill" onclick="navigate('about')">&larr; Tentang</button></div>
+          <div class="view-scroll">
+            <div class="neu-card" style="padding:1.15rem">
+              <h1 style="font-size:1.25rem;font-weight:800;margin-bottom:0.55rem">${title}</h1>
+              <p style="font-size:0.86rem;color:var(--text-muted);line-height:1.75">${body}</p>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function view404() {
+      setSEO(`404 — ${SITE_CONFIG.name}`, 'Halaman tidak ditemukan.');
+      return `
+        <section class="view-panel" style="justify-content:center;align-items:center;text-align:center">
+          <p style="font-size:3rem;font-weight:800;color:var(--primary)">404</p>
+          <h1 style="font-size:1.2rem;font-weight:800;margin:0.3rem 0">Halaman Tidak Ditemukan</h1>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:1rem">Tautan tidak tersedia.</p>
+          <button type="button" class="btn-pill-primary" onclick="navigate('home')"><span>Ke Beranda</span><span class="arrow-dot">&rarr;</span></button>
+        </section>
+      `;
+    }
+
+    /* =====================================================================
+       G. ROUTER, INTERACTION HANDLERS & INIT
+       ===================================================================== */
+    // Navigasi aplikasi: menu internal tidak menambah entri history.
+    // Back dari halaman internal menuju Beranda; Back dari Beranda dibiarkan
+    // diteruskan ke browser/host agar pengguna dapat meninggalkan website.
+    let currentAppRoute = 'home';
+    let handlingAppBack = false;
+
+    function appRoute() {
+      return (window.location.hash || '#home').replace(/^#\/?/, '') || 'home';
+    }
+    function appRouteUrl(route) {
+      return window.location.pathname + window.location.search + '#' + route;
+    }
+    function navigate(route) {
+      const nextRoute = String(route || 'home').replace(/^#\/?/, '') || 'home';
+      currentAppRoute = nextRoute;
+      history.replaceState({ ruangTafakkur: true, route: nextRoute }, '', appRouteUrl(nextRoute));
+      renderView();
+    }
+    function initializeAppHistory() {
+      const initialRoute = appRoute();
+      currentAppRoute = initialRoute;
+      history.replaceState({ ruangTafakkur: true, route: initialRoute }, '', appRouteUrl(initialRoute));
+      // Satu guard di atas entri asal. Tidak ada guard baru saat berpindah menu.
+      history.pushState({ ruangTafakkurBackGuard: true }, '', appRouteUrl(initialRoute));
+    }
+    function handleAppBack() {
+      if (handlingAppBack) return;
+      // Gunakan route aplikasi terakhir, karena URL pada popstate sudah dapat
+      // menunjuk ke entri di luar website.
+      if (currentAppRoute !== 'home' && currentAppRoute !== '') {
+        handlingAppBack = true;
+        currentAppRoute = 'home';
+        // Pulihkan satu entri guard agar Back berikutnya dari Beranda dapat
+        // diteruskan secara alami ke browser/halaman sebelumnya.
+        history.pushState({ ruangTafakkurBackGuard: true }, '', appRouteUrl('home'));
+        history.replaceState({ ruangTafakkur: true, route: 'home' }, '', appRouteUrl('home'));
+        renderView();
+        handlingAppBack = false;
+        return;
+      }
+      // Sedang di Beranda: jangan panggil history.back() lagi. Biarkan aksi
+      // Back yang sedang berlangsung diteruskan oleh browser/Android host.
+      currentAppRoute = 'home';
+    }
+    function resetArtSearch() {
+      articleSearch = '';
+      const inp = document.getElementById('art-search-input');
+      const scrollEl = document.getElementById('art-results-scroll');
+      if (inp && scrollEl) {
+        inp.value = '';
+        scrollEl.innerHTML = renderArticlesListHTML(getSortedFilteredArticles(''), '');
+        inp.focus();
+      } else {
+        skipNextViewEnterAnim = true;
+        renderView();
+      }
+    }
+    function resetSajakSearch() {
+      sajakSearch = '';
+      const inp = document.getElementById('sajak-search-input');
+      const scrollEl = document.getElementById('sajak-results-scroll');
+      if (inp && scrollEl) {
+        inp.value = '';
+        scrollEl.innerHTML = renderSajakListHTML(getFilteredSajak(''), '');
+        inp.focus();
+      } else {
+        skipNextViewEnterAnim = true;
+        renderView();
+      }
+    }
+    function handleReadBookmark(slug) {
+      const s = toggleBookmark(slug);
+      const b = document.getElementById('read-bm-btn');
+      if (b) { b.classList.toggle('active', s); b.textContent = s ? '★' : '☆'; }
+    }
+    function changeFont(delta) {
+      fontScale = Math.min(1.3, Math.max(0.85, +(fontScale + delta).toFixed(2)));
+      document.documentElement.style.setProperty('--reading-scale', String(fontScale));
+      localStorage.setItem(STORE.font, String(fontScale));
+      showToast(`Ukuran huruf: ${Math.round(fontScale * 100)}%`);
+    }
+    function scrollToHeading(id) {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function updateTaskbar(route) {
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const t = btn.getAttribute('data-tab');
+        const active =
+          (t === 'home' && (route === '' || route === 'home')) ||
+          (t === 'articles' && (route === 'articles' || route.startsWith('article/'))) ||
+          (t === 'sajak' && (route === 'sajak' || route.startsWith('sajak/'))) ||
+          (t === 'bookmarks' && route === 'bookmarks') ||
+          (t === 'about' && ['about','contact','privacy','disclaimer','terms','copyright'].includes(route));
+        btn.classList.toggle('active', active);
+      });
+    }
+
+    function bindHomeSearch() {
+      const inp = document.getElementById('home-search-input');
+      const box = document.getElementById('home-search-results');
+      const go = document.getElementById('home-search-go');
+      if (!inp || !box) return;
+      const run = () => {
+        const q = inp.value.trim().toLowerCase();
+        if (!q) { box.classList.remove('open'); box.innerHTML = ''; return; }
+        const hits = ARTICLES.filter(a => a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q) || flatText(a).toLowerCase().includes(q));
+        box.innerHTML = hits.length
+          ? hits.map(a => `<button type="button" class="search-hit" onclick="navigate('article/${a.slug}')"><strong>${esc(a.title)}</strong><span>${esc(a.category)} • ${esc(a.readingTime)}</span></button>`).join('')
+          : `<div style="padding:0.6rem;font-size:0.78rem;color:var(--text-muted);text-align:center">Tulisan tidak ditemukan.</div>`;
+        box.classList.add('open');
+      };
+      inp.addEventListener('input', run);
+      if (go) go.addEventListener('click', () => { articleSearch = inp.value; navigate('articles'); });
+    }
+
+    function bindArticleSearch() {
+      const inp = document.getElementById('art-search-input');
+      const scrollEl = document.getElementById('art-results-scroll');
+      if (!inp || !scrollEl) return;
+      let rafId = null;
+      inp.addEventListener('input', (e) => {
+        articleSearch = e.target.value;
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(() => {
+          rafId = null;
+          const prevScrollTop = scrollEl.scrollTop;
+          const filtered = getSortedFilteredArticles(articleSearch);
+          scrollEl.innerHTML = renderArticlesListHTML(filtered, articleSearch);
+          scrollEl.scrollTop = Math.min(prevScrollTop, Math.max(0, scrollEl.scrollHeight - scrollEl.clientHeight));
+        });
+      });
+    }
+
+    function bindSajakSearch() {
+      const inp = document.getElementById('sajak-search-input');
+      const scrollEl = document.getElementById('sajak-results-scroll');
+      if (!inp || !scrollEl) return;
+      let rafId = null;
+      inp.addEventListener('input', (e) => {
+        sajakSearch = e.target.value;
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(() => {
+          rafId = null;
+          const prevScrollTop = scrollEl.scrollTop;
+          const filtered = getFilteredSajak(sajakSearch);
+          scrollEl.innerHTML = renderSajakListHTML(filtered, sajakSearch);
+          scrollEl.scrollTop = Math.min(prevScrollTop, Math.max(0, scrollEl.scrollHeight - scrollEl.clientHeight));
+        });
+      });
+    }
+
+    function bindReadProgress() {
+      const area = document.getElementById('read-scroll-area');
+      const fill = document.getElementById('read-progress-fill');
+      if (!area || !fill) return;
+      area.addEventListener('scroll', () => {
+        const max = area.scrollHeight - area.clientHeight;
+        fill.style.width = max > 0 ? `${Math.min(100, (area.scrollTop / max) * 100)}%` : '0%';
+      }, { passive: true });
+    }
+
+    function renderView() {
+      const main = document.getElementById('app-main');
+      const route = (window.location.hash || '#home').replace(/^#\/?/, '') || 'home';
+      currentAppRoute = route;
+      updateTaskbar(route);
+
+      if (route === '' || route === 'home') { main.innerHTML = viewHome(); bindHomeSearch(); }
+      else if (route === 'articles') { main.innerHTML = viewArticles(); bindArticleSearch(); }
+      else if (route === 'sajak') { main.innerHTML = viewSajak(); bindSajakSearch(); }
+      else if (route.startsWith('sajak/')) { main.innerHTML = viewSajakRead(route.slice(6)); bindReadProgress(); }
+      else if (route.startsWith('article/')) { main.innerHTML = viewArticleRead(route.slice(8)); bindReadProgress(); }
+      else if (route === 'bookmarks') main.innerHTML = viewBookmarks();
+      else if (route === 'about') main.innerHTML = viewAbout();
+      else if (['contact','privacy','disclaimer','terms','copyright'].includes(route)) main.innerHTML = viewSupport(route);
+      else main.innerHTML = view404();
+    }
+
+    function applyTheme(dark) {
+      document.documentElement.classList.toggle('dark', dark);
+      document.getElementById('icon-moon').style.display = dark ? 'none' : 'block';
+      document.getElementById('icon-sun').style.display = dark ? 'block' : 'none';
+      document.getElementById('meta-theme-color')?.setAttribute('content', dark ? '#0D152B' : '#EAF0FF');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedTheme = localStorage.getItem(STORE.theme);
+      const initialDark = savedTheme === null ? true : savedTheme === 'dark';
+      applyTheme(initialDark);
+      document.documentElement.style.setProperty('--reading-scale', String(fontScale));
+
+      document.getElementById('theme-toggle-btn').addEventListener('click', () => {
+        const dark = !document.documentElement.classList.contains('dark');
+        applyTheme(dark);
+        localStorage.setItem(STORE.theme, dark ? 'dark' : 'light');
+      });
+
+      const socialBtn = document.getElementById('header-search-btn');
+      const socialBubbles = document.getElementById('social-bubbles');
+      const socialAnchor = document.getElementById('social-menu-anchor');
+      function setSocialOpen(open) {
+        if (!socialBubbles || !socialBtn) return;
+        socialBubbles.classList.toggle('open', open);
+        socialBtn.classList.toggle('is-open', open);
+        socialBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        socialBubbles.setAttribute('aria-hidden', open ? 'false' : 'true');
+      }
+      if (socialBtn && socialBubbles) {
+        socialBtn.addEventListener('click', (event) => {
+          event.stopPropagation();
+          const isOpen = socialBubbles.classList.contains('open');
+          setSocialOpen(!isOpen);
+        });
+        socialBubbles.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => setSocialOpen(false));
+        });
+        document.addEventListener('click', (event) => {
+          if (socialAnchor && !socialAnchor.contains(event.target)) {
+            setSocialOpen(false);
+          }
+        });
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape') setSocialOpen(false);
+        });
+      }
+
+      // Taskbar dan logo memakai navigasi internal tanpa menambah history baru.
+      document.querySelectorAll('.tab-btn, .brand').forEach(link => {
+        link.addEventListener('click', event => {
+          event.preventDefault();
+          const route = (link.getAttribute('href') || '#home').replace(/^#\/?/, '') || 'home';
+          navigate(route);
+        });
+      });
+
+      initializeAppHistory();
+      window.addEventListener('popstate', handleAppBack);
+      updateBookmarkBadge();
+      renderView();
+    });
+  </script>
+</body>
+</html>
