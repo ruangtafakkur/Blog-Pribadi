@@ -6,7 +6,7 @@
   <title>RUANG TAFAKKUR — Merawat Pikiran, Menghidupkan Makna.</title>
   <meta name="description" content="Ruang Tafakkur adalah ruang publikasi pribadi oleh Amir Ibrahim yang menghadirkan tulisan tentang keislaman, refleksi kehidupan, pendidikan, pemikiran, sosial, budaya, dan pengetahuan." />
   <meta name="author" content="Amir Ibrahim" />
-    <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="icon" type="image/png" href="Favicon.jpg" />
   <meta name="theme-color" content="#0D152B" id="meta-theme-color" />
   <link id="canonical-link" rel="canonical" href="https://domain-anda.com/" />
 
@@ -17,9 +17,6 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" id="tw-title" content="RUANG TAFAKKUR — Merawat Pikiran, Menghidupkan Makna." />
   <meta name="twitter:description" id="tw-desc" content="Sebuah ruang untuk membaca, merenung, memahami, dan menemukan makna melalui tulisan." />
-
-  <!-- Favicon SVG Inline -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23EAF0FF'/%3E%3Cpath d='M22 46C16 36 28 29 21 17C28 21 34 33 22 46Z' fill='%230D47A1'/%3E%3Cpath d='M32 49C25 36 40 28 31 13C40 19 46 35 32 49Z' fill='%231769FF'/%3E%3Cpath d='M42 40C37 31 48 25 41 16C48 21 52 31 42 40Z' fill='%23FFFFFF' stroke='%23BDD0F7' stroke-width='1.5'/%3E%3C/svg%3E" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -539,6 +536,37 @@
     html.dark .badge-cat {
       background: rgba(59, 130, 255, 0.22);
       color: var(--luminous);
+    }
+
+    /* Article Bottom Glassmorphism Tags */
+    .article-tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 1.35rem;
+      padding-top: 0.95rem;
+      border-top: 1px solid var(--border-blue);
+    }
+    .article-tag-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 0.3rem 0.78rem;
+      border-radius: var(--radius-pill);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.015em;
+      line-height: 1.2;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 12px rgba(16, 28, 70, 0.06), inset 0 1px 1px rgba(255, 255, 255, 0.55);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    html.dark .article-tag-pill {
+      box-shadow: 0 4px 14px rgba(4, 7, 16, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.14);
+    }
+    .article-tag-pill:hover {
+      transform: translateY(-1px);
     }
 
     /* Home Screen Compact Composition (Fits in 1 Screen) */
@@ -1147,7 +1175,7 @@
       .article-grid-2 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .orb, .view-panel, .social-bubble, .sajak-card, .sajak-card::before, .sajak-card::after, .sajak-card-read { animation: none !important; transition: none !important; }
+      .orb, .view-panel, .social-bubble, .sajak-card, .sajak-card::before, .sajak-card::after, .sajak-card-read, .article-tag-pill { animation: none !important; transition: none !important; }
     }
     .prose p,
 .prose li,
@@ -1297,6 +1325,257 @@
        ===================================================================== */
     const ARTICLES = [
     {
+        id: 'art-10',
+        slug: 'menghidupkan-bulan-rajab-sebagai-ikhtiar-menguatkan-iman-dan-menata-amal',
+        title: 'Menghidupkan Bulan Rajab sebagai Ikhtiar Menguatkan Iman dan Menata Amal',
+        category: 'Keislaman',
+        excerpt: 'Mengulas keutamaan bulan Rajab sebagai salah satu bulan haram, serta mengajak umat Islam menghidupkannya melalui peningkatan ibadah, doa, dzikir, puasa sunnah, dan ikhtiar memperbaiki kualitas iman serta amal sebagai persiapan menyambut bulan Syakban dan Ramadhan.',
+        cover: 'rajab2.jpeg',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2025-07-27',
+        readingTime: '7 mnt ',
+        featured: true,
+        tags: ['Keutamaan Rajab', 'Amalan Rajab', 'Puasa Sunnah', 'Bulan Haram'],
+        content: [
+          { type: 'p', text: 'Rajab adalah salah satu bulan yang Allah SWT muliakan lewat ayat-ayat-Nya. Bulan ini menjadi momentum perjuangan spiritual yang hebat sejak zaman Rasulullah SAW.' },
+          { type: 'p', text: 'Beberapa keutaman, Allah SWT sampaikan kepada hamba-hamba-Nya sehingga membuat mereka semakin melangitkan doa-doanya dengan penuh harap. Seakan sebuah alarm bagi segala umat untuk bangkit dari hancurnya rohani yang disebabkan oleh kesalahannya.' },
+          { type: 'p', text: 'Sebagimana telah jamak diketahui, kemuliaan bulan Rajab tertulis dalam surat at-Taubah ayat 36. Allah SWT berfirman:' },
+          { type: 'p', text: 'إِنَّ عِدَّةَ الشُّهُورِ عِنْدَ اللَّهِ اثْنَا عَشَرَ شَهْرًا فِي كِتَابِ اللهِ يَوْمَ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ مِنْهَا أَرْبَعَةٌ حُرُمٌ' },
+          { type: 'quote', text: ' Artinya: “Sesungguhnya bilangan bulan menurut Allah adalah 12 bulan, dalam ketetapan Allah di waktu Dia menciptakan langit dan bumi, di antaranya 4 bulan haram.” (QS At-Taubah [9]: 36).' },
+          { type: 'p', text: 'Dalam ayat ini Allah menegaskan bahwa di antara dua belas bulan dalam setahun, ada empat yang termasuk bulan mulia. Empat bulan tersebut sangat layak untuk dijadikan momentum berbenahnya seorang hamba.' },
+          { type: 'p', text: 'Kemuliaan empat bulan tersebut sebenarnya sudah bisa ditandai dari sikap orang-orang pilihan Allah SWT menghadapi bulan-bulan ini, dari cara mereka meningkatkan semangat ibadahnya, kesungguhan dalam mendekatkan dirinya kepada-Nya, dan langkah-langkah lainnya menuju kesucian rohani.' },
+          { type: 'p', text: 'Bulan hurum yang dimaksud dari uraian ayat di atas adalah bulan Muharram, Rajab, Dzul Qa’dah, dan Dzul Hijjah. Empat bulan ini merupakan momentum terbaiknya umat Islam untuk memperbaiki spiritualnya, karena di bulan ini Allah SWt mengabulkan segala bentuk doa hamba-Nya yang bernilai baik, serta melipatgandakan semua perbuatan baiknya.' },
+          { type: 'p', text: 'Oleh karena itu, sangat disayangkan jika kita melewatkan momentum istimewa ini, tanpa mengupdate kualitas rohani, sepi dari dzikir-dzikir ilahi, dan jauh dari ruang-ruang suci, agar jiwa kita tidak semakin kehilangan arah dan hakiki atau bahkan rapuhnya iman digerus hari.' },
+          { type: 'p', text: 'Hadis yang diriwayatkan oleh sahabat Anas bin Malik berikut menarik kita renungi:' },
+          { type: 'p', text: 'أَيُّهَا النَّاسُ! إِنَّهُ قَدْ أَظَلَّكُمْ شَهْرٌ عَظِيْمٌ، شَهْرُ رَجَبَ، شَهْرُ الله تُضَاعَفُ فِيْهِ الْحَسَنَاتُ وَتُسْتَجَابُ فِيْهِ الدَّعَوَاتُ وَيُفَرَّجُ عَنْ الْكُرْبَاتِ، لَا يُرَدُّ فِيْهِ لِلْمُؤْمِنِيْنَ دَعْوَةٌ، فَمَنْ اِكْتَسَبَ فِيْهِ خَيْراً ضُوْعِفَ لَهُ فِيْهِ أَضْعَافاً مُضَاعَفَةً، وَاللهُ يُضَاعِفُ لِمَنْ يَشَاءُ' },
+          { type: 'quote', text: ' Artinya: “Wahai manusia! Sungguh telah menaungi kepada kalian semua, bulan yang agung, yaitu Rajab yang merupakan bulan Allah, setiap kebaikan akan dilipatgandakan di dalamnya dan doa-doa akan diterima, kegelisahan akan dihilangkan, doa-doa orang mukmin tidak ditolak. Barangsiapa yang melakukan kebaikan di dalamnya, maka akan dilipatgandakan menjadi berlipat ganda, dan Allah bisa melipatgandakan (pahala) bagi siapa saja yang Dia kehendaki.” (HR Anas bin Malik).' },
+          { type: 'p', text: 'Seharusnya kita sadar akan kandungan arti yang tersirat dari ungkapan hadis di atas. Tidak hanya menganggap sebagai bulan dilipatgandakannya kebaikan, tetapi mengerjakan langsung terhadap kebaikan yang dimaksud. Tidak hanya percaya bahwa berdoa di waktu itu akan dikabulkan, tetapi mengutarakan langsung keinginan baiknya dalam bentuk doa.' },
+          { type: 'p', text: 'Sehingga momentum bulan Rajab tidak hanya dianggap sebagai tradisi biasa, tetapi mulai melangkah dengan kesadaran menuju perubahan yang lebih baik.' },
+          { type: 'p', text: 'Jadi, hadis ini memberi tahu sekaligus secara tidak langsung mengajak pembacanya untuk senantiasa menghidupkan bulan Rajab yang hanya dapat ditemukan dalam setahun sekali.' },
+          { type: 'p', text: 'Di istimewakannya beberapa perbuatan baik merupakan sebuah isyarat agar kita semakin semangat untuk mengupdate kualitas diri kita secara lahir dan batin. Karenanya, pada momentum ini marilah kita sama-sama berusaha untuk mulai berbenah diri, memperbaiki niat, menata kembali amal yang mulai berserakan, dan meluruskan tujuan hidup semata-mata karena Allah SWT.' },
+          { type: 'p', text: 'Bulan Rajab hadir sebagai ruang jeda bagi hati yang lelah, sekaligus menjadi kesempatan berharga untuk menguatkan kembali iman yang telah goyah. Setiap doa yang dipanjatkan, istighfar yang dilantunkan, serta amal kebaikan yang dirutinkan menjadi investasi rohani yang nilainya berlipat. Ia bukan sekadar bulan dalam kalender hijriah, melainkan momen pendidikan jiwa agar lebih peka, bersih, dan siap menyambut bulan mulia berikutnya, yaitu bulan Syakban dan Ramadhan.' },
+          { type: 'p', text: 'Selain perbuatan-perbuatan yang sudah disebutkan di atas, puasa Rajab juga salah satu kesunahan yang seharusnya dilaksanakan. Anjurannya sudah masyhur diketahui bahwa kita disunahkan untuk berpuasa pada bulan Rajab, khususnya pada tanggal satu, dua, dan tiga.' },
+          { type: 'p', text: 'Sebagai kesimpulan, bulan Rajab merupakan momentum istimewa yang Allah SWT hadirkan untuk membangunkan kesadaran rohani umat Islam agar kembali menata iman, amal, dan harapan kepada-Nya.' },
+          { type: 'p', text: 'Kemuliaan bulan ini, sebagaimana ditegaskan dalam Al-Qur’an dan dipertegas oleh berbagai riwayat hadis, bukan sekadar untuk diketahui, tetapi untuk dihidupkan melalui peningkatan ibadah, doa, dzikir, serta amal-amal kebaikan seperti puasa sunnah atau lainnya. Wallahu a’lam.' },
+        ],
+      },
+    {
+        id: 'art-09',
+        slug: 'fikih-thaharah-analisis-hukum-air-sedikit-dan-dua-qullah-ketika-terkena-najis',
+        title: 'Fikih Thaharah: Analisis Hukum Air Sedikit dan Dua Qullah Ketika Terkena Najis',
+        category: 'Fikih',
+        excerpt: 'Penjelasan lengkap mengenai hukum air sedikit dan dua qullah ketika terkena najis, ketentuan perubahan warna, rasa, dan bau air, ukuran dua qullah, serta beberapa pengecualian dalam perspektif fikih Syafi’iyah.',
+        cover: 'air sedikit.jpeg',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2026-02-28',
+        readingTime: '6 mnt ',
+        featured: true,
+        tags: ['Fikih Thaharah', 'Dua Qullah', 'Air Najis', 'Bersuci'],
+        content: [
+          { type: 'p', text: 'Dalam kehidupan seorang muslim, bersuci adalah praktek yang dilakukan setiap hari, karena banyak dari aktivitas yang dilakukannya berkaitan dengan kesucian, baik secara lahir maupun secara hukum syariat.' },
+          { type: 'p', text: 'Air adalah alat utama dalam bersuci. Namun, tak semua air sama dalam penerapan hukum ataupun penggunaannya, karena ada air yang suci tetapi tidak bisa mensucikan, ada juga air yang najis, sementara yang bisa digunakan sebagai alat bersuci hanyalah air suci secara mutlak. Sebaliknya, air yang dihukumi najis tidak bisa digunakan sebagai alat bersuci ataupun kebersihan lainnya. ' },
+          { type: 'p', text: 'Bicara tentang air, banyak orang yang masih bingung dalam membedakan mana yang dihukumi najis dan mana yang tidak, tentu tidak hanya dengan anggapan bahwa air yang terkena najis otomatis menjadi najis, melainkan terdapat beberapa ketentuan yang harus terpenuhi untuk kemudian mengklaim suatu air sebagai air najis.' },
+          { type: 'p', text: 'Dalam kacamata fikih, air bisa menjadi najis dengan dua opsi. Pertama adalah air yang terkena najis pada saat ukuran air tersebut tidak mencapai dua qullah. Dalam hal ini tanpa mempertimbangkan berubah dan tidaknya keadaan air. Ketika ada najis mengenai air yang sedemikian, maka seketika itu juga dihukumi sebagai air najis. Misalnya ada najis masuk ke dalam wadah yang menampung air kurang dari dua qullah, maka air di dalam wadah tersebut langsung dihukumi najis.' },
+          { type: 'p', text: 'Penjelasan ini terekam jelas dalam kitab Fathul Qarib karangan Syaikh Muhammad bin Qasim al-Ghazi sebagai berikut:' },
+          { type: 'p', text: '(و) القسم الرابع (ماء نجس) أي متنجس وهو قسمان أحدهما قليل (وهو الذي حلت فيه نجاسة) تغير أم لا (وهو) أي والحال أنه ماء (دون القلتين)' },
+          { type: 'quote', text: ' Artinya: “(Dan) bagian yang keempat adalah (air najis), yaitu air yang terkena najis (mutanajjis). Air ini terbagi menjadi dua bagian. Salah satunya adalah air sedikit, yaitu air yang dimasuki najis, baik mengalami perubahan sifat ataupun tidak, dan keadaan air tersebut kurang dari dua qullah.” (Lihat, Muhammad bin Qasim al-Ghazi, Fathul Qarib, Jilid 1, Hal 5).' },
+          { type: 'p', text: 'Dari ungkapan ini dapat kita pahami bahwa ketika ada air yang ukurannya tidak mencapai dua qullah terkena najis, maka air itu langsung dihukumi najis baik mengalami perubahan ataupun tidak.' },
+          { type: 'p', text: 'Opsi kedua adalah air yang ukurannya mencapai dua qullah kemudian mengalami perubahan saat terkena najis. Perubahan yang dimaksud meliputi warna, rasa, dan baunya. Jika salah satu dari tiga sifat air ini berubah disebabkan terkena najis, maka air yang ukurannya mencapai dua qullah atau bahkan lebih tetap dihukumi najis, baik perubahannya sedikit ataupun banyak.' },
+          { type: 'p', text: 'Adapun ketika air yang ukurannya mencapai dua qullah terkena najis namun tidak mengalami perubahan sifat, maka air tersebut tidak dinilai sebagai air najis, melainkan tetap dihukumi suci dan mencusikan.' },
+          { type: 'p', text: 'Berikut kutipan dalilnya:' },
+          { type: 'p', text: '( أو كان كثيرا ) بأن بلغ قلتين فأكثر ( فتغير ) بسبب النجاسة لخروجه عن الطاهرية ولو كان التغير يسيرا حسيا أو تقديريا فهو نجس بالإجماع' },
+          { type: 'quote', text: ' Artinya: “(Atau air itu banyak), yaitu telah mencapai dua qullah atau lebih, kemudian berubah disebabkan najis, karena dianggap keluar dari sifat kesuciannya. Meskipun perubahan itu sedikit, baik secara nyata maupun secara perkiraan, maka air tersebut dihukumi najis berdasarkan ijma’ (kesepakatan ulama).” (Lihat, Muhammad al-Khatib asy-Syirbini, Al-Iqna\' fi Halli Alfazhi Abi Syuja\', Jilid 1, Hal 26).' },
+          { type: 'p', text: 'Pada pembahasan diatas yang menjadi tolak ukur  banyak dan sedikitnya air adalah dua qullah. Menurut pendapat shahih, ukuran dua qullah adalah sekitar lima ratus rithl (pon) Baghdadi atau setara dengan +270 liter.' },
+          { type: 'p', text: 'والقلتان: خمس مائة رطل بغدادي تقريبا في الأصح' },
+          { type: 'quote', text: ' Artinya: “Dua qullah adalah sekitar lima ratus rithl (pon) Baghdadi menurut pendapat yang paling sahih.” (Lihat, Abu Syuja Ahmad bin Al-Husain bin Ahmad Al-Ashfahany, Matan Abu Syuja, Jilid 1, Hal 3).' },
+          { type: 'p', text: 'Atau bisa juga diukur berdasarkan dimensi wadah. Simak penjelasannya:' },
+          { type: 'p', text: 'ومقدار الْقُلَّتَيْنِ بِالْمِسَاحَةِ بِكَسْرِ الْمِيمِ في الْمُرَبَّعِ ذِرَاعٌ وَرُبْعٌ طُولًا وَعَرْضًا وَعُمْقًا وفي الْمُدَوَّرِ ذِرَاعَانِ طُولًا وَذِرَاعٌ عَرْضًا' },
+          { type: 'quote', text: ' Artinya: “Ukuran dua qullah (air) berdasarkan luas/ukuran (misahah, dengan kasrah pada huruf mīm) pada bentuk persegi adalah satu hasta seperempat untuk panjang, lebar, dan kedalaman. Sedangkan pada bentuk bulat adalah dua hasta untuk panjang dan satu hasta untuk lebar.” (Lihat, Syaikh Zakariya al-Anshari, Asna al-Mathalib, Jilid 1, Hal 14).' },
+          { type: 'p', text: 'Penting dicatat juga terkait beberapa kasus yang dikecualikan dari ketentuan diatas. Diantaranya adalah perihal najis berupa bangkai hewan yang tidak mempunyai darah yang mengalir saat anggota tubuhnya dipotong atau dibunuh, contohnya seperti lalat. Jadi, najis semacam ini sekalipun terkena air tidak akan menajiskan selagi tidak sengaja dilemparkan dan tidak menyebabkan perubahan terhadap air. Baik airnya sedikit ataupun banyak.' },
+          { type: 'p', text: 'Termasuk juga najis yang tidak terlihat oleh mata. Bisa dicontohkan seperti percikan kecil air kencing yang tidak bisa dilihat secara kasat mata (saking kecilnya), atau seperti lalat yang hinggap pada benda najis, kemudian terbang membawa sedikit najis di kakinya (saking sedikitnya sampai tidak terlihat oleh mata) kemudian tercebur kedalam air, maka airnya tidak dihukumi Najis.' },
+          { type: 'h3', text: 'Wallahu a’lam bisshawab.' },
+        ],
+      },
+    {
+        id: 'art-08',
+        slug: 'apakah-air-dalam-kemasan-bisa-buat-menyucikan-najis-berikut-penjelasannya-dalam-literatur-kitab-kuning',
+        title: 'Apakah Air dalam Kemasan Bisa Buat Menyucikan Najis? Berikut Penjelasannya dalam Literatur Kitab Kuning',
+        category: 'Fikih',
+        excerpt: 'Penjelasan hukum penggunaan air kemasan untuk menyucikan najis dan menghilangkan hadas berdasarkan pembagian jenis air dalam literatur kitab kuning, khususnya perspektif fikih Syafi’iyah tentang air mutlak dan kemutlakannya.',
+        cover: 'kemasan.png',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2026-07-25',
+        readingTime: '5 mnt ',
+        featured: true,
+        tags: ['Air Mutlak', 'Air Kemasan', 'Thaharah', 'Fikih'],
+        content: [
+          { type: 'p', text: 'Air merupakan alat yang sangat berperan penting dalam kesucian, baik hadas maupun najis, sekalipun masih ada alat bersuci yang lain, tapi air masih menjadi pilihan pertama dan utama dalam pandangan fiqih, sebab dzatnya yang cair dan bersih lebih efektif dalam menghilangkan kotoran dengan lebih mudah.' },
+          { type: 'p', text: 'Namun demikian, tidak semua air bisa dibuat bersuci, ada beberapa yang ternyata tidak bisa dibuat untuk bersuci secara syariat, meskipun kenyataannya sama-sama bisa membersihkan terhadap hal-hal yang kotor. Sebab, dalam kajian fiqih Thaharah, ada air yang hanya suci namun tidak bisa mensucikan pada yang lainnya. Lebih jelasnya, berikut rincian dan penjelasan dari semua jenis air yang dibahas dalam literatur kitab kuning.' },
+          { type: 'p', text: 'Dilihat dari sisi suci dan bisa dibuat bersuci, air terbagi menjadi empat bagian, yaitu:' },
+          { type: 'h2', text: '1. Suci mensucikan dan tidak makruh digunakan' },
+          { type: 'p', text: 'Artinya, airnya suci dan bisa bisa dibuat bersuci. Air ini istilahnya air mutlak, yaitu air yang tidak mengalami perubahan dalam penyebutannya.' },
+          { type: 'p', text: 'PaPerubahan yang dimaksud adalah, misalnya, ada air dicampur dengan teh, maka namanya berubah menjadi air teh, atau air dicampur dengan sabun, maka namanya menjadi air sabun. Jadi, air mutlak adalah air yang dalam penyebutannya menggunakan kata air saja, bukan air teh, air sabun, air susu, dan lain sebagainya.ragraf' },
+          { type: 'p', text: 'Penting digarisbawahi, perubahan penyebutan nama air yang hanya sekedar menyesuaikan hal sekitar tidaklah merusak terhadap kemutlakan air, misalnya ketika air diambil dari sumur maka disebut air sumur, dan ketika diambil dari sungai maka disebut air sungai atau yang lainnya, sehingga air yang sedemikian masih dikatakan air mutlak dan bisa untuk dibuat bersuci.' },
+          { type: 'p', text: 'Keterangan ini merupakan kesimpulan dari redaksi berikut:' },
+          { type: 'p', text: '(ثم المياه) تنقسم (على أربعة أقسام): أحدها (طاهر) في نفسه (مُطَهِّر) لغيره (غير مكروهٍ استعمالُه، وهو الماء المطلق) عن قيد لازم؛ فلا يضر القيد المنفك كماء البئر في كونه مطلقا' },
+          { type: 'quote', text: ' Artinya: “Air terbagi menjadi empat bagian, pertama: suci dzatnya dan bisa mensucikan benda lain serta tidak makruh digunakan, yaitu air mutlak (bebas) dari batasan yang tetap (qayyid lazim)”.' },
+          { type: 'h2', text: '2. Suci mensucikan namun makruh digunakan' },
+          { type: 'p', text: 'Air ini disebut dengan air musyammas (air yang dipanaskan), yaitu air yang terdapat dalam suatu wadah, kemudian dipanaskan langsung di bawah sinar matahari dan wadah yang dimaksud bukanlah wadah yang terbuat dari emas dan perak, praktik ini hanya berlaku di daerah yang memiliki suhu panas  sekali, seperti kota Hijaz dan yang lainnya.' },
+          { type: 'p', text: 'Air Musyammas hukumnya suci dan masih bisa dibuat bersuci atau menghilangkan najis, hanya saja menggunakan air ini hukumnya makruh. Alasan dimakruhkannya, kata Imam Ibnu al-Mulqin dalam kitab ‘Ujālatul Muhtāj Ilā Taujīhil Minhāj, karena air musyammas dapat menyebabkan penyakit barash (kusta/lepra). Ulama lain berpendapat bahwa kemakruhan ini adalah sebuah ketentuan yang tidak perlu diberi alasan.' },
+          { type: 'h2', text: '3. Suci namun tidak bisa mensucikan' },
+          { type: 'p', text: 'Yaitu air yang hanya dihukumi suci dan tidak bisa digunakan untuk mensucikan terhadap benda lain. Air yang termasuk dalam bagian ini adalah air mutlak yang sudah digunakan menghilangkan hadas atau najis (disebut air musta’mal) dan air yang sudah berubah (disebut air mutaghayyir) warna, rasa, dan baunya. Perubahannya disebabkan bercampur dengan benda suci, bukan perkara najis.' },
+          { type: 'h2', text: '4. Air Najis' },
+          { type: 'p', text: 'Yaitu air terkena najis sekalipun airnya tidak berubah jika sedikit (kurang dari dua kulah), dan mengalami perubahan jika airnya banyak (lebih dari dua kulah). Batasan banyak sedikitnya air sudah biasa kita temukan dalam kitab bab Thaharah, yaitu seukuran Dua kullah (-+ 270 liter air). Air dalam bagian ini tidak bisa digunakan untuk bersuci.' },
+          { type: 'p', text: 'ParagrRujukan dari keterangan di atas dapat dibaca dalam kitab Fathul Qarīb al-Mujīb yang ditulis oleh Syekh Ibnu Qasim al-Ghazi.af' },
+          { type: 'p', text: 'Lantas bagaimana dengan air kemasan yang sudah di olah melalui pabrik dengan campuran bahan kimia atau yang lainnya, apakah masih bisa untuk digunakan untuk menghilangkan hadas dan najis? Berikut jawabannya.' },
+          { type: 'p', text: 'Setelah kita memahami pembagian air di atas, kita bisa menggambarkan bahwa air kemasan termasuk dari bagian air yang pertama, yaitu air mutlak, karena perubahan penyebutan namanya menjadi air kemasan hanyalah sekedar formalitas, hanya karena air itu dikemas dengan alat yang canggih, kemudian di sebutlah sebagai air kemasan (air yang dikemas) dimana perubahan yang seperti ini tidak sampai merusak terhadap kemutlakan nama air, sehingga masih tetap dikatakan air mutlak.' },
+          { type: 'p', text: 'Selanjutnya, karena air kemasan masih terkategori air mutlak, maka untuk digunakan bersuci  sangat bisa dan diperbolehkan secara syariat, baik menghilangkan hadas ataupun najis.Wallāhu a’lam!' },
+        ],
+      },
+    {
+        id: 'art-07',
+        slug: 'bulan-shafar-saksi-bisu-hijrah-nabi-menuju-madinah',
+        title: 'Bulan Shafar: Saksi Bisu Hijrah Nabi Menuju Madinah',
+        category: 'Sejarah Islam',
+        excerpt: 'Mengisahkan peristiwa hijrah Rasulullah ﷺ dari Makkah menuju Madinah yang diawali dengan konspirasi kaum Quraisy untuk membunuh beliau pada bulan Shafar, serta menggambarkan kecerdikan strategi Rasulullah, kesetiaan Sayyidina Ali dan Abu Bakar, serta pertolongan Allah dalam melindungi utusan-Nya.',
+        cover: 'safar.png',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2025-02-04',
+        readingTime: '5 mnt ',
+        featured: true,
+        tags: ['Sejarah Nabi', 'Hijrah Rasulullah', 'Bulan Shafar', 'Sirah Nabawiyah'],
+        content: [
+          { type: 'p', text: 'Dalam perjuangan Rasulullah ﷺ menyebarkan ajaran Islam, banyak berbagai rintangan yang harus beliau hadapi, beragam cara penolakan kaum kafir yang sangat keji dan hanya mampu diatasi dengan kesabaran seorang nabi, semuanya berdatangan menghampiri beliau silih berganti. Namun, ancaman badai mengerikan seperti apa pun sama sekali tidak menggetarkan tekad kuat dan semangat Rasulullah ﷺ dalam mengemban amanah yang tersampaikan melalui wahyu-wahyunya, seribu badai yang datang beliau hantam dengan seribu solusi yang menguatkan jiwanya, mulai dari yang sekedar hinaan, tindakan zalim, atau bahkan perlakuan yang sampai menyebabkan nyawa beliau ikut terancam.' },
+          { type: 'p', text: 'Salah satu ujian Rasulullah ﷺ yang sangat berat dalam mempertahankan dakwah Islam adalah di saat kaum kafir Quraisy ingin menghabisi nyawa beliau, peristiwa itu terjadi pada tahun 622 M, tepatnya pada tanggal 26 bulan Shafar.' },
+          { type: 'p', text: 'Darun Nadwah sebagai titik kumpul kaum kafir Quraisy dari beberapa kabilah adalah saksi bisu terucapnya berbagai rencana jahat yang tujuannya satu, yaitu untuk membunuh  Rasulullah ﷺ. Dalam perkumpulan itu, Abu Jahal bin Hisyam yang dikenal sebagai orang yang sangat membenci Rasulullah ﷺ  mengusulkan agar setiap kabilah mengutus satu orang untuk menyerang dan membunuh beliau pada malam hari, rencana yang sedemikian akan membuat Bani Hasyim (keluarga nabi) kesulitan untuk membalaskan perbuatan mereka lantaran tidak tertuju pada satu kabilah, sekaligus agar peran di balik terbunuhnya Rasulullah ﷺ dapat terbagi di antara mereka, sehingga setiap kabilah sama-sama mendapat kepuasan.' },
+          { type: 'p', text: 'Rencana itu kemudian diketahui oleh Rasulullah ﷺ lewat wahyu yang diturunkan kepadanya. Akhirnya, beliau berencana untuk hijrah ke Madinah, sebuah kota yang sudah damai dengan beliau dan ajarannya.' },
+          { type: 'p', text: 'Secerdik dan secemerlang apa pun rencana jahat orang kafir, kepintaran dan keberuntungan Rasulullah ﷺ masih ada di atasnya. Pada saat suasana malam semakin gelap dan satu persatu penerang mulai lenyap, kafir Quraisy sudah siap menyergap sementara dzikir Rasulullah ﷺ tak berhenti terucap, dengan kekuatan iman dan kepercayaannya terhadap pertolongan Allah ﷻ, beliau memerintahkan Sayyidina Ali bin Abi Thalib menggantikan posisinya untuk tidur di tempat tidur beliau dengan ditutupi selimut. Hal tersebut bertujuan agar orang kafir tidak terburu-buru untuk membunuh Rasulullah ﷺ dengan mengira bahwa beliau masih tertidur, sementara itu beliau keluar secara diam-diam menemui Sayyidina Abu Bakar, sahabat yang telah menyempurnakan cintanya kepada beliau dan siap menemaninya dalam keadaan apa pun. Dengan pertolongan Allah, akhirnya beliau dan Abu Bakar berhasil keluar tanpa sepengetahuan orang kafir Quraisy.' },
+          { type: 'p', text: 'Bukan karena melewati  jalan tersembunyi, bukan pula menggunakan kekuatan gaib seorang nabi, tapi kehendak Allah lah yang membuatnya tidak terlihat dari pandangan kasat mata orang-orang kafir. Sebab, Rasulullah ﷺ keluar dari rumahnya melewati pintu biasanya yang seharusnya terlihat jelas oleh orang sekitar, tapi Allah membuat pandangan orang-orang kafir terhalangi dari keberadaan Rasulullah ﷺ waktu itu, hal ini sebagaimana firman Allah dalam surat yasin ayat 9,' },
+          { type: 'p', text: 'وَجَعَلۡنَا مِنۢ بَيۡنِ أَيۡدِيهِمۡ سَدّٗا وَمِنۡ خَلۡفِهِمۡ سَدّٗا فَأَغۡشَيۡنَٰهُمۡ فَهُمۡ لَا يُبۡصِرُونَ  ' },
+          { type: 'quote', text: ' Artinya: “Dan Kami adakan di hadapan mereka dinding dan di belakang mereka dinding (pula), dan Kami tutup (mata) mereka sehingga mereka tidak dapat melihat.” (QS. Yasin [36]: 9)' },
+        ],
+      },
+    {
+        id: 'art-06',
+        slug: 'kekeliruan-pelajar-gen-z-yang-menyebabkan-gagal-meraih-kesuksesan',
+        title: 'Kekeliruan Pelajar Gen Z yang Menyebabkan Gagal Meraih Kesuksesan.',
+        category: 'Pendidikan & Adab',
+        excerpt: 'Mengulas kekeliruan pelajar Gen Z dalam menempuh jalan kesuksesan melalui perspektif ulama salaf, khususnya pentingnya menjaga adab, menghormati guru, serta memahami bahwa keberkahan ilmu dan keberhasilan seorang penuntut ilmu sangat erat kaitannya dengan sikap ta‘ẓīm terhadap gurunya.',
+        cover: 'kekeliruan.png',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2026-05-19',
+        readingTime: '5 mnt ',
+        featured: true,
+        tags: ['Adab Menuntut Ilmu', 'Menghormati Guru', 'Ta’limul Muta’allim', 'Pendidikan Islam'],
+        content: [
+          { type: 'p', text: 'Di tengah krisis akhlak akibat tergerus oleh arus lingkungan yang serba kekinian dan trending yang beraneka ragam, menyebabkan para pelajar kesulitan dalam mencapai kesuksesan. Bukan karena mereka kurang semangat dalam berusaha atau tidak bersungguh-sungguh, melainkan karena jalan yang mereka tempuh dan sikap yang menyertainya perlahan menyingkir dari instruksi yang diteladankan oleh para Salafus Shalih.' },
+          { type: 'p', text: 'Kondisi ini membuktikan ucapan Syaikh Burhanuddin Az-Zarnuji yang tertulis sejak sekitar 600 tahun yang lalu. Kata beliau:' },
+          { type: 'quote', text: ' “Zaman sekarang banyak sekali pencari ilmu yang bersungguh-sungguh namun tidak mencapai apa yang mereka inginkan lantaran mereka salah jalan dan tidak memenuhi syarat-syaratnya”.' },
+          { type: 'p', text: 'Oleh karena itu, penting sekali untuk kita hangatkan kembali topik yang menyinggung tentang seperti apa langkah yang seharusnya ditapak oleh para pelajar.' },
+          { type: 'p', text: 'Salah satu yang sangat penting untuk dijaga dan diperhatikan oleh seorang pelajar adalah etika dalam memperlakukan seorang guru. Bagian ini menjadi sangat penting karena sebesar apapun cita-cita dan kesungguhan para pelajar dalam memperjuangkan masa depan tidak akan pernah mengantarkannya pada kesuksesan yang diinginkan selagi etika mereka terhadap gurunya masih belum benar maksimal. Sebagaimana yang diucapkan oleh ulama intelektual dizamannya, Syaikh Burhanuddin Az-Zarnuji:' },
+          { type: 'p', text: 'اعلم أن طالب العلم لا ينال العلم ولا ينتفع به إلا بتعظيم العلم وأهله، وتعظيم الأستاذ وتوقيره' },
+          { type: 'quote', text: ' Artinya: "Ketahuilah bahwa seorang penuntut ilmu tidak akan memperoleh ilmu dan tidak akan dapat mengambil manfaat darinya kecuali dengan mengagungkan ilmu dan para pemiliknya (ahlinya), serta mengagungkan dan menghormati guru." (Lihat, Syaikh Burhanuddin Az-Zarnuji, Ta’limul Muta’allim, Jilid 1, Hal 16).' },
+          { type: 'p', text: 'Jadi, kunci utama yang harus dijaga untuk meraih sukses adalah bentuk hormat kita terhadap seorang guru. Pelajar dalam lingkungan gurunya layaknya seorang jenazah ditangan pemandinya, artinya mau diperlakukan bagaimanapun seharusnya tetap taat selagi tidak bertentangan dengan agama. Bukan untuk kenyamanan hidup gurunya, melainkan demi kemudahan proses pelajar dalam perjuangannya.' },
+          { type: 'p', text: 'Lebih lanjut, sangat tidak seharusnya seorang pelajar merasa risih atau bahkan tidak terima terhadap sikap gurunya. Misalnya ketika mereka ditegor, dimarahin, atau bahkan dihukum saat melakukan kesalahan, karena hal sedemikian sangat berdampak negatif terhadap kelanjutan hidup seorang pelajar/murid.' },
+          { type: 'p', text: 'Beliau dan ulama lain juga menegaskan bahwa segala bentuk pencapaian yang telah digapai oleh seorang pelajar adalah murni berupa imbalan atas penghormatan yang pernah mereka lakukan terhadap gurunya. Begitupun semua bentuk kegagalan yang sudah mereka alami adalah sebuah konsekuensi karena mereka kurang dalam menghormati gurunya. Berikut kutipannya: ' },
+          { type: 'p', text: 'ما وصل من وصل إلا بالحرمة وما سقط من سقط إلا بترك الحرمة' },
+          { type: 'quote', text: ' Artinya: "Tidaklah sampai (berhasil mencapai kedudukan) orang yang sampai, kecuali karena hormat (ta‘ẓīm); dan tidaklah gagal orang yang gagal, kecuali karena meninggalkan hormat." (Lihat, Syaikh Burhanuddin Az-Zarnuji, Ta’limul Muta’allim, Jilid 1, Hal 16).' },
+          { type: 'p', text: 'Dari penjelasan ini dapat kita ambil kesimpulan bahwa sebesar apa bentuk hormat kita terhadap seorang guru, sebesar itu jugalah kita akan meraih sukses dari sebuah perjuangan, dan tanpa menghormati guru, tak ada sukses yang akan kita gapai sedikitpun.' },
+          { type: 'p', text: 'Salah satu teladan terbaik dalam hal ini adalah Sayyidina Ali karramallahu wajhahu, Dimana beliau mengklaim dirinya sebagai budak bagi siapapun yang telah mengajarinya ilmu walaupun satu huruf, bahkan beliau mempersilahkan ketika mereka ingin menjual beliau, memerdekakannya, atau dibiarkan dan diperlakukan sebagai seorang budak.' },
+          { type: 'p', text: 'Guru manapun yang mengajar muridnya dengan sunguh-sungguh tak pernah mendamba untuk dimuliakan dan dihormati. Namun, memuliakan dan menghormati merupakan sebuah kewajiban bagi seorang pelajar jika ingin mencapai tujuannya. Senada dengan kalam sya’ir yang ada dalam kitab Ta’lim Muta’allim:' },
+          { type: 'p', text: 'رَأَيْتُ أَحَقُّ الْحَقِّ حَقِّ الْمُعَلِّمِ * وَأَوْجَبَهُ حِفْظًا عَلَى كُلِّ مُسْلِمٍ # لَقَدْ حَقَّ أَنْ يُهْدَى إِلَيْهِ كَرَامَةٌ * لِتَعْلِيمِ حَرْفٍ وَاحِدٍ أَلْفُ دِرْهَمِ' },
+          { type: 'quote', text: ' Artinya: "Aku melihat bahwa hak yang paling berhak untuk dipenuhi adalah hak seorang guru, dan hak itu adalah yang paling wajib untuk dijaga oleh setiap muslim. Sungguh pantas bila seorang guru diberi hadiah seribu dirham sebagai tanda hormat padanya, walau hanya mengajar satu huruf. “ (Lihat, Syaikh Burhanuddin Az-Zarnuji, Ta’limul Muta’allim, Jilid 1, Hal 17).' },
+          { type: 'p', text: 'Beberapa bentuk penghormatan kepada guru yang bisa langsung dipraktikkan sebagaimana yang dicontohkan oleh ulama terdahulu adalah tidak berjalan didepannya, tidak menduduki tempat yang khusus untuknya, tidak memulai bicara disisinya kecuali mendapat izin, tidak terlalu banyak bicara saat bersamanya, tidak menanyakan hal apapun ketika guru sedang terlihat lelah atau jenuh, serta tidak melakukan perbuatan yang tidak disukai olehnya. Artinya, seorang murid harus berusaha untuk mendapatkan ridho gurunya serta menjaga diri agar tidak mengundang murkanya. Ia juga harus mengikuti semua yang diperintahkannya sepanjang tidak bertentangan dengan ketentuan syariat islam.' },
+          { type: 'h3', text: 'Wallahu A’lam Bisshawab.' },
+        ],
+      },
+    {
+        id: 'art-05',
+        slug: 'bangga-menjadi-petani-pekerjaan-terbaik-di-dunia',
+        title: 'Bangga Menjadi Petani: Pekerjaan Terbaik di Dunia ',
+        category: 'Islam & Kehidupan',
+        excerpt: 'Mengungkap keutamaan profesi petani dalam perspektif Islam melalui dalil Al-Qur’an, hadis, dan pandangan ulama salaf yang menempatkan pertanian sebagai pekerjaan terbaik karena manfaatnya yang luas, hasilnya yang dibutuhkan banyak makhluk, serta nilai tawakal dan pahala sedekah yang terus mengalir. ',
+        cover: 'petani.png',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2025-09-10',
+        readingTime: '8 mnt ',
+        featured: true,
+        tags: ['Keutamaan Bertani', 'Tawakal Kepada Allah'],
+        content: [
+          { type: 'p', text: 'Pertanian adalah pekerjaan yang sudah ada sejak zaman dahulu, profesi inilah yang menjadi tulang punggung dalam peradaban manusia dari masa ke masa. Namun, di era modern, pesatnya perkembangan teknologi kian membawa profesi para pekerja semakin beragam dan beraneka, menjadikan pertanian kurang diprioritaskan karena dianggap pekerjaan yang melelahkan, sehingga tak sedikit orang-orang menganggap bahwa bertani adalah pekerjaan bagi orang-orang yang gagal di bidang pendidikan.' },
+          { type: 'p', text: 'Tak dapat dipungkiri, dalam dunia pekerjaan, apapun pekerjaannya yang terpenting adalah penghasilannya, karena tujuan bekerja adalah untuk memenuhi kebutuhan dirinya atau orang wajib dinafkahi.' },
+          { type: 'p', text: 'Namun demikian, bekerja bukan hanya tentang memenuhi kebutuhan sehari-hari dan masa depan, melainkan juga bisa menjadi perbuatan ibadah dan bernilai bekal akhirat.' },
+          { type: 'p', text: 'Dalam Al-Qur’an Allah SWT memperbolehkan hamba-Nya untuk bekerja mencari nafkah ke mana pun dan dengan cara apa pun selama tidak bertentangan dengan larangan-Nya serta sudah melaksanakan kewajibannya, terutama bagi orang yang mempunyai keluarga untuk dinafkahi.' },
+          { type: 'p', text: 'Perintah bekerja dari Allah SWT kepada hamba-Nya dapat dipahamt dari ayat berikut: ' },
+          { type: 'p', text: 'فَإِذَا قُضِيَتِ ٱلصَّلَوٰةُ فَٱنتَشِرُوا۟ فِى ٱلْأَرْضِ وَٱبْتَغُوا۟ مِن فَضْلِ ٱللَّهِ وَٱذْكُرُوا۟ ٱللَّهَ كَثِيرًا لَّعَلَّكُمْ تُفْلِحُونَ' },
+          { type: 'quote', text: ' Artinya: “Apabila telah ditunaikan shalat maka bertebaranlah kamu di muka bumi; dan carilah karunia Allah serta ingatlah kepada Allah sebanyak-banyaknya supaya kamu beruntung. (QS al-Jumu’ah, [62]: 10).' },
+          { type: 'p', text: 'Dalam kitab Tafsir al-Baghawi dijelaskan bahwa ayat diatas merupakan perintah bagi umat islam untuk menyebar di bumi dengan berdagang, atau dengan pekerjaan lainnya untuk mendapatkan penghasilan masing-masing yang sekiranya dapat mencukupi kebutuhannya.' },
+          { type: 'p', text: 'Sedangkan yang dimaksud Karunia Allah diatas adalah rezeki yang dibutuhkan untuk menghidupi kesehariannya. Imam Baghawi juga menegaskan bahwa perintah disini bukanlah perintah wajib, melainkan perintah ibahah (boleh-boleh saja). (Lihat, Wahbah Zuhayli, Tafsir al-Munir, Maktabah Syamilah, Juz 28, Hal 198) ' },
+          { type: 'p', text: 'Dalam kitab Tafsir al-Munir ada penambahan beberapa detail dari kejelasan ayat tersebut, bahwa meskipun mereka dipersilahkan bekerja seusia melaksanakan shalat, namun bukan berarti mengesampingkan ibadah-ibadah lainnya yang bernilai sunah.' },
+          { type: 'p', text: 'Sembari bekerja, hendaklah juga berdzikir kepada Allah semaksimal mungkin, mensyukuri setiap apa yang sudah di karuniakan kepadanya baik yang bersifat duniawi atau ukhrawi, memperbanyak dzikir yang dapat mendekatkan dirinya kepada Allah, seperti tasbih, tahmid, istighfar, dan lainnya. Dengan begitu, mereka senantiasa menjadi orang yang beruntung bukan di dunia saja, melainkan juga di akhirat. (Lihat, Al-Baghawi, Tafsir al-Baghawi, Maktabah Syamilah, Juz, 8 Hal 123) ' },
+          { type: 'p', text: 'Ayat Al-Qur’an dengan penjelasan senada terdapat dalam surat Al-Ankabut ayat 17:' },
+          { type: 'p', text: 'فَٱبْتَغُوا۟ عِندَ ٱللَّهِ ٱلرِّزْقَ وَٱعْبُدُوهُ وَٱشْكُرُوا۟ لَهُۥٓ ۖ إِلَيْهِ تُرْجَعُونَ  ' },
+          { type: 'quote', text: ' Artinya: “Maka carilah rezeki di sisi Allah, kemudian beribadah dan bersyukurlah kepada Allah. Hanya kepada Allah kamu akan dikembalikan.(QS al-Ankabut, [29]: 17). ' },
+          { type: 'p', text: 'Kemudian, setelah kita mengetahui dalil-dalil anjuran bekerja dan tau bahwa bekerja juga bisa bernilai ibadah, penting juga untuk mengetahui perihal pekerjaan apa yang harus lebih kita prioritaskan dan dianggap utama menurut pandangan islam. Dengan begitu, pekerjaan yang kita lakukan dapat menjadi sumber penghidupan yang berkah di dunia, dan lelahnya bekerja yang kita rasakan akan menjadi bekal berharga menuju akhirat nantinya.' },
+          { type: 'p', text: 'Secara garis besar, segala macam bentuk pekerjaan berasal dari tiga pekerjaan saja: perdagangan, pertanian, dan kerajinan tangan. Jadi, semua orang dengan aneka ragam profesi dari pekerjaannya akan merujuk pada salah satu dari ketiganya. Penjelasan ini merujuk pada yang ditetapkan oleh Imam al-Mawardi yang dinukil oleh Imam Ibnu Rif’ah dalam kitab Kifayah an-Nabiih fi Syarh at-Tanbih:' },
+          { type: 'p', text: 'وَأُصُولُ الْمَكَاسِبِ الْمَأْلُوفَةِ ثَلَاثَةٌ: زِرَاعَةٌ، وَتِجَارَةٌ، وَصِنَاعَةٌ، فَيَنْبَغِي لِلْمُكْتَسِبِ بِهَا أَنْ يَخْتَارَ لِنَفْسِهِ أَطْيَبَهَا.' },
+          { type: 'quote', text: ' Artinya: Asal dari semua pekerjaan itu hanya tiga: pertanian, perdagangan, dan kerajinan, maka dianjurkan bagi para pekerja agar memilih pekerjaan terbaik untuk dirinya. (Kifayah an-Nabiih fi Syarh at-Tanbih, Ibnu Rif’ah, Maktabah Syamilah, Juz 8, Hal 282.)' },
+          { type: 'p', text: 'Dijelaskan dalam kitab al-Muhimmat, dari ketiga macam pekerjaan tersebut yang merupakan pekerjaan terbaik adalah pekerjaan yang dilakukan dengan menggunakan tangan. Ketetapan ini berlandaskan sebuah hadis dari Imam Bukhari sebagai berikut:' },
+          { type: 'p', text: 'عن النبي – صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ – قال: “ما أكل أحد طعامًا قط خيرًا من أن يأكل من عمل يده، وإن نبي الله داود كان يأكل من عمل يده' },
+          { type: 'quote', text: ' Artinya: “Dari Nabi SAW, beliau bersabda: ‘Tidaklah seseorang memakan makanan yang lebih baik ketimbang yang ia makan dari hasil pekerjaan tangannya, sesungguhnya Nabi Daud AS memakan dari hasil tangannya’.” (HR. Bukhari) ' },
+          { type: 'p', text: 'Namun, yang merupakan pekerjaan tangan dari ketiga asal pekerjaan diatas ada dua, yaitu pertanian dan kerajinan, keduanya sama-sama dikerjakan dengan skill tangan. Maka kemudian, Imam Isnawi menukil pendapat Imam Nawawi dan memutuskan bahwa pekerjaan di bidang pertanian dianggap lebih utama, karena hasil pekerjaan yang bersumber dari pertanian lebih banyak dibutuhkan oleh manusia pada umumnya.' },
+          { type: 'p', text: 'Selain itu, praktik dalam pekerjaan ini, para petani akan di uji dengan bertawakal kepada Allah, sehingga juga berkesempatan untuk meningkatkan kualitas keimanannya. Mereka hanyalah menanam apa yang ia tanam, kemudian mengerahkan penjagaannya yang tidak terlalu berlebihan, setelah itu mereka pasrah kepada Allah sembari menunggu hasilnya saat panen. Dengan praktek yang sedemikian, mereka akan lebih banyak kesadarannya bahwa peran Allah sangat terlibat dalam pekerjaannya, atau bahkan mereka akan berdo’a kepadanya agar diberikan yang terbaik.' },
+          { type: 'p', text: 'Berikut keterangan yang menyatakan bahwa pertanian lebih unggul dari kerajinan:' },
+          { type: 'p', text: 'قال النووي: وهذا الحديث صريح في ترجيح الزراعة والصنعة لكونهما عمل يد لكن الزراعة أفضلها لعموم النفع بها للآدمي وغيره، وعموم الحاجة إليها.' },
+          { type: 'quote', text: ' Artinya: “Imam Nawawi berkata: hadis ini (diatas) sudah benar untuk mengunggulkan pekerjaan pertanian dan kerajinan daripada yang yang lainnya, karena keduanya merupakan pekerjaan tangan. Namun pertanian lebih unggul dari kerajinan, karena manfaatnya umum untuk manusia dan lainnya, dan kebutuhannya juga lebih banyak. (Isnawi, al-Muhimmat fi Syarh ar-Raudhah, Maktabah Syamilah, Juz 9, Hal 7.)' },
+          { type: 'p', text: 'Keterangan serupa juga di paparkan oleh Syekh Zakariya Al-Anshari dalam kitab Asnal Mathalib: ' },
+          { type: 'p', text: 'أَفْضَلُ ما أَكَلَتْ منه كَسْبُكَ من زِرَاعَةٍ لِأَنَّهَا أَقْرَبُ إلَى التَّوَكُّلِ وَلِأَنَّهَا أَعَمُّ نَفْعًا وَلِأَنَّ الْحَاجَةَ إلَيْهَا أَعَمُّ' },
+          { type: 'quote', text: ' Artinya: “Makanan terbaik yang ia konsumsi yaitu yang bersumber dari (profesi dalam sektor) pertanian, karena lebih mendekati sifat tawakal, juga manfaatnya lebih luas, begitupun kebutuhan (pada hasil pertanian) lebih banyak.” (Zakariya Al-Anshari, Asnal Mathalib fi Syarh Raudhith Thalib, [Beirut: Darul Kutub al-‘Ilmiyyah, 2000], jilid I, halaman 569).' },
+          { type: 'p', text: 'Dari korelasi antara beberapa hadis dan pemaparan para ulama diatas kemudian dapat disimpulkan bahwa pekerjaan terbaik di urutan pertama diantara pekerjaan-pekerjaan baik  lainnya adalah yang dari sektor pertanian, mengingat hasilnya lebih dibutuhkan oleh banyak orang dan aplikasi kerjanya yang harus melewati tantangan tawakal kepada Allah.' },
+          { type: 'p', text: 'Tidak hanya itu saja, masih banyak keutamaan-keutamaan lainnya yang akan didapat oleh orang-orang dengan profesinya sebagai petani. Menjadikannya semakin istimewa dibanding pekerjaan yang lain. Meski secara kasat mata, bekerja sebagai seorang petani terlihat lebih berat dan melelahkan. Salah satu keutamaan itu dapat kita ambil dari pemahaman hadis yang diriwayatkan oleh Imam Bukhari: ' },
+          { type: 'p', text: 'مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا, أَوْ يَزْرَعُ زَرْعًا فَيَأْكُلَ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيْمَة ٌ إِلاَّ كَانَ لَهُ بِهِ صَدَقَةٌ' },
+          { type: 'quote', text: ' Artinya: “Tidaklah seorang muslim menanam pohon, tidak pula menanam tanaman kemudian pohon/ tanaman tersebut dimakan oleh burung, manusia atau binatang melainkan menjadi sedekah baginya.” (HR. Imam Bukhari)' },
+          { type: 'p', text: 'Hadis yang cukup menggembirakan untuk dijadikan motivasi oleh para petani. Kandungan artinya menginstruksikan mereka agar tidak terlalu khawatir dengan tanamannya yang kerap kali diganggu oleh berbagai macam hewan, seperti ayam, burung, belalang, dan yang lainnya. Memberikan kekuatan agar mereka tetap menampakkan ekspresi tawakal kepada Allah yang sudah mengatur segalanya. Karena bagian-bagian yang hilang dari tanamannya yang termakan oleh hewan, akan terhitung sedekah darinya dan menjadi sumber pahala kepadanya.' },
+          { type: 'p', text: 'Dari hadis diatas kemudian Imam Ibnu Hajar al-Asqolani menjelaskan bahwa pahalanya akan tetap mengalir selama tanamannya di nikmati oleh hewan-hewan liar atau rumahan, bahkan sekalipun orang itu sudah meninggal dan kepemilikannya berpindah pada orang lain. Berikut uraian keterangannya:' },
+          { type: 'p', text: 'أن أجر ذلك يستمر ما دام الغرس أو الزرع مأكولا منه ولو مات زارعه أو غارسه ولو انتقل ملكه إلى غيره' },
+          { type: 'quote', text: ' Artinya: “Pahalanya tetap ada selama tanaman atau hasil panen tersebut dimakan, meskipun penanam atau petaninya telah meninggal dunia, walaupun kepemilikannya berpindah kepada orang lain.” (Ibnu Hajar al-‘Asqolani, Fathul Bari, Maktabah Al-Jami’, Juz 5, Hal 4.)' },
+          { type: 'p', text: 'Demikianlah kira-kira beberapa penjelasan tentang keutamaan menjadi seorang petani yang tertulis dalam kitab-kitab ulama salaf. Semoga bisa menjadi penambah semangat untuk mereka yang berjuang dalam profesi pertaniannya. Wallahu A’lam. ' },
+        ],
+      },
+    {
+        id: 'art-04',
+        slug: 'misteri-siang-dan-malam-manakah-yang-lebih-utama',
+        title: 'Misteri Siang dan Malam, Manakah yang Lebih Utama?',
+        category: 'Tafsir & Al-Qur\'an',
+        excerpt: 'Mengungkap keutamaan malam dibandingkan siang melalui perspektif Al-Qur’an, penafsiran Syekh Hamami Zadah, serta pandangan para ulama tentang malam sebagai waktu terbaik untuk berkhidmah, bermunajat, dan mendekatkan diri kepada Allah. ',
+        cover: 'misteri.png ',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2026-11-23',
+        readingTime: '6 mnt ',
+        featured: true,
+        tags: ['Keutamaan Malam', 'Tafsir Surah Yasin', 'Hamami Zadah', 'Ruhul Bayan'],
+        content: [
+          { type: 'p', text: 'Salah satu tanda kekuasaan dan keindahan skenario Allah adalah diciptakan oleh-Nya siang dan malam. Keduanya berputar secara bergantian dengan keteraturan yang sempurna, membuat orang-orang dapat mengatur pola hidup dengan lebih rapi dan berstruktur.' },
+          { type: 'p', text: 'Malam dengan bawaannya yang hening, sunyi, dan sepi mengajak manusia untuk menjadikannya sebagai waktu yang nyaman untuk menenangkan diri atau untuk melakukan hal-hal yang ada kaitannya dengan ketenangan jiwa.' },
+          { type: 'p', text: 'Sementara siang yang dipenuhi suara brisik alam menjadi waktu yang tepat untuk beraktivitas melakukan pekerjaan-pekerjaan yang sifatnya melelahkan, mengingat di waktu siang semuanya terlihat terang sehingga orang-orang tidak kesulitan beranjak ke tempat manapun.' },
+          { type: 'p', text: 'Lantas, apakah dengan pola atur hidup yang sedemikian sudah merupakan yang terbaik, atau masih ada yang kurang tepat dalam pola kegiatan pada waktu malam dan siang, atau jangan-jangan ada kegiatan bernilai baik di tempatkan pada waktu yang tidak seharusnya, dan bahkan sebaliknya.' },
+          { type: 'p', text: 'Oleh karena itu, penting kiranya kita ketahui tentang mana yang lebih utama antara malam dan siang, sehingga dapat menempatkan kegiatan yang sifatnya mulia dan utama pada waktu yang sesuai. Mari perhatikan firman Allah yang tertera dalam Al Qur’an surat Yasin ayat 37 berikut:' },
+          { type: 'p', text: 'وَآيَةٌ لهُمُ اللَّيْلُ نَسْلَخُ مِنْهُ النـَّهَارَ فَإِذَا هُمْ مُظْلِمُونَ ' },
+          { type: 'quote', text: ' Artinya: “Suatu tanda juga (atas kekuasaan Allah) bagi mereka adalah malam. Kami pisahkan siang dari (malam) itu. Maka, seketika itu mereka (berada dalam) kegelapan.” (QS. Yasin[36]: 38).' },
+          { type: 'p', text: 'Kandungan tafsir yang dikemukakan oleh Syekh Hamami Zadah dalam kitab Tafsir Yasin terkait ayat tersebut adalah Allah menjerumuskan orang-orang kafir ke dalam kegelapan malam dengan cara mencabut suasana siang, ketika siang dan suasana terangnya dicabut (dihilangkan) oleh Allah maka datanglah malam, menandakan bahwa yang menjadi asal dari keduanya adalah waktu malam, sementara siang hanyalah suatu cabang. Berikut keterangan lengkapnya:' },
+          { type: 'p', text: 'أى يدل على قدرتنا ووحدانيتنا أنا ننزع اليوم من الليل فهم داخلون فى الظلمة ومعناه نذهب بالنهار ونجيئ بالليل وذلك أن الأصل هى الظلمة والنهار داخل عليها فإذا غربت الشمس سلخ النهار من الليل فتظهر الظلمة فعلم من هذا أن الليل أصل والنهار فرع' },
+          { type: 'quote', text: ' Artinya: “Ayat di atas menunjukkan bahwa salah satu kebesaran yang menunjukkan kekuasaan dan keesaan Kami adalah bahwa Kami menghilangkan siang dari malam sehingga mereka (orang-orang kafir) berada dalam kegelapan. Arti jelasnya adalah bahwa Kami menghilangkan siang dan menggantikannya dengan malam. (Alasan mengapa malam yang menggantikan siang, bukan siang yang menggantikan malam adalah) karena kegelapan merupakan asal, sedangkan siang masuk di dalam kegelapan. Dapat diketahui dari keterangan ini bahwa malam merupakan asal dan siang merupakan cabang.”' },
+          { type: 'p', text: 'Dari ayat di atas pula kemudian Syekh Hamami Zadah menetapkan bahwa yang lebih utama adalah waktu malam, karena malam dengan suasananya yang gelap adalah diciptakan dari segumpal kegelapan yang ada di surga, sehingga tidak ada lagi sedikitpun gelap di surga, semuanya adalah pemandangan indah terang benderang sejauh mata memandang yang di penuhi cahaya keimanan.' },
+          { type: 'p', text: 'Sementara siang yang terang merupakan cahaya yang ada di dalam neraka dan kemudian Allah ciptakan menjadi siang, akhirnya tidak ada lagi secercah cahaya untuk penerang jiwa dari sudut manapun di dalam neraka. Semuanya adalah pemandangan gelap gulita dengan hamparan berbagai siksa balasan perbuatan amal di dunia.' },
+          { type: 'p', text: 'Secara kasat mata, siang juga merupakan waktu dilakukannya berbagai bentuk maksiat oleh manusia, baik secara disengaja, atau karena ketidaktahuan yang disebabkan keteledoran untuk memperhatikannya. Sedangkan malam adalah waktu menyesali semua kesalahan, memohon ampun, dan waktu mengadunya para pendosa yang tidak putus harap, sehingga malam menjadi momentum jalinan hubungan rohani antara manusia dengan Tuhannya. Hal sedemikian sudah sangat sepatutnya untuk diutamakan.' },
+          { type: 'p', text: 'Keterangan di atas juga didukung penjelasan sebagian ulama yang dijelaskan dalam kitab Ruhul Bayan sebagai berikut:' },
+          { type: 'p', text: 'وَاخْتَلَفُوا فِي اللَّيْلِ وَالنَّهَارِ أَيُّهُمَا أَفْضَلُ قَالَ بَعْضُهُمْ قُدِّمَ اللَّيْلُ عَلَى النَّهَارِ لِأَنَّ اللَّيْلَ لِخِدْمَةِ الْمَوْلَىى وَالنَّهارَ لِخِدْمَةِ الْخَلْقِ وَمَعَارِجَ الْأَنْبِيَاءِ عَلَيْهِمِ السَّلَامُ كَانَتْ بِاللَّيْلِ وَلِذَا قَالَ الْاِمَامُ النَّيْسَابُورِيُّ اَللَّيْلُ أَفْضَلُ مِنَ النَّهَارِ' },
+          { type: 'quote', text: ' Artinya: “Para ulama berbeda pendapat mengenai siang dan malam, mana yang lebih utama? Sebagian dari mereka mengatakan, malam didahulukan atas siang karena malam merupakan waktu berkhidmah  untuk Allah, sedangkan siang untuk mahluk-Nya, dan mikraj para nabi dilakukan pada malam hari. Atas dasar ini Imam An-Naisaburi berkata, malam itu lebih utama dari siang.”' },
+          { type: 'p', text: 'Meski berangkat dari perbedaan pendapat, sebagian ulama tetap mengatakan bahwa waktu malam lebih diutamakan dari siang dengan alasan yang sangat rasional dan dapat kita saksikan secara langsung, yaitu karena malam menjadi waktu terjadinya peristiwa mikraj para nabi, serta menjadi waktu berkhidmat kepada-Nya seluruh hamba, sedangkan siang adalah waktu berkhidmat kepada sesama manusia. Pendapat ini kemudian didukung oleh Imam An-Naisaburi sebagaimana keterangan di atas. Wallāhu a’lam!.' },
+
+        ],
+      },
+    {
         id: 'art-03',
         slug: 'lupa-niat-saat-puasa-rajab-bolehkah-berniat-di-pagi-hari',
         title: 'Lupa Niat saat Puasa Rajab, Bolehkah Berniat di Pagi Hari? ',
@@ -1339,7 +1618,7 @@
         title: 'Ketika Dakwah Menjadi Konten, Apa yang Harus Dijaga?',
         category: 'Dakwah & Keislaman',
         excerpt: 'Dakwah di era digital harus tetap menjaga niat, adab, dan tujuan agar tidak kehilangan ruh ibadahnya.',
-        cover: 'dakwah.png',
+        cover: 'dakwah.jpeg',
         author: 'Amir Ibrahim',
         publishedAt: '2026-12-21',
         readingTime: '7 mnt',
@@ -1460,7 +1739,7 @@
     {
         id: 'sajak-01',
         slug: 'secercah-sinar-dari-arah-fajar',
-        title: 'Secerah sinar dari Arah Fajar',
+        title: 'Secerah Sinar dari Arah Fajar',
         author: 'Amir Ibrahim',
         body: [
           'Ditengah kegaduhan perkembangan alam, saat semua buta dengan arahnya, bahkan lentera akhlak mulai lenyap tahap demi tahap, terdapat secercah  sinar yang masih mampu menerangi namun tidak menyilaukan, dari ufuk timur kecamatan kokop bagian ujung, berdirilah pesantren salaf yang selalu siap membekali ahli-ahlinya untuk menghadapi carut-marut kehidupan, di Pondok Pesantren Al Hikmah Darussalam, santri tidak hanya berfokus pada tujuan akhirat, melainkan juga dibimbing bagaimana cara memposisikan diri ditengah dunia yang sedang sakit, sehingga tidak tergerus oleh kebiasaan buruk yang telah menyeruak dimana-mana.',
@@ -1476,7 +1755,6 @@
     const STORE = {
       theme: 'rt_app_theme',
       bookmarks: 'rt_app_bookmarks',
-      history: 'rt_app_history',
       font: 'rt_app_font',
     };
     let articleSearch = '';
@@ -1514,17 +1792,88 @@
       showToast(has ? 'Dihapus dari Bookmark' : 'Disimpan ke Bookmark');
       return !has;
     }
-    function pushHistory(slug) {
-      const list = getJSON(STORE.history, []).filter(x => x !== slug);
-      list.unshift(slug);
-      setJSON(STORE.history, list.slice(0, 4));
-    }
     function updateBookmarkBadge() {
       const el = document.getElementById('tab-bookmark-badge');
       const n = getBookmarks().length;
       if (!el) return;
       el.textContent = n;
       el.classList.toggle('hidden', n === 0);
+    }
+
+    const ARTICLE_TAG_PALETTE = [
+      {
+        bg: 'rgba(23, 105, 255, 0.13)',
+        border: 'rgba(23, 105, 255, 0.28)',
+        color: '#1753D8',
+        darkBg: 'rgba(59, 130, 255, 0.20)',
+        darkBorder: 'rgba(112, 169, 255, 0.36)',
+        darkColor: '#8BB9FF',
+      },
+      {
+        bg: 'rgba(13, 148, 136, 0.13)',
+        border: 'rgba(13, 148, 136, 0.28)',
+        color: '#0F766E',
+        darkBg: 'rgba(45, 212, 191, 0.17)',
+        darkBorder: 'rgba(94, 234, 212, 0.34)',
+        darkColor: '#6EE7D8',
+      },
+      {
+        bg: 'rgba(124, 58, 237, 0.12)',
+        border: 'rgba(124, 58, 237, 0.28)',
+        color: '#6D28D9',
+        darkBg: 'rgba(167, 139, 250, 0.19)',
+        darkBorder: 'rgba(196, 181, 253, 0.35)',
+        darkColor: '#C4B5FD',
+      },
+      {
+        bg: 'rgba(217, 119, 6, 0.14)',
+        border: 'rgba(217, 119, 6, 0.28)',
+        color: '#B45309',
+        darkBg: 'rgba(251, 191, 36, 0.17)',
+        darkBorder: 'rgba(253, 224, 71, 0.34)',
+        darkColor: '#FCD34D',
+      },
+      {
+        bg: 'rgba(219, 39, 119, 0.12)',
+        border: 'rgba(219, 39, 119, 0.27)',
+        color: '#BE185D',
+        darkBg: 'rgba(244, 114, 182, 0.18)',
+        darkBorder: 'rgba(249, 168, 212, 0.34)',
+        darkColor: '#F9A8D4',
+      },
+      {
+        bg: 'rgba(2, 132, 199, 0.13)',
+        border: 'rgba(2, 132, 199, 0.28)',
+        color: '#0369A1',
+        darkBg: 'rgba(56, 189, 248, 0.18)',
+        darkBorder: 'rgba(125, 211, 252, 0.35)',
+        darkColor: '#7DD3FC',
+      },
+    ];
+
+    function tagColorIndex(label) {
+      let hash = 0;
+      const str = String(label || '');
+      for (let i = 0; i < str.length; i++) {
+        hash = ((hash << 5) - hash + str.charCodeAt(i)) | 0;
+      }
+      return Math.abs(hash) % ARTICLE_TAG_PALETTE.length;
+    }
+
+    function renderArticleTagsHTML(tags) {
+      if (!Array.isArray(tags) || !tags.length) return '';
+      const isDark = document.documentElement.classList.contains('dark');
+      const pills = tags.map((rawTag, idx) => {
+        const tagText = String(rawTag || '').trim();
+        if (!tagText) return '';
+        const tone = ARTICLE_TAG_PALETTE[(tagColorIndex(tagText) + idx) % ARTICLE_TAG_PALETTE.length];
+        const bg = isDark ? tone.darkBg : tone.bg;
+        const border = isDark ? tone.darkBorder : tone.border;
+        const color = isDark ? tone.darkColor : tone.color;
+        return `<span class="article-tag-pill" style="background:${bg};border:1px solid ${border};color:${color};">#${esc(tagText)}</span>`;
+      }).filter(Boolean);
+      if (!pills.length) return '';
+      return `<div class="article-tags-wrap" aria-label="Tags artikel">${pills.join('')}</div>`;
     }
 
     let toastTimer;
@@ -1663,11 +2012,19 @@
       `;
     }
 
+    function getArticlesNewestFirst() {
+      return ARTICLES.map((art, origIdx) => ({ art, origIdx })).sort((a, b) => {
+        const dateDiff = new Date(b.art.publishedAt) - new Date(a.art.publishedAt);
+        if (dateDiff !== 0) return dateDiff;
+        return a.origIdx - b.origIdx;
+      }).map(entry => entry.art);
+    }
+
     function getSortedFilteredArticles(queryStr) {
       const q = (queryStr || '').trim().toLowerCase();
-      return ARTICLES.filter(a => {
-        return !q || a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q) || flatText(a).toLowerCase().includes(q) || a.category.toLowerCase().includes(q);
-      }).sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
+      return getArticlesNewestFirst().filter(a => {
+        return !q || a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q) || flatText(a).toLowerCase().includes(q) || a.category.toLowerCase().includes(q) || (Array.isArray(a.tags) && a.tags.some(t => String(t).toLowerCase().includes(q)));
+      });
     }
 
     function renderArticlesListHTML(filtered, queryStr) {
@@ -1771,31 +2128,32 @@
     }
 
     function viewArticleRead(slug) {
-      const idx = ARTICLES.findIndex(a => a.slug === slug);
+      const ordered = getArticlesNewestFirst();
+      const idx = ordered.findIndex(a => a.slug === slug);
       if (idx === -1) return view404();
-      const art = ARTICLES[idx];
-      pushHistory(slug);
+      const art = ordered[idx];
       setSEO(`${art.title} — ${SITE_CONFIG.name}`, art.excerpt, art);
 
       const saved = getBookmarks().includes(slug);
-      const prev = idx > 0 ? ARTICLES[idx - 1] : null;
-      const next = idx < ARTICLES.length - 1 ? ARTICLES[idx + 1] : null;
-      const related = ARTICLES.filter(a => a.slug !== slug && a.category === art.category).slice(0, 2);
+      const prev = idx > 0 ? ordered[idx - 1] : null;
+      const next = idx < ordered.length - 1 ? ordered[idx + 1] : null;
+      const related = ordered.filter(a => a.slug !== slug && a.category === art.category).slice(0, 2);
       const bodyHTML = art.content.map((b) => {
-  if (b.type === 'h2' || b.type === 'h3') {
-    return `<${b.type}>${esc(b.text)}</${b.type}>`;
-  }
-  if (b.type === 'quote') return `<blockquote>${esc(b.text)}</blockquote>`;
-  if (b.type === 'list') return `<ul>${b.items.map(it => `<li>${esc(it)}</li>`).join('')}</ul>`;
-  return `<p>${esc(b.text)}</p>`;
-}).join('');
+        if (b.type === 'h2' || b.type === 'h3') {
+          return `<${b.type}>${esc(b.text)}</${b.type}>`;
+        }
+        if (b.type === 'quote') return `<blockquote>${esc(b.text)}</blockquote>`;
+        if (b.type === 'list') return `<ul>${b.items.map(it => `<li>${esc(it)}</li>`).join('')}</ul>`;
+        return `<p>${esc(b.text)}</p>`;
+      }).join('');
+      const tagsHTML = renderArticleTagsHTML(art.tags);
       const waText = encodeURIComponent(`Baca "${art.title}" di Ruang Tafakkur:\n${window.location.href}`);
 
       return `
         <section class="view-panel">
           <div class="read-progress-track"><div id="read-progress-fill" class="read-progress-fill"></div></div>
           <div class="read-toolbar">
-            <button type="button" class="ctrl-pill" onclick="history.back()">&larr; Kembali</button>
+            <button type="button" class="ctrl-pill" onclick="navigate('articles')">&larr; Kembali</button>
             <div style="display:flex;gap:0.35rem">
               <button type="button" class="ctrl-pill" onclick="changeFont(-0.08)">A-</button>
               <button type="button" class="ctrl-pill" onclick="changeFont(0.08)">A+</button>
@@ -1815,7 +2173,7 @@
               </div>
 
 
-              <div class="prose">${bodyHTML}</div>
+              <div class="prose">${bodyHTML}${tagsHTML}</div>
 
               <div class="share-row">
                 <button type="button" class="btn-pill-secondary" onclick="copyLink(window.location.href)">Salin Tautan</button>
@@ -1843,7 +2201,6 @@
     function viewBookmarks() {
       setSEO(`Bookmark — ${SITE_CONFIG.name}`, 'Artikel tersimpan di perangkat Anda.');
       const saved = getBookmarks().map(s => ARTICLES.find(a => a.slug === s)).filter(Boolean);
-      const hist = getJSON(STORE.history, []).map(s => ARTICLES.find(a => a.slug === s)).filter(Boolean);
       return `
         <section class="view-panel">
           <div style="flex-shrink:0;margin-bottom:0.6rem">
@@ -1855,10 +2212,6 @@
               ? `<div class="article-grid-2">${saved.map(a => renderArtCard(a, true)).join('')}</div>`
               : `<div class="neu-card empty-box"><h3>Belum Ada Bookmark</h3><p>Simpan tulisan yang ingin Anda baca kembali nanti.</p><button type="button" class="btn-pill-primary" onclick="navigate('articles')"><span>Jelajahi Artikel</span><span class="arrow-dot">&rarr;</span></button></div>`
             }
-            ${hist.length ? `
-              <h2 style="font-size:0.9rem;font-weight:800;margin:1.2rem 0 0.55rem">Riwayat Terakhir Dibaca</h2>
-              <div class="article-grid-2">${hist.map(a => renderArtCard(a)).join('')}</div>
-            ` : ''}
           </div>
         </section>
       `;
@@ -1914,7 +2267,7 @@
         `;
       }
       const docs = {
-        privacy: ['Kebijakan Privasi', 'Ruang Tafakkur tidak menggunakan database maupun server pengumpul data. Bookmark, riwayat baca, ukuran huruf, dan mode gelap disimpan lokal di browser Anda melalui localStorage.'],
+        privacy: ['Kebijakan Privasi', 'Ruang Tafakkur tidak menggunakan database maupun server pengumpul data. Bookmark, ukuran huruf, dan mode gelap disimpan lokal di browser Anda melalui localStorage.'],
         disclaimer: ['Disclaimer', 'Seluruh artikel di Ruang Tafakkur merupakan refleksi dan opini pribadi Amir Ibrahim untuk tujuan literasi serta perenungan.'],
         terms: ['Ketentuan Penggunaan', 'Pengunjung boleh mengutip sebagian tulisan dengan menyebutkan nama penulis Amir Ibrahim dan sumber Ruang Tafakkur.'],
         copyright: ['Hak Cipta', 'Seluruh karya tulis dan desain di Ruang Tafakkur dilindungi hak cipta milik Amir Ibrahim.'],
@@ -2055,7 +2408,7 @@
       const run = () => {
         const q = inp.value.trim().toLowerCase();
         if (!q) { box.classList.remove('open'); box.innerHTML = ''; return; }
-        const hits = ARTICLES.filter(a => a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q) || flatText(a).toLowerCase().includes(q));
+        const hits = getArticlesNewestFirst().filter(a => a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q) || flatText(a).toLowerCase().includes(q));
         box.innerHTML = hits.length
           ? hits.map(a => `<button type="button" class="search-hit" onclick="navigate('article/${a.slug}')"><strong>${esc(a.title)}</strong><span>${esc(a.category)} • ${esc(a.readingTime)}</span></button>`).join('')
           : `<div style="padding:0.6rem;font-size:0.78rem;color:var(--text-muted);text-align:center">Tulisan tidak ditemukan.</div>`;
@@ -2113,8 +2466,7 @@
 
     function renderView() {
       const main = document.getElementById('app-main');
-      const route = (window.location.hash || '#home').replace(/^#\/?/, '') || 'home';
-      currentAppRoute = route;
+      const route = currentAppRoute || appRoute() || 'home';
       updateTaskbar(route);
 
       if (route === '' || route === 'home') { main.innerHTML = viewHome(); bindHomeSearch(); }
@@ -2133,6 +2485,9 @@
       document.getElementById('icon-moon').style.display = dark ? 'none' : 'block';
       document.getElementById('icon-sun').style.display = dark ? 'block' : 'none';
       document.getElementById('meta-theme-color')?.setAttribute('content', dark ? '#0D152B' : '#EAF0FF');
+      if (currentAppRoute.startsWith('article/')) {
+        renderView();
+      }
     }
 
     window.addEventListener('DOMContentLoaded', () => {
