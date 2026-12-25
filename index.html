@@ -1183,6 +1183,159 @@
   text-align: justify;
   text-justify: inter-word;
 }
+  
+
+    /* ================================================================
+       RUANG TAFAKKUR — BERANDA MOTION ENHANCEMENT
+       Hanya memperindah halaman Beranda; konten, navigasi, dan fungsi
+       JavaScript yang sudah ada tetap dipertahankan.
+       ================================================================ */
+    .home-stack {
+      position: relative;
+      isolation: isolate;
+      padding: clamp(0.8rem, 3vw, 1.35rem) 0.15rem;
+    }
+    .home-stack::before,
+    .home-stack::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      pointer-events: none;
+      border-radius: 50%;
+      filter: blur(2px);
+      will-change: transform;
+    }
+    .home-stack::before {
+      width: clamp(150px, 42vw, 230px);
+      height: clamp(150px, 42vw, 230px);
+      top: 1%;
+      left: -15%;
+      background: radial-gradient(circle, rgba(46, 132, 255, 0.15), rgba(46, 132, 255, 0.045) 52%, transparent 72%);
+      animation: rtOrbDrift 11s ease-in-out infinite alternate;
+    }
+    .home-stack::after {
+      width: clamp(170px, 48vw, 270px);
+      height: clamp(170px, 48vw, 270px);
+      right: -17%;
+      bottom: 2%;
+      background: radial-gradient(circle, rgba(22, 184, 166, 0.13), rgba(22, 184, 166, 0.035) 54%, transparent 72%);
+      animation: rtOrbDrift 13s ease-in-out -3s infinite alternate-reverse;
+    }
+    .home-hero {
+      position: relative;
+      animation: rtHeroReveal 0.9s cubic-bezier(.2,.75,.25,1) both;
+    }
+    .home-hero::before {
+      content: "✦";
+      display: block;
+      width: fit-content;
+      margin: 0 auto 0.55rem;
+      color: var(--primary);
+      font-size: 1.15rem;
+      opacity: 0.72;
+      animation: rtStarTurn 12s linear infinite;
+      transform-origin: center;
+    }
+    .home-hero-title {
+      animation: rtTitleGlow 5s ease-in-out 1s infinite;
+      text-wrap: balance;
+    }
+    .home-hero-slogan {
+      animation: rtSoftRise 0.9s 0.18s both;
+    }
+    .home-hero-desc {
+      animation: rtSoftRise 0.9s 0.32s both;
+    }
+    .home-stack > .search-box-wrap {
+      animation: rtSoftRise 0.85s 0.3s both;
+    }
+    .home-stack > .search-box-wrap .search-field {
+      transition: box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+    }
+    .home-stack > .search-box-wrap .search-field:focus-within {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(23, 105, 255, 0.09), var(--neu-inset);
+    }
+    .home-cta-row {
+      animation: rtSoftRise 0.85s 0.46s both;
+    }
+    .home-cta-row .btn-pill-primary,
+    .home-cta-row .btn-pill-secondary {
+      transition: transform 0.28s cubic-bezier(.2,.8,.2,1), box-shadow 0.28s ease, filter 0.28s ease;
+    }
+    .home-cta-row .btn-pill-primary {
+      position: relative;
+      overflow: hidden;
+    }
+    .home-cta-row .btn-pill-primary::after {
+      content: "";
+      position: absolute;
+      top: -70%;
+      left: -55%;
+      width: 35%;
+      height: 240%;
+      transform: rotate(24deg);
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.32), transparent);
+      animation: rtButtonShine 5.5s ease-in-out 1.5s infinite;
+      pointer-events: none;
+    }
+    .home-cta-row .btn-pill-primary:hover,
+    .home-cta-row .btn-pill-secondary:hover {
+      transform: translateY(-3px);
+      filter: brightness(1.04);
+    }
+    .home-cta-row .btn-pill-primary:hover {
+      box-shadow: 0 10px 24px rgba(23, 105, 255, 0.28);
+    }
+    .home-cta-row .btn-pill-secondary:hover {
+      box-shadow: var(--neu-outer);
+    }
+    @keyframes rtHeroReveal {
+      from { opacity: 0; transform: translateY(20px); filter: blur(5px); }
+      to { opacity: 1; transform: translateY(0); filter: blur(0); }
+    }
+    @keyframes rtSoftRise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes rtOrbDrift {
+      0% { transform: translate3d(0, 0, 0) scale(.94); }
+      50% { transform: translate3d(18px, -17px, 0) scale(1.06); }
+      100% { transform: translate3d(-12px, 15px, 0) scale(1); }
+    }
+    @keyframes rtStarTurn {
+      0%, 82% { transform: rotate(0deg) scale(1); }
+      90% { transform: rotate(180deg) scale(1.22); }
+      100% { transform: rotate(360deg) scale(1); }
+    }
+    @keyframes rtTitleGlow {
+      0%, 100% { text-shadow: 0 0 0 rgba(23, 105, 255, 0); }
+      50% { text-shadow: 0 5px 24px rgba(23, 105, 255, 0.13); }
+    }
+    @keyframes rtButtonShine {
+      0%, 65% { left: -55%; }
+      100% { left: 135%; }
+    }
+    @media (max-height: 690px) {
+      .home-stack { gap: 0.72rem; padding: 0.35rem 0.15rem; }
+      .home-hero::before { margin-bottom: 0.25rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .home-stack::before,
+      .home-stack::after,
+      .home-hero,
+      .home-hero::before,
+      .home-hero-title,
+      .home-hero-slogan,
+      .home-hero-desc,
+      .home-stack > .search-box-wrap,
+      .home-cta-row,
+      .home-cta-row .btn-pill-primary::after {
+        animation: none !important;
+      }
+    }
+
   </style>
   <script>
     (function () {
@@ -1324,6 +1477,139 @@
        di dalam array ARTICLES di bawah ini.
        ===================================================================== */
     const ARTICLES = [
+    {
+        id: 'art-13',
+        slug: 'tiga-jenis-sabar-yang-berpadu-dalam-ibadah-puasa',
+        title: 'Tiga Jenis Sabar yang Berpadu dalam Ibadah Puasa',
+        category: 'Akhlak & Tasawuf',
+        excerpt: 'Puasa Ramadhan bukan sekadar menahan lapar dan dahaga, tetapi juga menjadi sarana melatih tiga macam kesabaran sekaligus, yaitu sabar dalam menjalankan ketaatan kepada Allah, menjauhi larangan-Nya, dan menerima segala ketentuan-Nya. ',
+        cover: 'sabar.png ',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2026-06-02',
+        readingTime: '4 mnt ',
+        featured: true,
+        tags: ['Puasa Ramadhan', 'Sabar', 'Akhlak', 'Latha’if Al-Ma’arif'],
+        content: [
+          { type: 'p', text: 'Sabar adalah sifat mulia yang hanya dimiliki oleh orang-orang yang bijaksana dalam menjalani hidup. Tak berat, namun tidak mudah. Sabar bukan sekedar menerima nasib atau diam saat dicaci-maki, melainkan terbagi menjadi beberapa macam yang setiap bagiannya menentukan derajat kemuliaan bagi pemiliknya.' },
+          { type: 'p', text: 'Siapapun pasti ingin memiliki sifat sabar, hanya saja terkadang emosi yang memuncak atau ujian hidup yang menghantam begitu dahsyat membuatnya lupa akan kesadaran hingga melampiaskan amarahnya. Sifat sabar sangat layak dan harus dilatih sehingga kita berstatus orang yang bersabar. Allah SWT berfirman:' },
+          { type: 'p', text: ' اِنَّ اللّٰهَ مَعَ الصّٰبِرِيْن' },
+          { type: 'quote', text: ' Artinya: “Sesungguhnya Allah bersama orang-orang yang sabar.” (QS. Al-Anfal [8]: 46).' },
+          { type: 'p', text: 'Jadi, orang yang mampu mengaplikasikan sifat sabar pada dirinya, tentu dia dalam penjagaan Allah dan Allah sendiri yang akan membalas kesabarannya dengan kebaikan yang jauh lebih besar.' },
+          { type: 'p', text: 'Dalam literatur kitab kuning disebutkan bahwa sabar ada tiga macam, yaitu:' },
+                    { type: 'list', items: [
+            'Sabar menjalani ketaatan kepada Allah',
+            'Sabar menjaga diri dari larangan-Nya',
+            'Sabar menerima takdir-takdir-Nya',
+          ]},
+          { type: 'p', text: 'Terlihat berat jika dibayangkan sekilas, tapi akan ringan jika dijalani secara bertahap. Dengan melaksanakan puasa Ramadhan, kita telah berlatih menanamkan tiga macam sabar itu sekaligus dalam diri kita. ' },
+          { type: 'p', text: 'Hal tersebut sangatlah rasional karena orang-orang yang berpuasa sedang menjalani ketaatan kepada Allah, di saat yang sama mereka juga menjaga diri untuk tidak melakukan hal-hal yang dapat membatalkan puasa yang merupakan larangan-Nya, di samping itu mereka belajar menerima letih dan lemahnya tubuh sebagai bagian dari ketentuan Allah.' },
+          { type: 'p', text: 'Penjelasan ini terekam dalam kitab Latha’if Al-Ma’arif, sebagaimana redaksi berikut: ' },
+          { type: 'p', text: 'والصّبر ثلاثة أنواع: صبر على طاعة الله، وصبر عن محارم الله، وصبر على أقدار الله المؤلمة. وتجتمع الثلاثة كلّها في الصوم؛ فإنّ فيه صبرا على طاعة الله، وصبرا عمّا حرّم الله على الصّائم من الشّهوات، وصبرا على ما يحصل للصّائم فيه من ألم الجوع والعطش، وضعف النفس والبدن.' },
+          { type: 'quote', text: ' Artinya: “Sabar itu ada tiga macam: sabar dalam ketaatan kepada Allah, sabar dalam menjauhi hal-hal yang diharamkan Allah, dan sabar dalam menghadapi takdir Allah yang menyakitkan.' },
+          { type: 'p', text: 'Ketiganya terkumpul dalam ibadah puasa. Di dalam puasa terdapat kesabaran dalam menjalankan ketaatan kepada Allah, kesabaran dalam menahan diri dari hal-hal yang Allah haramkan bagi orang yang berpuasa berupa syahwat, serta kesabaran atas apa yang dialami oleh orang yang berpuasa berupa lapar dan dahaga, serta kelemahan jiwa dan badan.” (Ibnu Rajab, Latha’if Al-Ma’arif, jilid I, hal. 269).' },
+          { type: 'p', text: 'Dari penjelasan di atas dapat kita pahami bahwa orang yang berpuasa Ramadhan tidak hanya mendapatkan pahala dari ibadah puasanya, melainkan mereka juga akan dibalas dari sisi mengaplikasikan tiga bentuk kesabaran pada dirinya secara bersamaan. ' },
+          { type: 'p', text: 'Kesimpulan ini juga senada dengan firman Allah dalam  Surah At-Taubah ayat 120 sebagai berikut:' },
+          { type: 'p', text: 'ذٰلِكَ بِاَنَّهُمْ لَا يُصِيْبُهُمْ ظَمَاٌ وَّلَا نَصَبٌ وَّلَا مَخْمَصَةٌ فِيْ سَبِيْلِ اللّٰهِ وَلَا يَطَـُٔوْنَ مَوْطِئًا يَّغِيْظُ الْكُفَّارَ وَلَا يَنَالُوْنَ مِنْ عَدُوٍّ نَّيْلًا اِلَّا كُتِبَ لَهُمْ بِهٖ عَمَلٌ صَالِحٌۗ' },
+          { type: 'quote', text: ' Artinya: “Yang demikian itu karena mereka tidak ditimpa kehausan, kepayahan, dan kelaparan di jalan Allah; tidak (pula) menginjak suatu tempat yang membangkitkan amarah orang-orang kafir; dan tidak menimpakan suatu bencana kepada musuh, kecuali (semua) itu akan dituliskan bagi mereka sebagai suatu amal kebajikan.” (QS. At-Taubah [9]: 120).' },
+          { type: 'p', text: 'Jadi, yang harus kita perhatikan dalam berpuasa bukan hanya tentang menahan lapar atau haus, melainkan bagaimana puasa yang kita Jalani tetap selaras dengan tuntunan syariat Islam, yaitu sekiranya kita benar-benar dapat mengaplikasikan tiga bagian sabar itu sekaligus.' },
+          { type: 'p', text: 'Ada sepenggal hadis yang cocok untuk dijadikan pedoman oleh setiap Muslim yang sedang berpuasa:' },
+          { type: 'p', text: 'الصِّيَامُ جُنَّةٌ، فَلَا يَرْفُثْ وَلَا يَجْهَلْ، فَإِنِ امْرُؤٌ قَاتَلَهُ أَوْ شَاتَمَهُ فَلْيَقُلْ: إِنِّي صَائِمٌ، إِنِّي صَائِمٌ' },
+          { type: 'quote', text: ' Artinya: “Puasa adalah perisai. Maka janganlah ia berkata kotor dan jangan berbuat bodoh. Jika ada seseorang memerangi atau mencacinya, hendaklah ia berkata: ‘Sesungguhnya aku sedang berpuasa, sesungguhnya aku sedang berpuasa’.” (HR. Bukhari dan Muslim).' },
+          { type: 'p', text: 'Demikianlah penjelasan tentang tiga bagian sabar dalam menjalani hidup yang ketiganya bisa sekaligus kita gapai hanya dengan melaksanakan ibadah puasa sesuai dengan yang diajarkan oleh syariat.' },
+          { type: 'h3', text: ' Wallahu A’lam Bisshawab.' },
+        ],
+      },
+    {
+        id: 'art-12',
+        slug: 'kisah-sayyidina-umar-ra-pentingnya-rasa-kasih-sayang-dan-peduli-terhadap-sesama-makhluk-tuhan',
+        title: 'Kisah Sayyidina Umar Ra:  Pentingnya Rasa Kasih Sayang dan Peduli terhadap Sesama Makhluk Tuhan',
+        category: 'Akhlak',
+        excerpt: 'Kisah Sayyidina Umar bin Khattab RA yang membebaskan seekor burung pipit menjadi pelajaran berharga tentang pentingnya kasih sayang dan kepedulian terhadap sesama makhluk Allah, serta mengingatkan bahwa setiap kebaikan sekecil apa pun tidak akan pernah luput dari balasan-Nya.',
+        cover: 'sayyidina umar.png',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2025-04-05',
+        readingTime: '7 mnt ',
+        featured: true,
+        tags: ['Kisah Sahabat', 'Sayyidina Umar', 'Kasih Sayang', 'Akhlak Islam'],
+        content: [
+          { type: 'p', text: 'Kasih sayang dan empati terhadap sesama adalah pintu harmoni yang bisa mengantarkan pada kebahagiaan sejati dalam kehidupan. Dengan menanamkan rasa kasih dan peduli orang lain, kita dapat menguatkan hubungan sosial yang tentram dan lebih damai. ' },
+          { type: 'p', text: 'Upaya menghindari perbuatan yang membuat tidak nyaman tehadap lingkungan sekitar juga perlu dilakukan, karena peduli tidak hanya tentang membantu yang lain dengan tenaga, melainkan bagaimana cara agar kita tidak membuatnya terganggu meski hanya dengan sebatas kata.' },
+          { type: 'p', text: 'Perasaan kasih tidak hanya kepada sesama manusia, tetapi juga terhadap semua makhluk hidup di bumi yang juga ciptaan Allah ﷻ, karena sejatinya semua yang Allah ﷻ  ciptakan akan merasa tidak nyaman andai diperlalukan dengan tidak seharusnya.' },
+          { type: 'p', text: 'Sebuah hadis yang diriwayatkan oleh Imam Tirmidzi berikut sangat cocok sebagai prinsip hidup perihal mengasihi sesama makhluk:' },
+          { type: 'quote', text: '  الرَّاحِمُونَ يَرْحَمُهمُ الرَّحمنُ، ارحَمُوا من في الأرضِ يَرْحْمْكُم مَن في السّماء.' },
+          { type: 'p', text: 'Artinya: "Orang-orang pengasih adalah mereka yang dikasihani oleh Dzat yang Maha Pengasih. Kasihanilah penduduk bumi, niscaya engkau akan dikasihani oleh yang ada di langit." (HR. Tirmidzi, Abu Daud, dan Ahmad)' },
+          { type: 'p', text: 'Hadis yang cukup menarik sebagai motivasi kita bersama untuk menjadi orang yang peduli terhadap sekitar, entah itu manusia, hewan, atau bahkan tumbuhan. ' },
+          { type: 'p', text: 'Pemahaman yang dapat diserap dari hadis yang cukup singkat di atas sangat agung dan sarat akan makna, bahwa Allah ﷻ akan mengasihi semua orang yang mau berbelas kasih kepada yang lain, dan kemudian ada instruksi setelahnya bahwa hendaklah kita semua mengasihi yang ada di bumi, niscaya kita akan dikasihani oleh yang ada di atas langit. ' },
+          { type: 'p', text: 'Maksud dikasihani dari keterangan di atas tentu tidak seperti pemahaman pada umumnya yang hanya sebatas kasihan, dengan dikasihani oleh yang ada di langit, besar harapan kita akan mendapatkan pertolongan dan terhindar dari hal-hal yang tidak diinginkan.' },
+          { type: 'p', text: 'Sehubungan dengan hadis ini, terdapat kisah yang sangat menginspirasi. Di perkotaan Madinah, Sayyidina Umar ra sedang berjalan menikmati pemandangan kota Madinah yang begitu asri nan indah sembari meresapi keagungan Tuhan di setiap sudut pandangannya. ' },
+          { type: 'p', text: 'ParaTak sengaja beliau melihat sosok anak kecil yang sedang asik penuh tawa bahagia sambil memainkan se ekor burung pipit yang mulai lugu setengah tak berdaya dalam genggaman tangannya.graf' },
+          { type: 'p', text: 'Melihat pemandangan tersebut, beliau merasa tidak tega terhadap burung tak bersalah itu diperlakukan dengan yang tidak seharusnya, akhirnya beliau membeli burung itu dan kemudian dibebaskan agar ia bisa hidup bebas tanpa gangguan seperti burung lainnya.' },
+          { type: 'p', text: 'Setelah Sayyidina Umar ra wafat, ada banyak ulama bermimpi bertemu beliau. ' },
+          { type: 'p', text: 'Ulama bertanya, "Apa yang Allah perlakuan kepadamu?"' },
+          { type: 'p', text: 'Sayyidina Umar menjawab, "Allah telah mengampuni semua dosaku."' },
+          { type: 'p', text: '"Dengan sebab apa, sebab kedermawananmu, keadilan mu dalam memimpin, atau karena sikap zuhudmu?"' },
+          { type: 'p', text: 'Seketika Sayyidina Umar memberi jawaban secara detail, ' },
+          { type: 'p', text: '"Ketika orang-orang meletakkanku di dalam kubur dan menutupi dengan tanah, kemudian meninggalkanku sendirian, tiba-tiba ada dua malaikat yang sangat gagah datang menghampiri. Seketika kepalaku pusing lengah berpikir, dan semua persendianku gemetar menggigil melihat kegagahan kedua malaikat tersebut. ' },
+          { type: 'p', text: '"Saya diangkat dan disuruh duduk, bermaksud untuk ditanya persoalan alam kubur, tiba-tiba aku mendengar suara panggilan seperti dari handphone, \'biarkanlah hambaku yang itu dan janganlah engkau menakut-nakuti, saya telah mengasihaninya karena ia telah mengasihani se ekor burung pipit di dunia, maka sudah sepantasnya ia mendapat belas kasih dariku di akhirat."' },
+          { type: 'p', text: 'Kisah ini sangat mencerminkan betapa sangat penting dan berharga sekali mengasihi orang lain, rasa peduli Sayyidina umar ra yang hanya pada se ekor burung namun dapat mengungguli perbuatan baik lainnya, sehingga alasan pertama Sayyidina Umar ra mendapatkan pangkat dan kedudukan yang mulia di akhirat adalah karena belas kasihnya terhadap burung itu. ' },
+          { type: 'p', text: 'Padahal, jika dipikir sekilas, hanya se ekor burung, hanya dilepaskan bukan dirawat, dan hanya membuatnya agar tidak terganggu bukan memberikan kenyamanan lebih. Namun, apalah daya, kisah ini, Allah ingin jadikan perantara untuk mengingatkan hamba-Nya untuk tidak pernah meremehkan hal-hal kecil yang diperbuat, entah yang baik ataupun yang buruk, semuanya akan mendapat balasannya masing-masing sesuai perbuatannya atau bahkan lebih dahsyat. Sesuai dengan yang sudah di firmankan Allah. ' },
+          { type: 'quote', text: ' فَمَنْ يَّعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَّرَهٗۚ ۝٧ وَمَنْ يَّعْمَلْ مِثْقَا لَ ذَرَّةٍ شَرًّا يَّرَهٗ۝٨' },
+          { type: 'p', text: 'Artinya: "Maka barang siapa mengerjakan kebaikan seberat zarah, niscaya dia akan melihat (balasan)nya. Dan barang siapa mengerjakan kejahatan seberat zarah, niscaya dia akan melihat (balasan)nya." (QS. Az-Zalzalah [99]: 7)' },
+          { type: 'p', text: 'Dalam sebuah hadis yang cukup populer disampaikan:' },
+          { type: 'quote', text: ' عَنْ أَبِيْ هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ نَـفَّسَ عَنْ مُؤْمِنٍ كُـرْبَةً مِنْ كُرَبِ الدُّنْيَا ، نَـفَّسَ اللهُ عَنْهُ كُـرْبَةً مِنْ كُـرَبِ يَوْمِ الْقِيَامَةِ، وَمَنْ يَسَّرَ عَلَـى مُـعْسِرٍ ، يَسَّـرَ اللهُ عَلَيْهِ فِـي الدُّنْيَا وَالْآخِرَةِ ، وَمَنْ سَتَـرَ مُسْلِمًـا ، سَتَـرَهُ اللهُ فِـي الدُّنْيَا وَالْآخِرَةِ ، وَاللهُ فِـي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ' },
+          { type: 'p', text: 'Artinya: “Dari Abu Hurairah radliyallahu anhu, Nabi shallallahu ‘alaihi wa sallam bersabda, “Siapa yang melapangkan satu kesusahan dunia dari seorang Mukmin, maka Allah melapangkan darinya satu kesusahan di hari Kiamat. ' },
+          { type: 'p', text: '"Siapa memudahkan (urusan) orang yang kesulitan, maka Allah memudahkan baginya (dari kesulitan) di dunia dan akhirat. Siapa menutupi (aib) seorang Muslim, maka Allâh akan menutup (aib)nya di dunia dan akhirat. Allah senantiasa menolong seorang hamba selama hamba tersebut menolong saudaranya...” (HR. Muslim)' },
+          { type: 'p', text: 'Hadis ini mengajak kita bersama untuk sama-sama berpikir bahwa mengasihi orang lain tidak hanya tentang bersikap baik terhadap sesama, melainkan juga berarti meringankan beban orang lain yang membutuhkan pertolongan kita, sehingga dengan demikian inti hadis barusan bisa kita dapatkan.' },
+          { type: 'p', text: 'Hadis yang serupa juga disabdakan oleh beliau, ' },
+          { type: 'quote', text: ' من لا يرحم الناسَ لا يرحمهُ الله' },
+          { type: 'p', text: 'Artinya: "Siapa yang tidak menyayangi manusia, tidak akan disayang Allah." (HR. Al-Thabarani)' },
+          { type: 'p', text: 'Jadi, kesimpulannya masih dengan bahasa yang sangat rasional. Orang yang tidak mengasihi manusia, maka tidak akan dikasihani oleh yang maha kuasa. Artinya, jika kita ingin mendapatkan rasa belas kasih dari Allah, maka hendaklah berbelas kasih terhadap ciptaan Allah.' },
+          { type: 'h3', text: 'Wallāhu a\'lam bisshawāb.' },
+        ],
+      },
+    {
+        id: 'art-11',
+        slug: '3-cara-menyambut-ramadhan-ala-para-ulama',
+        title: '3 Cara Menyambut Ramadhan ala Para Ulama',
+        category: 'Fikih & Ibadah',
+        excerpt: 'Mengenal tiga amalan utama yang dilakukan para ulama dalam menyambut bulan Ramadhan, mulai dari memperbanyak membaca Al-Qur’an, meningkatkan ibadah dan qiamullail, hingga muhasabah serta taubat sebagai persiapan menyucikan jiwa.',
+        cover: 'ramadhan.png',
+        author: 'Amir Ibrahim ',
+        publishedAt: '2025-10-15',
+        readingTime: '5 mnt ',
+        featured: true,
+        tags: ['Ramadhan', 'Al-Qur’an', 'Qiamullail', 'Amalan Ulama'],
+        content: [
+          { type: 'p', text: 'Ramadhan bukan sekadar bulan yang datang lalu pergi setiap tahun, tetapi momentum agung yang selalu disambut dengan penuh kesiapan oleh para ulama. Jauh sebelum hilal terlihat, hati mereka telah disiapkan terlebih dahulu, lisan mereka dipenuhi doa agar dipertemukan dengan bulan penuh rahmat, dan amal mereka mulai ditingkatkan sebagai bentuk persiapan ruhani. ' },
+          { type: 'p', text: 'Oleh karena itu, penting kiranya bagi kita untuk mengetahui tentang bagaimana akan menyambut bulan Ramadhan yang akan mendatang agar sesuai dengan yang dilakukan oleh para ulama dan tentunya sesuai dengan tuntunan syariat Islam.' },
+          { type: 'p', text: 'Puasa merupakan ibadah wajib bagi setiap Muslim. Kewajiban ini diperintahkan oleh Allah. Dalam Al-Qur’an Surat Al-Baqarah ayat 183 disebutkan:' },
+          { type: 'p', text: 'يٰۤاَيُّهَا الَّذِيْنَ اٰمَنُوْا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَ ' },
+          { type: 'quote', text: ' Artinya: “Wahai orang-orang yang beriman! Diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang sebelum kamu agar kamu bertakwa.” (QS. Al-Baqarah [2]: 183).' },
+          { type: 'p', text: 'Secara garis besar, kandungan ayat di atas berupa perintah kepada kaum Mukminin agar senantiasa melaksanakan kewajiban berupa ibadah puasa. Namun, ayat ini sebenarnya tidak hanya fokus pada itu saja, tapi juga terhadap penguatan ketakwaan secara hakiki. ' },
+          { type: 'p', text: 'Saat menafsirkan ayat ini, Ibnu Katsir dalam Tafsir Ibnu Katsir, jilid 2, menjelaskan bahwa puasa mengandung hikmah besar karena di dalamnya terdapat pengekangan syahwat dan pemurnian jiwa, serta dapat mempersempit jalan setan dalam diri manusia, sehingga seseorang lebih mudah mencapai derajat takwa. (Imam Ibnu Katsir, Tafsir Ibnu Katsir, Juz, 2 Hal 53).' },
+          { type: 'p', text: 'Selanjutnya, setelah mengetahui bahwa puasa Ramadhan mempunyai peran penting terhadap pembenahan jiwa, kemudian para ulama menyambut Ramadhan dengan berbagai persiapan yang sungguh-sungguh dan penuh kesadaran. Mereka mempersiapkan diri jauh sebelum bulan itu tiba, baik dengan memperbanyak doa agar dipertemukan dengannya, maupun dengan membersihkan hati dari penyakit-penyakit batin lainnya. ' },
+          { type: 'p', text: 'Berikut adalah beberapa yang dilakukan oleh para ulama dalam menyambut bulan Ramadhan.' },
+          { type: 'h2', text: '1. Meningkatkan Membaca Al-Qur’an' },
+          { type: 'p', text: 'Ramadhan juga disebut sebagai bulan Al-Qur’an. Allah  berfirman:' },
+          { type: 'p', text: 'شَهْرُ رَمَضَانَ الَّذِي أُنزِلَ فِيهِ الْقُرْآنُ' },
+          { type: 'quote', text: ' Artinya:“Bulan Ramadhan adalah bulan yang di dalamnya diturunkan Al-Qur’an.” (QS. Al-Baqarah [2]: 185).' },
+          { type: 'p', text: 'Diturunkannya Al-Qur’an pada bulan Ramadhan merupakan bukti akan kemuliaan bulan itu sendiri dari bulan-bulan lainnya hingga disebut bulan Al-Qur’an. Oleh sebab itu, para ulama memperbanyak tilawah, tadabbur, dan mengkhatamkan Al-Qur’an berkali-kali dalam bulan ini. ' },
+          { type: 'p', text: 'Diriwayatkan bahwa Imam Syafi\'i yang setiap harinya mengkhatamkan al-Quran, khusus di bulan Ramadhan beliau mengkhatamkan al-Quran sebanyak enam puluh kali selama satu bulan. ' },
+          { type: 'p', text: 'Dikisahkan juga bahwa dalam ibadah malamnya, Imam Syafi’i selalu bangun di sepertiga malam, bahkan menghidupkannya semalam penuh selama bulan Ramadhan. (lihat, Fakhruddin Ar-Razi, Manaqib a-Imam as-Syafi’I, jilid 2, halaman 200).' },
+          { type: 'h2', text: '2. Memperbanyak Ibadah dan Qiamullail' },
+          { type: 'p', text: 'Rasulullah juga memperbanyak ibadah di bulan Ramadhan, terutama pada sepuluh malam terakhir. Dalam hadis riwayat Imam Bukhari disebutkan bahwa Nabi apabila memasuki sepuluh malam terakhir, beliau menghidupkan malamnya, membangunkan keluarganya, dan mengencangkan ikat pinggangnya (bersungguh-sungguh dalam ibadah). Berikut uraian hadisnya:' },
+          { type: 'p', text: 'أن النبي صلى الله عليه وسلم " كَانَ إِذَا دَخَلَ الْعَشْرُ أَحْيَا اللَّيْلَ وَأَيْقَظَ أَهْلَهُ وَشَدَّ مِئْزَرَهُ' },
+          { type: 'quote', text: ' Artinya: “Sesungguhnya nabi ketika memasuki sepuluh hari (terkahir dari bulan ramadhan) beliau menghidupkan malamnya, membangunkan keluarganya, dan mengencangkan ikat pinggangnya.” (HR. Bukhari).' },
+          { type: 'p', text: 'Makna “Menghidupkan malam” adalah beliau menghidupkan malam dengan shalat, zikir, doa, dan ibadah lainnya. Sedangkan makna “mengencangkan ikat pinggangnya” menurut para ulama adalah kinayah (ungkapan) untuk bersungguh-sungguh dalam ibadah dan menjauhi hubungan suami-istri demi totalitas beribadah.' },
+          { type: 'h2', text: '3. Muhasabah dan Taubat ' },
+          { type: 'p', text: 'Para ulama sejak dahulu sangat menekankan pentingnya taubat sebelum memasuki bulan Ramadhan. Mereka memandang bahwa Ramadhan bukan sekadar momentum memperbanyak amal, tetapi juga saat yang paling tepat untuk memulai lembaran baru kehidupan ruhani. Karena itu, pembersihan hati dari dosa dan maksiat menjadi langkah awal yang tidak boleh diabaikan. Taubat yang dimaksud tidak hanya dilakukan sebelum masuknya bulan Ramadhan, tetapi tetap berlanjut sepanjang puasa bahkan seterusnya, mengingat bulan ini merupakan salah satu waktu di ijabahnya segala do’a.' },
+          { type: 'p', text: 'Allah SWT berfirman:' },
+          { type: 'p', text: 'وَتُوبُوا إِلَى اللَّهِ جَمِيعًا أَيُّهَا الْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ' },
+          { type: 'quote', text: ' Artinya: Bertobatlah kamu semua kepada Allah, wahai orang-orang yang beriman, agar kamu beruntung. (QS. An-Nur [24]: 31).' },
+          { type: 'p', text: 'Dengan demikian, Ramadhan seharusnya tidak dijalani dalam keadaan hati yang masih dipenuhi beban dosa dan kelalaian. Ia layak disambut dengan jiwa yang bersih, hati yang lembut, serta kesungguhan untuk berubah menjadi lebih baik. Sebab, hati yang telah bertaubat akan lebih mudah menerima cahaya hidayah dan lebih siap meraih keberkahan Ramadhan.' },
+          { type: 'h3', text: 'Wallahu A’lam Bisshawab!' },
+        ],
+      },
     {
         id: 'art-10',
         slug: 'menghidupkan-bulan-rajab-sebagai-ikhtiar-menguatkan-iman-dan-menata-amal',
@@ -1708,6 +1994,35 @@
        (Data contoh untuk memudahkan penambahan/pengeditan tulisan di Sajak)
        ===================================================================== */
     const SAJAK_ITEMS = [
+    {
+        id: 'sajak-03',
+        slug: 'berdoa-kepada-tuhan-bukan-kepada-tahun',
+        title: 'Berdoa kepada Tuhan, Bukan kepada Tahun',
+        author: 'Amir Ibrahim',
+        body: [
+          'Mengapa harus menunggu Januari untuk mengetuk pintu langit, ',
+          'sedang Tuhan tak pernah menetapkan musim bagi sebuah doa?',
+          'Bukankah setiap detik adalah kesempatan untuk bersimpuh,',
+          'dan setiap helaan napas menyimpan alasan untuk berharap?',
+          '....',
+          'Kita terlalu riuh menyambut tahun yang baru,',
+          'menitipkan berjuta angan pada lembar kalender yang berganti.',
+          'Seolah-olah harapan hanya tumbuh di ambang pergantian waktu,',
+          'seolah-olah langit baru mendengar ketika kembang api menyala.',
+          '....',
+          'Padahal, Tuhan tak pernah mengenal pergantian musim untuk mendengar,',
+          'tak pernah meminta tanggal istimewa agar kita datang berserah.',
+          'Pada malam yang paling sunyi, pada siang yang paling terik,',
+          'pintu-Nya tetap terbuka bagi hati yang ingin mengetuk.',
+          '....',
+          'Maka, jangan hanya berdoa ketika tahun berganti,',
+          'sebab doa tak mengenal Januari, dan rahmat tak mengenal kalender.',
+          'Berharaplah kepada Tuhan, bukan kepada angka-angka waktu;',
+          'sebab tahun hanyalah perjalanan, sedang Tuhan adalah tujuan.',
+          '___________________.',
+          '26 Desember 2026',
+        ],
+      },
     {
         id: 'sajak-02',
         slug: 'desember-ruang-tunggu-bagi-segala-yang-belum-selesai',
